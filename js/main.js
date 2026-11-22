@@ -3,6 +3,7 @@ import { loadBank } from './data/loader.js';
 import { h, mount } from './ui/dom.js';
 import { startRouter } from './ui/router.js';
 import { homeScreen } from './ui/home.js';
+import { quizScreen } from './ui/quiz.js';
 
 function toast(msg) {
   const t = h('div', { class: 'toast' }, msg);
@@ -16,6 +17,7 @@ function showUpdate(apply) {
 
 const routes = {
   home: homeScreen,
+  quiz: quizScreen,
 };
 
 async function boot() {
