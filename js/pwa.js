@@ -38,9 +38,13 @@ export function onInstallChange(cb) {
 export function setupPwa({ onUpdate }) {
   if (!('serviceWorker' in navigator)) return;
   const hadController = !!navigator.serviceWorker.controller;
+  let applying = false;
 
   navigator.serviceWorker.register('sw.js').then((reg) => {
-    const offer = (worker) => onUpdate(() => worker.postMessage('SKIP_WAITING'));
+    const offer = (worker) => onUpdate(() => {
+      applying = true;
+      worker.postMessage('SKIP_WAITING');
+    });
     if (reg.waiting && hadController) offer(reg.waiting);
     reg.addEventListener('updatefound', () => {
       const worker = reg.installing;
@@ -53,7 +57,7 @@ export function setupPwa({ onUpdate }) {
 
   let reloading = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (!hadController || reloading) return;
+    if (!(hadController && applying && !reloading)) return;
     reloading = true;
     location.reload();
   });

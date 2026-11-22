@@ -57,5 +57,6 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  event.respondWith(url.pathname.includes('/data/') ? networkFirst(req) : cacheFirst(req));
+  const dataPrefix = new URL('data/', self.registration.scope).pathname;
+  event.respondWith(url.pathname.startsWith(dataPrefix) ? networkFirst(req) : cacheFirst(req));
 });
