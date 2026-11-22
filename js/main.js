@@ -4,6 +4,8 @@ import { h, mount } from './ui/dom.js';
 import { startRouter } from './ui/router.js';
 import { homeScreen } from './ui/home.js';
 import { quizScreen } from './ui/quiz.js';
+import { examScreen } from './ui/exam.js';
+import { resultScreen } from './ui/result.js';
 
 function toast(msg) {
   const t = h('div', { class: 'toast' }, msg);
@@ -18,6 +20,8 @@ function showUpdate(apply) {
 const routes = {
   home: homeScreen,
   quiz: quizScreen,
+  exam: examScreen,
+  result: resultScreen,
 };
 
 async function boot() {
