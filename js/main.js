@@ -6,6 +6,8 @@ import { homeScreen } from './ui/home.js';
 import { quizScreen } from './ui/quiz.js';
 import { examScreen } from './ui/exam.js';
 import { resultScreen } from './ui/result.js';
+import { statsScreen } from './ui/stats.js';
+import { settingsScreen } from './ui/settings.js';
 
 function toast(msg) {
   const t = h('div', { class: 'toast' }, msg);
@@ -22,6 +24,8 @@ const routes = {
   quiz: quizScreen,
   exam: examScreen,
   result: resultScreen,
+  stats: statsScreen,
+  settings: settingsScreen,
 };
 
 async function boot() {
