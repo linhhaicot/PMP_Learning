@@ -1,0 +1,18 @@
+[
+  {
+    "id": "stakeholders-0001",
+    "domain": "stakeholders",
+    "tags": ["hybrid"],
+    "question": "A stakeholder has high power and low interest in the project. According to the power/interest grid, how should you engage them?",
+    "question_vi": "Một bên liên quan có quyền lực cao và mức quan tâm thấp. Theo ma trận quyền lực/quan tâm, bạn nên làm việc với họ thế nào?",
+    "options": [
+      { "key": "A", "text": "Manage closely.", "text_vi": "Quản lý chặt chẽ.", "why": "Dành cho quyền lực cao và quan tâm cao." },
+      { "key": "B", "text": "Keep satisfied.", "text_vi": "Giữ cho họ hài lòng.", "why": "Đúng: quyền lực cao, quan tâm thấp thì giữ hài lòng, không làm họ quá tải thông tin." },
+      { "key": "C", "text": "Keep informed.", "text_vi": "Thông tin thường xuyên.", "why": "Dành cho quyền lực thấp và quan tâm cao." },
+      { "key": "D", "text": "Monitor.", "text_vi": "Theo dõi.", "why": "Dành cho quyền lực thấp và quan tâm thấp." }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Tư duy PMI: ma trận quyền lực/quan tâm quyết định mức độ và cách tương tác với từng bên liên quan.",
+    "source": "sample"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "scope-0001",
+    "domain": "scope",
+    "tags": ["predictive", "ethics"],
+    "question": "A developer adds extra features the customer never asked for, hoping to impress them. What is this called and what should the project manager do?",
+    "question_vi": "Một lập trình viên thêm các tính năng khách hàng không yêu cầu để gây ấn tượng. Đây gọi là gì và người quản lý dự án nên làm gì?",
+    "options": [
+      { "key": "A", "text": "Scope creep; accept it because it adds value.", "text_vi": "Scope creep; chấp nhận vì tạo thêm giá trị.", "why": "Scope creep là thay đổi phạm vi không kiểm soát do yêu cầu bên ngoài, và việc chấp nhận vì 'có giá trị' vẫn là sai." },
+      { "key": "B", "text": "Gold plating; stop it and deliver only what was agreed.", "text_vi": "Gold plating; dừng lại và chỉ bàn giao đúng phạm vi đã thỏa thuận.", "why": "Đúng: thêm tính năng ngoài yêu cầu là gold plating, làm tăng rủi ro, chi phí và không được phê duyệt." },
+      { "key": "C", "text": "Value engineering; document it in the lessons learned.", "text_vi": "Value engineering; ghi vào bài học kinh nghiệm.", "why": "Value engineering là tối ưu giá trị/chi phí có kiểm soát, không phải tự ý thêm tính năng." },
+      { "key": "D", "text": "Progressive elaboration; update the scope baseline.", "text_vi": "Làm rõ dần; cập nhật đường cơ sở phạm vi.", "why": "Làm rõ dần là chi tiết hóa phạm vi đã được duyệt, không phải thêm phạm vi mới." }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Tư duy PMI: chỉ làm đúng phạm vi đã thỏa thuận. Gold plating không được khuyến khích; muốn thêm giá trị phải qua kiểm soát thay đổi.",
+    "source": "sample"
+  }
+]

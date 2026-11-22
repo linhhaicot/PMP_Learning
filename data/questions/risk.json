@@ -1,0 +1,18 @@
+[
+  {
+    "id": "risk-0001",
+    "domain": "risk",
+    "tags": ["agile", "predictive"],
+    "question": "A risk that was not in the risk register occurs, and no contingency plan exists. What should you use to respond?",
+    "question_vi": "Một rủi ro không có trong sổ đăng ký rủi ro xảy ra và chưa có kế hoạch dự phòng. Bạn nên dùng gì để ứng phó?",
+    "options": [
+      { "key": "A", "text": "Mitigation", "text_vi": "Giảm thiểu", "why": "Giảm thiểu áp dụng trước khi rủi ro xảy ra." },
+      { "key": "B", "text": "A workaround", "text_vi": "Giải pháp tình thế (workaround)", "why": "Đúng: workaround là phản ứng với rủi ro đã xảy ra mà chưa có kế hoạch." },
+      { "key": "C", "text": "The contingency plan", "text_vi": "Kế hoạch dự phòng", "why": "Đề nói chưa có kế hoạch dự phòng cho rủi ro này." },
+      { "key": "D", "text": "Transfer", "text_vi": "Chuyển giao", "why": "Chuyển giao là chiến lược lập kế hoạch trước, không phù hợp khi rủi ro đã xảy ra." }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Tư duy PMI: rủi ro chưa xác định xảy ra thì dùng workaround, sau đó cập nhật sổ đăng ký rủi ro và rà soát quy trình nhận diện rủi ro.",
+    "source": "sample"
+  }
+]

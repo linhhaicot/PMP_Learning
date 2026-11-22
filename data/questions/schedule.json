@@ -1,0 +1,18 @@
+[
+  {
+    "id": "schedule-0001",
+    "domain": "schedule",
+    "tags": ["predictive"],
+    "question": "A critical path activity is two days behind. The sponsor approves extra budget. Which technique shortens the schedule by adding resources to critical path activities?",
+    "question_vi": "Một hoạt động trên đường găng bị trễ hai ngày. Nhà tài trợ duyệt thêm ngân sách. Kỹ thuật nào rút ngắn tiến độ bằng cách thêm nguồn lực cho hoạt động trên đường găng?",
+    "options": [
+      { "key": "A", "text": "Fast tracking", "text_vi": "Thực hiện song song (fast tracking)", "why": "Fast tracking làm các hoạt động song song, không thêm nguồn lực và làm tăng rủi ro." },
+      { "key": "B", "text": "Crashing", "text_vi": "Đẩy nhanh bằng nguồn lực (crashing)", "why": "Đúng: crashing thêm nguồn lực vào hoạt động đường găng để rút ngắn thời gian, đổi lại chi phí tăng." },
+      { "key": "C", "text": "Resource leveling", "text_vi": "San bằng nguồn lực", "why": "San bằng nguồn lực giải quyết xung đột nguồn lực và thường kéo dài tiến độ." },
+      { "key": "D", "text": "Rolling wave planning", "text_vi": "Lập kế hoạch cuốn chiếu", "why": "Là kỹ thuật lập kế hoạch chi tiết dần, không rút ngắn tiến độ." }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Tư duy PMI: nén tiến độ có hai cách. Crashing đánh đổi chi phí lấy thời gian; fast tracking đánh đổi rủi ro lấy thời gian. Đề nói thêm nguồn lực nên chọn crashing.",
+    "source": "sample"
+  }
+]

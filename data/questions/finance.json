@@ -1,0 +1,18 @@
+[
+  {
+    "id": "finance-0001",
+    "domain": "finance",
+    "tags": ["predictive"],
+    "question": "A project has a CPI of 0.8 and an SPI of 1.1. What does this indicate?",
+    "question_vi": "Dự án có CPI = 0,8 và SPI = 1,1. Điều này cho biết gì?",
+    "options": [
+      { "key": "A", "text": "Under budget and behind schedule.", "text_vi": "Dưới ngân sách và chậm tiến độ.", "why": "CPI < 1 nghĩa là vượt ngân sách, không phải dưới ngân sách." },
+      { "key": "B", "text": "Over budget and ahead of schedule.", "text_vi": "Vượt ngân sách và nhanh hơn tiến độ.", "why": "Đúng: CPI 0,8 < 1 là vượt chi phí; SPI 1,1 > 1 là vượt tiến độ." },
+      { "key": "C", "text": "Over budget and behind schedule.", "text_vi": "Vượt ngân sách và chậm tiến độ.", "why": "SPI 1,1 > 1 nghĩa là nhanh hơn kế hoạch, không phải chậm." },
+      { "key": "D", "text": "Under budget and ahead of schedule.", "text_vi": "Dưới ngân sách và nhanh hơn tiến độ.", "why": "CPI 0,8 < 1 nghĩa là vượt ngân sách." }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Tư duy PMI: chỉ số lớn hơn 1 là tốt, nhỏ hơn 1 là xấu. CPI đo hiệu quả chi phí, SPI đo hiệu quả tiến độ.",
+    "source": "sample"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "governance-0001",
+    "domain": "governance",
+    "tags": ["ethics", "predictive"],
+    "question": "The project sponsor asks you to add a feature immediately and skip the change control process to save time. What should you do?",
+    "question_vi": "Nhà tài trợ yêu cầu thêm ngay một tính năng và bỏ qua quy trình kiểm soát thay đổi để tiết kiệm thời gian. Bạn nên làm gì?",
+    "options": [
+      { "key": "A", "text": "Add the feature to keep the sponsor satisfied.", "text_vi": "Thêm tính năng để nhà tài trợ hài lòng.", "why": "Bỏ qua kiểm soát thay đổi phá vỡ cơ chế quản trị; mọi thay đổi phải được đánh giá và phê duyệt chính thức." },
+      { "key": "B", "text": "Submit the request through the integrated change control process.", "text_vi": "Đưa yêu cầu vào quy trình kiểm soát thay đổi tích hợp.", "why": "Đúng: thay đổi cần được đánh giá tác động lên phạm vi, tiến độ, chi phí rồi phê duyệt theo quy trình." },
+      { "key": "C", "text": "Refuse the request and escalate to the PMO.", "text_vi": "Từ chối yêu cầu và báo lên PMO.", "why": "Leo thang quá sớm: yêu cầu chưa được đánh giá và quy trình thay đổi vẫn xử lý được." },
+      { "key": "D", "text": "Ask the team to add it without recording it.", "text_vi": "Yêu cầu nhóm thêm mà không ghi nhận.", "why": "Thiếu minh bạch và vi phạm đạo đức nghề nghiệp; thay đổi không ghi nhận làm mất kiểm soát." }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Tư duy PMI: mọi thay đổi đi qua kiểm soát thay đổi chính thức. Người quản lý dự án đánh giá tác động trước, không làm theo yêu cầu miệng và không lách quy trình dù đến từ nhà tài trợ.",
+    "source": "sample"
+  }
+]

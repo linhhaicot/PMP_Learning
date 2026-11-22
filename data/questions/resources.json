@@ -1,0 +1,18 @@
+[
+  {
+    "id": "resources-0001",
+    "domain": "resources",
+    "tags": ["agile", "hybrid"],
+    "question": "Two experienced team members disagree about the technical approach. What conflict resolution technique does PMI prefer?",
+    "question_vi": "Hai thành viên giàu kinh nghiệm bất đồng về hướng giải pháp kỹ thuật. PMI ưu tiên kỹ thuật giải quyết xung đột nào?",
+    "options": [
+      { "key": "A", "text": "Force: decide yourself and move on.", "text_vi": "Cưỡng ép: tự quyết định và tiếp tục.", "why": "Thắng-thua, gây oán giận và bỏ qua chuyên môn của nhóm." },
+      { "key": "B", "text": "Smooth: emphasize what they agree on.", "text_vi": "Xoa dịu: nhấn mạnh điểm chung.", "why": "Chỉ giải quyết tạm thời, vấn đề kỹ thuật vẫn còn." },
+      { "key": "C", "text": "Collaborate: bring them together to solve the problem.", "text_vi": "Hợp tác: để hai người cùng giải quyết vấn đề.", "why": "Đúng: hợp tác/giải quyết vấn đề cho kết quả thắng-thắng và tận dụng chuyên môn." },
+      { "key": "D", "text": "Withdraw: let them sort it out.", "text_vi": "Rút lui: để họ tự giải quyết.", "why": "Né tránh vấn đề, không hiệu quả khi ảnh hưởng đến dự án." }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Tư duy PMI: ưu tiên hợp tác/giải quyết vấn đề, vì xung đột giải quyết ở mức thấp nhất giữa các bên liên quan trước khi leo thang.",
+    "source": "sample"
+  }
+]
