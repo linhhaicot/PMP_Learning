@@ -1,0 +1,61 @@
+importScripts('sw-manifest.js');
+const { version, files } = self.PRECACHE;
+
+const addFresh = (cache, urls) =>
+  Promise.all(urls.map((u) => cache.add(new Request(u, { cache: 'reload' }))));
+
+self.addEventListener('install', (event) => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(version);
+    await addFresh(cache, files);
+    const res = await fetch('data/manifest.json', { cache: 'reload' });
+    const manifest = await res.json();
+    await addFresh(cache, ['data/manifest.json', ...manifest.files.map((f) => 'data/' + f)]);
+  })());
+});
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    for (const key of await caches.keys()) if (key !== version) await caches.delete(key);
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('message', (event) => {
+  if (event.data === 'SKIP_WAITING') self.skipWaiting();
+});
+
+async function cacheFirst(req) {
+  const cached = await caches.match(req, { ignoreSearch: true });
+  if (cached) return cached;
+  try {
+    return await fetch(req);
+  } catch (err) {
+    if (req.mode === 'navigate') {
+      const index = await caches.match('index.html');
+      if (index) return index;
+    }
+    throw err;
+  }
+}
+
+async function networkFirst(req) {
+  const cache = await caches.open(version);
+  try {
+    const res = await fetch(req, { cache: 'no-cache' });
+    if (res.ok) cache.put(req, res.clone());
+    return res;
+  } catch (err) {
+    const cached = await cache.match(req);
+    if (cached) return cached;
+    throw err;
+  }
+}
+
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+  event.respondWith(url.pathname.includes('/data/') ? networkFirst(req) : cacheFirst(req));
+});

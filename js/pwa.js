@@ -34,3 +34,27 @@ export function onInstallChange(cb) {
   listeners.add(cb);
   return () => listeners.delete(cb);
 }
+
+export function setupPwa({ onUpdate }) {
+  if (!('serviceWorker' in navigator)) return;
+  const hadController = !!navigator.serviceWorker.controller;
+
+  navigator.serviceWorker.register('sw.js').then((reg) => {
+    const offer = (worker) => onUpdate(() => worker.postMessage('SKIP_WAITING'));
+    if (reg.waiting && hadController) offer(reg.waiting);
+    reg.addEventListener('updatefound', () => {
+      const worker = reg.installing;
+      if (!worker) return;
+      worker.addEventListener('statechange', () => {
+        if (worker.state === 'installed' && navigator.serviceWorker.controller) offer(worker);
+      });
+    });
+  }).catch(() => { /* offline support unavailable; app still works online */ });
+
+  let reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloading) return;
+    reloading = true;
+    location.reload();
+  });
+}

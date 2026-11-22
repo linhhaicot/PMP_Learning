@@ -8,6 +8,7 @@ import { examScreen } from './ui/exam.js';
 import { resultScreen } from './ui/result.js';
 import { statsScreen } from './ui/stats.js';
 import { settingsScreen } from './ui/settings.js';
+import { setupPwa } from './pwa.js';
 
 function toast(msg) {
   const t = h('div', { class: 'toast' }, msg);
@@ -30,6 +31,7 @@ const routes = {
 
 async function boot() {
   const root = document.getElementById('app');
+  setupPwa({ onUpdate: showUpdate });
   const { storage, persistent } = await createStorage();
   navigator.storage?.persist?.()?.catch(() => {});
 
