@@ -39,17 +39,31 @@ async function cacheFirst(req) {
   }
 }
 
-async function networkFirst(req) {
+const NETWORK_TIMEOUT_MS = 3000;
+
+async function networkFirst(req, event) {
   const cache = await caches.open(version);
+  let res = null;
+  let error = null;
+  let timer;
   try {
-    const res = await fetch(req, { cache: 'no-cache' });
-    if (res.ok) cache.put(req, res.clone());
-    return res;
+    const timeout = new Promise((_, reject) => {
+      timer = setTimeout(() => reject(new Error('timeout')), NETWORK_TIMEOUT_MS);
+    });
+    res = await Promise.race([fetch(req, { cache: 'no-cache' }), timeout]);
   } catch (err) {
-    const cached = await cache.match(req);
-    if (cached) return cached;
-    throw err;
+    error = err;
+  } finally {
+    clearTimeout(timer);
   }
+  if (res && res.ok) {
+    event.waitUntil(cache.put(req, res.clone()).catch(() => {}));
+    return res;
+  }
+  const cached = await cache.match(req);
+  if (cached) return cached;
+  if (res) return res;
+  throw error;
 }
 
 self.addEventListener('fetch', (event) => {
@@ -58,5 +72,5 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   const dataPrefix = new URL('data/', self.registration.scope).pathname;
-  event.respondWith(url.pathname.startsWith(dataPrefix) ? networkFirst(req) : cacheFirst(req));
+  event.respondWith(url.pathname.startsWith(dataPrefix) ? networkFirst(req, event) : cacheFirst(req));
 });

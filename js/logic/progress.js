@@ -3,6 +3,7 @@ import { scoreAttempt } from './scoring.js';
 import { applyAnswer } from './mastery.js';
 
 export async function finalizeAttempt(storage, session, questionsById, now) {
+  const end = session.deadline ? Math.min(now, session.deadline) : now;
   const items = gradeSession(session, questionsById);
   const score = scoreAttempt(items);
   const attempt = {
@@ -11,20 +12,20 @@ export async function finalizeAttempt(storage, session, questionsById, now) {
     mode: session.mode,
     filter: session.filter,
     startedAt: session.startedAt,
-    finishedAt: now,
-    durationSec: Math.round((now - session.startedAt) / 1000),
+    finishedAt: end,
+    durationSec: Math.round((end - session.startedAt) / 1000),
     total: score.total,
     correct: score.correct,
     percent: score.percent,
     byDomain: score.byDomain,
   };
-  const rows = items.map((i) => ({ attemptId: session.id, answeredAt: now, ...i }));
+  const rows = items.map((i) => ({ attemptId: session.id, answeredAt: end, ...i }));
 
   const stats = await storage.getStats();
   const updates = {};
   for (const row of rows) {
     if (row.chosen === null) continue;
-    updates[row.questionId] = applyAnswer(updates[row.questionId] ?? stats[row.questionId], row.correct, now);
+    updates[row.questionId] = applyAnswer(updates[row.questionId] ?? stats[row.questionId], row.correct, end);
   }
 
   await storage.saveAttempt(attempt);

@@ -43,7 +43,8 @@ export function setupPwa({ onUpdate }) {
   navigator.serviceWorker.register('sw.js').then((reg) => {
     const offer = (worker) => onUpdate(() => {
       applying = true;
-      worker.postMessage('SKIP_WAITING');
+      if (worker.state === 'activated') location.reload();
+      else worker.postMessage('SKIP_WAITING');
     });
     if (reg.waiting && hadController) offer(reg.waiting);
     reg.addEventListener('updatefound', () => {
@@ -57,7 +58,7 @@ export function setupPwa({ onUpdate }) {
 
   let reloading = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (!(hadController && applying && !reloading)) return;
+    if (!applying || reloading) return;
     reloading = true;
     location.reload();
   });

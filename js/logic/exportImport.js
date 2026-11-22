@@ -19,5 +19,24 @@ export function parseImport(text) {
   if (!Array.isArray(obj.attempts) || !Array.isArray(obj.answers) || !statsOk) {
     return { ok: false, error: 'Export file is missing progress data.' };
   }
+  const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+  const nums = (o, keys) => keys.every((k) => Number.isFinite(o[k]));
+  for (const a of obj.attempts) {
+    if (!isObj(a) || typeof a.id !== 'string' || !a.id
+      || !nums(a, ['startedAt', 'finishedAt', 'total', 'correct', 'percent'])) {
+      return { ok: false, error: 'Export file has a malformed attempt.' };
+    }
+  }
+  for (const r of obj.answers) {
+    if (!isObj(r) || typeof r.attemptId !== 'string' || typeof r.questionId !== 'string'
+      || typeof r.correct !== 'boolean' || !(typeof r.chosen === 'string' || r.chosen === null)) {
+      return { ok: false, error: 'Export file has a malformed answer.' };
+    }
+  }
+  for (const s of Object.values(obj.stats)) {
+    if (!isObj(s) || !nums(s, ['correct', 'wrong', 'streak', 'lastSeen'])) {
+      return { ok: false, error: 'Export file has malformed statistics.' };
+    }
+  }
   return { ok: true, data: { attempts: obj.attempts, answers: obj.answers, stats: obj.stats } };
 }

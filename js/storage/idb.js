@@ -39,8 +39,15 @@ export async function createIdbStorage() {
 
   async function write(stores, fn) {
     const tx = db.transaction(stores, 'readwrite');
-    fn(tx);
-    await txDone(tx);
+    const done = txDone(tx);
+    try {
+      fn(tx);
+    } catch (e) {
+      try { tx.abort(); } catch { /* already finished */ }
+      done.catch(() => {});
+      throw e;
+    }
+    await done;
   }
 
   return {
@@ -50,7 +57,7 @@ export async function createIdbStorage() {
     listAnswers: () => readAll('answers'),
     getStats,
     putStats: (map) => write('stats', (tx) => {
-      for (const [id, stat] of Object.entries(map)) tx.objectStore('stats').put({ id, ...stat });
+      for (const [id, stat] of Object.entries(map)) tx.objectStore('stats').put({ ...stat, id });
     }),
     async getActiveSession() {
       const row = await reqResult(db.transaction('meta').objectStore('meta').get(ACTIVE_KEY));
@@ -68,7 +75,7 @@ export async function createIdbStorage() {
       a.clear(); n.clear(); s.clear();
       d.attempts.forEach((x) => a.put(x));
       d.answers.forEach((x) => n.add(x));
-      for (const [id, stat] of Object.entries(d.stats)) s.put({ id, ...stat });
+      for (const [id, stat] of Object.entries(d.stats)) s.put({ ...stat, id });
     }),
     clearAll: () => write(['attempts', 'answers', 'stats', 'meta'], (tx) => {
       for (const name of ['attempts', 'answers', 'stats', 'meta']) tx.objectStore(name).clear();

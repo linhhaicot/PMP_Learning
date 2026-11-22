@@ -21,6 +21,9 @@ export async function homeScreen(ctx) {
   const today = attempts.filter((a) => dayKey(a.finishedAt) === dayKey(now)).length;
   const reviewCount = ctx.questions.filter((q) => needsReview(stats[q.id])).length;
 
+  const present = new Set(ctx.questions.flatMap((q) => q.tags ?? []));
+  const allTags = [...TAGS, ...[...present].filter((t) => !TAGS.includes(t)).sort()];
+
   const confirmDiscard = () => !active || confirm('Discard your unfinished session and start a new one?');
 
   async function start() {
@@ -73,11 +76,11 @@ export async function homeScreen(ctx) {
             type: 'range', min: MEDIUM_MIN, max: MEDIUM_MAX, value: state.medium,
             onInput: (e) => { state.medium = Number(e.target.value); e.target.parentElement.firstChild.textContent = `Questions: ${state.medium} `; },
           })) : null,
-        state.type === 'mock' ? h('p', { class: 'muted' }, '230 minutes. No feedback until you submit.') : null),
+        state.type === 'mock' ? h('p', { class: 'muted' }, `${SESSION_TYPES.mock.minutes} minutes. No feedback until you submit.`) : null),
       h('div', { class: 'card' },
         h('h2', {}, `Topics (${state.domains.size + state.tags.size === 0 ? 'all' : 'selected'})`),
         h('div', { class: 'row' }, DOMAINS.map((d) => chip(DOMAIN_LABELS[d], ctx.questions.filter((q) => q.domain === d).length, state.domains, d))),
-        h('div', { class: 'row' }, TAGS.map((t) => chip(t, ctx.questions.filter((q) => q.tags.includes(t)).length, state.tags, t))),
+        h('div', { class: 'row' }, allTags.map((t) => chip(t, ctx.questions.filter((q) => q.tags?.includes(t)).length, state.tags, t))),
         h('span', { class: 'muted' }, `${total} questions in the bank`)),
       h('button', { class: 'primary', onClick: start }, 'Start'),
       h('button', { disabled: reviewCount === 0, onClick: startReview }, `Review wrong answers (${reviewCount})`),

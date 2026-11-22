@@ -29,9 +29,10 @@ export async function resultScreen(ctx, [attemptId]) {
 
   const domainRows = DOMAINS.filter((d) => attempt.byDomain?.[d]).map((d) => {
     const s = attempt.byDomain[d];
+    const w = Math.max(0, Math.min(100, Number(s.percent) || 0));
     return h('div', { class: 'barrow' },
       h('span', {}, DOMAIN_LABELS[d]),
-      h('div', { class: 'track' }, h('div', { class: 'fill', style: `width:${s.percent}%` })),
+      h('div', { class: 'track' }, h('div', { class: 'fill', style: `width:${w}%` })),
       h('span', {}, `${s.percent}% (${s.correct}/${s.total})`));
   });
 

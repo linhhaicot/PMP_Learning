@@ -49,3 +49,14 @@ test('weeklyAccuracy buckets attempts into rolling 7-day windows', () => {
   assert.deepEqual(r[1], { weeksAgo: 0, total: 10, correct: 8, percent: 80 });
   assert.deepEqual(r[0], { weeksAgo: 1, total: 10, correct: 5, percent: 50 });
 });
+
+test('weeklyAccuracy skips attempts without a finite finishedAt', () => {
+  const now = day(20);
+  const r = weeklyAccuracy([
+    { finishedAt: NaN, total: 5, correct: 5 },
+    { finishedAt: 'x', total: 5, correct: 5 },
+    { total: 5, correct: 5 },
+    { finishedAt: now, total: 2, correct: 1 },
+  ], now);
+  assert.equal(r.reduce((n, b) => n + b.total, 0), 2);
+});

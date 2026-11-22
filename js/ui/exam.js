@@ -24,8 +24,14 @@ export async function examScreen(ctx) {
     finishing = true;
     clearInterval(timer);
     session = submit(session, Date.now());
-    const { attempt } = await finalizeAttempt(ctx.storage, session, ctx.byId, Date.now());
-    go('result/' + attempt.id);
+    try {
+      const { attempt } = await finalizeAttempt(ctx.storage, session, ctx.byId, Date.now());
+      go('result/' + attempt.id);
+    } catch (e) {
+      finishing = false;
+      timer = setInterval(tick, 1000);
+      ctx.toast('Could not save the result: ' + e.message);
+    }
   }
 
   function tick() {
@@ -34,7 +40,7 @@ export async function examScreen(ctx) {
     if (left === 0) finish();
   }
 
-  const timer = setInterval(tick, 1000);
+  let timer = setInterval(tick, 1000);
   ctx.cleanups.push(() => clearInterval(timer));
 
   const update = async (fn) => { session = fn(session); await save(); draw(); };

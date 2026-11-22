@@ -56,3 +56,18 @@ test('skips invalid questions and duplicate ids but keeps the rest', async () =>
 test('throws MANIFEST_UNAVAILABLE when the manifest cannot be fetched', async () => {
   await assert.rejects(loadBank(fakeFetch({})), /MANIFEST_UNAVAILABLE/);
 });
+
+test('preserves manifest order and warnings with parallel fetching', async () => {
+  const slow = (files, delays) => async (url) => {
+    await new Promise((r) => setTimeout(r, delays[url] ?? 0));
+    return fakeFetch(files)(url);
+  };
+  const files = {
+    'data/manifest.json': JSON.stringify({ dataVersion: 1, files: ['a.json', 'missing.json', 'b.json'] }),
+    'data/a.json': JSON.stringify([goodQ('x1'), goodQ('dup')]),
+    'data/b.json': JSON.stringify([goodQ('dup'), goodQ('x2')]),
+  };
+  const r = await loadBank(slow(files, { 'data/a.json': 30, 'data/b.json': 0 }));
+  assert.deepEqual(r.questions.map((q) => q.id), ['x1', 'dup', 'x2']);
+  assert.deepEqual(r.warnings, ['Skipped missing.json: HTTP 404', 'Skipped duplicate id dup in b.json']);
+});

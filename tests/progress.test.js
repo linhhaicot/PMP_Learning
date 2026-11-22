@@ -53,3 +53,15 @@ test('stats accumulate across attempts', async () => {
   }
   assert.deepEqual((await storage.getStats()).a, { correct: 1, wrong: 1, streak: 1, lastSeen: 10 });
 });
+
+test('finalizeAttempt caps finishedAt and duration at the exam deadline', async () => {
+  const storage = createMemoryStorage();
+  let s = createSession({ id: 'e1', type: 'mock', mode: 'exam', questionIds: ['a'], startedAt: 1000, minutes: 10, filter: {} });
+  assert.ok(s.deadline);
+  s = answer(s, 'a', 'B');
+  const late = s.deadline + 10 * 3600 * 1000;
+  const { attempt } = await finalizeAttempt(storage, s, byId, late);
+  assert.equal(attempt.finishedAt, s.deadline);
+  assert.equal(attempt.durationSec, 600);
+  assert.equal((await storage.listAnswers())[0].answeredAt, s.deadline);
+});

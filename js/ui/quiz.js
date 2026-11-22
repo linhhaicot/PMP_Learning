@@ -11,15 +11,29 @@ export async function quizScreen(ctx) {
   const root = h('div', { class: 'screen' });
   const save = () => ctx.storage.saveActiveSession(session);
 
-  async function onNext() {
+  let busy = false;
+  async function onNext(e) {
+    if (busy) return;
+    busy = true;
+    if (e?.currentTarget) e.currentTarget.disabled = true;
     if (session.index < session.questionIds.length - 1) {
-      session = next(session);
-      await save();
-      draw();
+      try {
+        session = next(session);
+        await save();
+        draw();
+      } finally {
+        busy = false;
+      }
       return;
     }
-    const { attempt } = await finalizeAttempt(ctx.storage, session, ctx.byId, Date.now());
-    go('result/' + attempt.id);
+    try {
+      const { attempt } = await finalizeAttempt(ctx.storage, session, ctx.byId, Date.now());
+      go('result/' + attempt.id); // busy stays set until navigation
+    } catch (err) {
+      busy = false;
+      draw();
+      ctx.toast('Could not save the result: ' + err.message);
+    }
   }
 
   function draw() {

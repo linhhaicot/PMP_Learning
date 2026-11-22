@@ -12,7 +12,7 @@ function download(filename, text) {
   document.body.append(a);
   a.click();
   a.remove();
-  URL.revokeObjectURL(url);
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 export async function settingsScreen(ctx) {
@@ -34,11 +34,15 @@ export async function settingsScreen(ctx) {
           h('button', {
             class: 'primary',
             onClick: async () => {
-              const data = await buildExport(ctx.storage, Date.now());
-              download(`pmp-progress-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(data));
-              writeLocal('lastExportAt', String(Date.now()));
-              ctx.toast('Progress exported.');
-              draw();
+              try {
+                const data = await buildExport(ctx.storage, Date.now());
+                download(`pmp-progress-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(data));
+                writeLocal('lastExportAt', String(Date.now()));
+                ctx.toast('Progress exported.');
+                draw();
+              } catch (e) {
+                ctx.toast('Export failed: ' + e.message);
+              }
             },
           }, 'Export'),
           h('label', {}, 'Import: ', h('input', {
@@ -46,22 +50,31 @@ export async function settingsScreen(ctx) {
             onChange: async (e) => {
               const file = e.target.files[0];
               if (!file) return;
-              const parsed = parseImport(await file.text());
-              if (!parsed.ok) { ctx.toast(parsed.error); e.target.value = ''; return; }
-              if (confirm('Importing replaces ALL current progress. Continue?')) {
-                await ctx.storage.importAll(parsed.data);
-                ctx.toast('Progress imported.');
+              const input = e.target;
+              try {
+                const parsed = parseImport(await file.text());
+                if (!parsed.ok) { ctx.toast(parsed.error); return; }
+                if (confirm('Importing replaces ALL current progress. Continue?')) {
+                  await ctx.storage.importAll(parsed.data);
+                  ctx.toast('Progress imported.');
+                }
+              } catch (err) {
+                ctx.toast('Import failed: ' + err.message);
+              } finally {
+                input.value = '';
               }
-              e.target.value = '';
             },
           })))),
       h('div', { class: 'card' },
         h('h2', {}, 'Data'),
         h('button', {
           onClick: async () => {
-            if (confirm('Delete ALL progress and history? This cannot be undone.')) {
+            if (!confirm('Delete ALL progress and history? This cannot be undone.')) return;
+            try {
               await ctx.storage.clearAll();
               ctx.toast('All progress deleted.');
+            } catch (e) {
+              ctx.toast('Delete failed: ' + e.message);
             }
           },
         }, 'Delete all progress')),

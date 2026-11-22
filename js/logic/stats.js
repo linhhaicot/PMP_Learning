@@ -38,6 +38,7 @@ export function weeklyAccuracy(attempts, now, weeks = 6) {
   const WEEK = 7 * 24 * 3600 * 1000;
   const buckets = Array.from({ length: weeks }, (_, i) => ({ weeksAgo: weeks - 1 - i, total: 0, correct: 0, percent: 0 }));
   for (const a of attempts) {
+    if (!Number.isFinite(a.finishedAt)) continue;
     const idx = Math.floor((now - a.finishedAt) / WEEK);
     if (idx < 0 || idx >= weeks) continue;
     const b = buckets[weeks - 1 - idx];

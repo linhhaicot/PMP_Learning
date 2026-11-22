@@ -19,13 +19,20 @@ export async function loadBank(fetchFn = (...a) => fetch(...a), base = 'data/') 
   const questions = [];
   const warnings = [];
   const seen = new Set();
-  for (const file of manifest.files ?? []) {
-    let list;
+  const files = manifest.files ?? [];
+  const results = await Promise.all(files.map(async (file) => {
     try {
-      list = await getJson(fetchFn, base + file);
+      const list = await getJson(fetchFn, base + file);
       if (!Array.isArray(list)) throw new Error('not an array');
+      return { list };
     } catch (e) {
-      warnings.push(`Skipped ${file}: ${e.message}`);
+      return { error: e };
+    }
+  }));
+  for (const [i, file] of files.entries()) {
+    const { list, error } = results[i];
+    if (error) {
+      warnings.push(`Skipped ${file}: ${error.message}`);
       continue;
     }
     for (const q of list) {
