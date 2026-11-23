@@ -4846,5 +4846,279 @@
     "answer": "A",
     "pmi_reasoning": "Agile ưu tiên giá trị cho khách hàng; dùng dữ liệu về giá trị đã giao để đối thoại với stakeholder, thay vì chỉ bám chi phí hay kế hoạch ban đầu. (giải thích bổ sung)",
     "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "stakeholders-0124",
+    "domain": "stakeholders",
+    "tags": [
+      "people",
+      "communication",
+      "ethics"
+    ],
+    "question": "A project manager realizes that an email intended for a specific team member has been mistakenly sent to the entire global project team. This email contains critical feedback regarding a recent incident. What should the project manager do first?",
+    "question_vi": "PM lỡ gửi email phê bình một thành viên cho cả team toàn cầu. PM nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ignore the mistake and assume that team members will understand the situation.",
+        "text_vi": "Phớt lờ sai sót và cho rằng các thành viên sẽ hiểu tình huống.",
+        "why": "Sai: phớt lờ làm thông tin nhạy cảm tiếp tục lan, team suy diễn, thành viên bị tổn thương; đây là né tránh (avoid) và vi phạm accountability."
+      },
+      {
+        "key": "B",
+        "text": "Acknowledge the mistake and apologize for any unintended consequences.",
+        "text_vi": "Thừa nhận sai sót và xin lỗi về mọi hậu quả ngoài ý muốn.",
+        "why": "Đúng: lỗi đã xảy ra và cả team đã nhận email nên không thể lấy lại niềm tin bằng im lặng. Code of Ethics của PMI đề cao responsibility và honesty, PM nhận lỗi trước rồi mới xử lý hậu quả. Lời xin lỗi công khai bảo vệ uy tín của PM và phần nào phẩm giá của người bị nêu tên."
+      },
+      {
+        "key": "C",
+        "text": "Request that the unintended email recipients delete the message without reading it.",
+        "text_vi": "Yêu cầu những người nhận nhầm xóa email mà không đọc.",
+        "why": "Sai: không thực tế vì họ đã đọc rồi và nghe như che giấu; kiểm soát thông tin kém hiệu quả."
+      },
+      {
+        "key": "D",
+        "text": "Send a private message to the team member apologizing for the critical feedback.",
+        "text_vi": "Gửi tin nhắn riêng cho thành viên đó để xin lỗi về lời phê bình.",
+        "why": "Gần đúng nhưng là bước sau: đúng việc nhưng sai thứ tự và quy mô, vì cả team đã thấy nên cần nhận lỗi trước mặt cả team; có thể làm sau đó."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "PM mắc lỗi thì nhận lỗi và xin lỗi trước, rồi mới sửa hậu quả với người liên quan. Quy trình chuẩn PMI: Code of Ethics (responsibility, honesty). Phạm vi: ECO People, Support team performance / Build shared understanding; PMBOK 6 Manage Communications; PMBOK 7 Team, Stakeholders.",
+    "source": "LMS QuizPMA De2 2026-11-22"
+  },
+  {
+    "id": "stakeholders-0125",
+    "domain": "stakeholders",
+    "tags": [
+      "people",
+      "stakeholders"
+    ],
+    "question": "During the planning phase, a project requires extensive data collection and analysis. To speed up the process, the sponsor asks the project manager to skip the scheduled focus group discussion and brainstorming sessions. What should the project manager do next?",
+    "question_vi": "Sponsor muốn bỏ focus group và brainstorming để nhanh hơn. PM làm gì tiếp theo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Escalate the issue to the project steering committee for review and guidance.",
+        "text_vi": "Báo cáo vấn đề lên steering committee để xem xét và hướng dẫn.",
+        "why": "Sai: escalate trước khi nói chuyện với sponsor là quá sớm."
+      },
+      {
+        "key": "B",
+        "text": "Acknowledge the sponsor’s request and proceed by skipping the planned sessions as instructed",
+        "text_vi": "Ghi nhận yêu cầu của sponsor và tiến hành bỏ các buổi đã lên kế hoạch theo chỉ đạo.",
+        "why": "Sai: làm theo mù quáng, hậu quả là thiếu yêu cầu và dễ phải làm lại."
+      },
+      {
+        "key": "C",
+        "text": "Inform the sponsor that skipping the sessions will jeopardize the project.",
+        "text_vi": "Thông báo với sponsor rằng việc bỏ các buổi sẽ gây nguy hại cho dự án.",
+        "why": "Sai: khẳng định áp đặt, không tìm hiểu nguyên nhân, dễ khiến sponsor chống đối (giao tiếp một chiều)."
+      },
+      {
+        "key": "D",
+        "text": "Meet with the sponsor to understand the time constraints and discuss risks of skipping the sessions.",
+        "text_vi": "Gặp sponsor để hiểu các ràng buộc thời gian và thảo luận rủi ro của việc bỏ các buổi.",
+        "why": "Đúng: chưa có thay đổi baseline, sponsor yêu cầu do áp lực thời gian. PMI: hiểu bối cảnh trước rồi trao đổi trade-off để cùng quyết định. PM và sponsor làm việc trực tiếp; escalate lên steering committee là quá sớm."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Sponsor đòi cắt bước thì gặp, hỏi nguyên nhân, nêu rủi ro bằng dữ kiện; không từ chối cứng, không làm theo, không escalate. Phạm vi: ECO People, Engage stakeholders / Manage conflict; PMBOK 6 Manage Stakeholder Engagement, Collect Requirements; PMBOK 7 Stakeholders.",
+    "source": "LMS QuizPMA De2 2026-11-22"
+  },
+  {
+    "id": "stakeholders-0126",
+    "domain": "stakeholders",
+    "tags": [
+      "people",
+      "stakeholders"
+    ],
+    "question": "A project team is in the early stages of defining the business case for the project, and their discussions about competing priorities have tended to become chaotic and unproductive. To align all the stakeholder expectations into a clearly articulated business case, the project manager needs to facilitate discussions that will equalize participation and minimize dominance by the more vocal stakeholders. What should the project manager do?",
+    "question_vi": "Thảo luận business case lộn xộn, người nói to lấn át. PM cần facilitate để cân bằng sự tham gia và hạn chế sự chi phối. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pause the discussions briefly to emphasize the rules for self-governance.",
+        "text_vi": "Tạm dừng thảo luận ngắn để nhấn mạnh các quy tắc tự quản.",
+        "why": "Sai: chỉ nhắc luật mà không đổi cách thảo luận nên người nói to vẫn chi phối (ground rules)."
+      },
+      {
+        "key": "B",
+        "text": "Form focus groups to help elicit a clearer sense of the diverse preferences.",
+        "text_vi": "Lập các focus group để làm rõ hơn các ưu tiên đa dạng.",
+        "why": "Sai: focus group là kỹ thuật thu thập ý kiến (elicitation), không phải cơ chế ra quyết định; nhóm nhỏ vẫn có thể bị chi phối, chưa giải quyết mục tiêu \"equalize\"."
+      },
+      {
+        "key": "C",
+        "text": "Bring in a neutral third party to mediate an agreement among the participants.",
+        "text_vi": "Mời một bên thứ ba trung lập hòa giải để đạt thỏa thuận giữa các thành viên.",
+        "why": "Sai: quá sớm và vượt mức cần thiết; PM tự facilitate được (mediation)."
+      },
+      {
+        "key": "D",
+        "text": "Use the nominal group technique to facilitate group decision-making.",
+        "text_vi": "Dùng nominal group technique để hỗ trợ việc ra quyết định nhóm.",
+        "why": "Đúng: vấn đề là cách thảo luận bị chi phối, không phải thiếu ý tưởng. Nominal group technique: mỗi người viết ý tưởng riêng, chia sẻ lần lượt, rồi xếp hạng/biểu quyết, nên cân bằng tiếng nói và kết thúc bằng quyết định; PM facilitate, mọi stakeholder tham gia bình đẳng."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Từ khóa \"equalize participation / minimize dominance\" thì chọn nominal group technique; chọn kỹ thuật phù hợp mục tiêu (focus group là elicitation, không phải ra quyết định). Phạm vi: ECO People - Build shared understanding / Manage conflict; PMBOK 6: Collect Requirements (group decision-making techniques); PMBOK 7: Stakeholders.",
+    "source": "LMS QuizPMA De3 2026-11-22"
+  },
+  {
+    "id": "stakeholders-0127",
+    "domain": "stakeholders",
+    "tags": [
+      "people",
+      "business-environment"
+    ],
+    "question": "A university expanding its distance learning offerings is modernizing teaching methods to support virtual education. The project manager has assessed organizational culture and identified resistance patterns through structured stakeholder interviews. With key cultural barriers now understood, change activities need to be aligned with stakeholder expectations. What should the project manager do next?",
+    "question_vi": "Trường đại học mở rộng đào tạo từ xa. PM đã đánh giá văn hóa tổ chức và nhận diện các mẫu kháng cự qua phỏng vấn stakeholder. Đã hiểu rào cản văn hóa, cần gắn các hoạt động thay đổi với kỳ vọng stakeholder. Bước tiếp theo PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Draft a summary of stakeholder concerns and circulate it to team leads in each department.",
+        "text_vi": "Soạn bản tóm tắt các mối quan ngại của stakeholder và gửi cho các team lead ở từng phòng ban.",
+        "why": "Sai: truyền thông một chiều, chưa xin phản hồi (giao tiếp)."
+      },
+      {
+        "key": "B",
+        "text": "Develop training based on anticipated shifts in technology to support virtual delivery.",
+        "text_vi": "Xây dựng đào tạo dựa trên các thay đổi công nghệ dự kiến để hỗ trợ giảng dạy trực tuyến.",
+        "why": "Sai: nhảy sang giải pháp đào tạo khi chưa căn chỉnh với stakeholder."
+      },
+      {
+        "key": "C",
+        "text": "Elicit stakeholder feedback and align proposed changes with stakeholder values.",
+        "text_vi": "Thu thập phản hồi của stakeholder và căn chỉnh các thay đổi đề xuất với giá trị của stakeholder.",
+        "why": "Đúng: dữ liệu đã có, cần chuyển thành thay đổi phù hợp với giá trị của stakeholder. Quy trình: đánh giá, thu thập phản hồi, rồi điều chỉnh thay đổi; làm việc trực tiếp với stakeholder vì họ là người chịu thay đổi."
+      },
+      {
+        "key": "D",
+        "text": "Record stakeholder input in the corporate knowledge repository for future reference.",
+        "text_vi": "Ghi nhận ý kiến stakeholder vào kho tri thức của tổ chức để tham khảo sau này.",
+        "why": "Sai: lưu trữ (knowledge management) không phải hành động tiếp theo."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Đã đánh giá xong thì lấy phản hồi và căn chỉnh thay đổi, đừng chỉ ghi chép hay đào tạo ngay. Phạm vi: ECO Business Environment - Support organizational change; PMBOK 6: Manage Stakeholder Engagement; PMBOK 7: Stakeholders.",
+    "source": "LMS QuizPMA De3 2026-11-22"
+  },
+  {
+    "id": "stakeholders-0128",
+    "domain": "stakeholders",
+    "tags": [
+      "process",
+      "communication"
+    ],
+    "question": "A project within a strategic program is using a newly adopted estimation technique. During a program review, the program manager identifies that the project’s internal forecast shows a delay, while the latest status report indicates the project is on track. The program manager raises a concern about the discrepancy in status reporting. What should the project manager have done to avoid this situation?",
+    "question_vi": "Một dự án trong chương trình chiến lược dùng kỹ thuật ước lượng mới. Dự báo nội bộ cho thấy trễ nhưng báo cáo trạng thái nói đúng tiến độ; program manager nêu mối lo về sự không nhất quán. Lẽ ra PM phải làm gì để tránh tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Continue using the previous estimation method to maintain consistency across project and program reports.",
+        "text_vi": "Tiếp tục dùng phương pháp ước lượng cũ để giữ nhất quán giữa báo cáo dự án và chương trình.",
+        "why": "Sai: từ bỏ cải tiến thay vì giải quyết sự không nhất quán (né tránh)."
+      },
+      {
+        "key": "B",
+        "text": "Provide detailed training to the program manager on how the new forecasting method works in practice.",
+        "text_vi": "Đào tạo chi tiết cho program manager về cách phương pháp dự báo mới vận hành trong thực tế.",
+        "why": "Sai: đẩy trách nhiệm sang người nhận; vấn đề là tài liệu chưa đồng bộ."
+      },
+      {
+        "key": "C",
+        "text": "Align project documentation with the new estimation technique and communicate the change.",
+        "text_vi": "Căn chỉnh tài liệu dự án với kỹ thuật ước lượng mới và thông báo thay đổi.",
+        "why": "Đúng: báo cáo dùng phương pháp cũ trong khi dự báo dùng phương pháp mới; cập nhật tài liệu và truyền thông thay đổi để các bên hiểu cùng một cách, program manager nhận thông tin nhất quán."
+      },
+      {
+        "key": "D",
+        "text": "Verify that the program manager has the required background to interpret project estimates correctly.",
+        "text_vi": "Xác minh program manager có đủ nền tảng để diễn giải đúng các ước lượng của dự án.",
+        "why": "Sai: nghi ngờ năng lực người nhận, không giải quyết nguyên nhân (stakeholder)."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Đổi phương pháp thì cập nhật tài liệu và thông báo thay đổi (hành động phòng ngừa, \"have done\"). Phạm vi: ECO Process - Plan and manage schedule / Communications; PMBOK 6: Manage Communications, Estimate Activity Durations; PMBOK 7: Planning, Measurement.",
+    "source": "LMS QuizPMA De3 2026-11-22"
+  },
+  {
+    "id": "stakeholders-0129",
+    "domain": "stakeholders",
+    "tags": [
+      "people"
+    ],
+    "question": "A project manager is leading a complex digital transformation initiative involving multiple business units with conflicting priorities and success metrics. Early stakeholder interviews reveal significant disagreement about project scope and expected outcomes. Senior leadership is pressuring for a quick consensus to avoid further delays, while different departments have competing visions for the final solution. What approach should the project manager take to build alignment and establish a unified project vision?",
+    "question_vi": "Nhiều đơn vị có ưu tiên và chỉ số thành công mâu thuẫn, lãnh đạo muốn đồng thuận nhanh. PM nên tiếp cận thế nào để tạo sự đồng thuận và tầm nhìn chung của dự án?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Facilitate collaborative workshops with stakeholders to identify common goals and resolve priorities.",
+        "text_vi": "Facilitate các workshop hợp tác với stakeholder để xác định mục tiêu chung và giải quyết các ưu tiên.",
+        "why": "Đúng: bất đồng về phạm vi và kết quả nên cần sự cam kết của các bên; facilitation và collaboration giúp các bên cùng tạo tầm nhìn nên có ownership; PM chỉ điều phối."
+      },
+      {
+        "key": "B",
+        "text": "Work with the project sponsor to define the official vision and communicate it to stakeholders.",
+        "text_vi": "Làm việc với project sponsor để định nghĩa tầm nhìn chính thức và truyền đạt cho stakeholder.",
+        "why": "Sai: áp đặt từ trên xuống, thiếu cam kết (top-down)."
+      },
+      {
+        "key": "C",
+        "text": "Conduct individual stakeholder meetings to understand perspectives and develop a compromise vision.",
+        "text_vi": "Tổ chức các cuộc họp riêng với từng stakeholder để hiểu quan điểm và xây dựng tầm nhìn thỏa hiệp.",
+        "why": "Sai: các cuộc họp riêng không tạo ra sự thống nhất chung (compromise)."
+      },
+      {
+        "key": "D",
+        "text": "Engage an external facilitator to lead visioning sessions and help stakeholders reach consensus.",
+        "text_vi": "Thuê facilitator bên ngoài dẫn dắt các buổi xây dựng tầm nhìn và giúp stakeholder đạt đồng thuận.",
+        "why": "Sai: PM tự facilitate được; thuê ngoài là quá mức."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Nhiều bên bất đồng cần tầm nhìn chung thì dùng workshop hợp tác. Phạm vi: ECO People - Build shared understanding / Engage stakeholders; PMBOK 6: Manage Stakeholder Engagement; PMBOK 7: Stakeholders.",
+    "source": "LMS QuizPMA De3 2026-11-22"
+  },
+  {
+    "id": "stakeholders-0130",
+    "domain": "stakeholders",
+    "tags": [
+      "people",
+      "agile",
+      "stakeholders"
+    ],
+    "question": "An agile project is in its first of 12 iterations, and each iteration lasts two weeks. In the first iteration review meeting, the stakeholders requested monthly reports instead of attending regular iteration reviews. What should the project manager do?",
+    "question_vi": "Một dự án agile đang ở iteration đầu tiên trong 12 iteration, mỗi iteration kéo dài hai tuần. Trong buổi iteration review đầu tiên, các stakeholder đề nghị nhận báo cáo hàng tháng thay vì tham dự các iteration review định kỳ. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Survey the stakeholders and request their preferred alternative reporting methods.",
+        "text_vi": "Khảo sát stakeholder và hỏi phương thức báo cáo thay thế mà họ ưa thích.",
+        "why": "Sai: hỏi ý kiến nhưng chưa giải quyết hiểu lầm gốc về giá trị của review."
+      },
+      {
+        "key": "B",
+        "text": "Develop monthly reports summarizing multiple iterations to maintain transparency.",
+        "text_vi": "Lập báo cáo hàng tháng tóm tắt nhiều iteration để duy trì tính minh bạch.",
+        "why": "Sai: chiều theo yêu cầu, kiểu báo cáo waterfall và mất phản hồi sớm."
+      },
+      {
+        "key": "C",
+        "text": "Coach stakeholders on agile principles and help them understand the value of attending iteration review meetings.",
+        "text_vi": "Coach stakeholder về các nguyên tắc agile và giúp họ hiểu giá trị của việc tham dự iteration review.",
+        "why": "Đúng: stakeholder chưa hiểu giá trị của review, nếu bỏ sẽ mất vòng phản hồi. Theo tinh thần servant leader, PM coach và giải thích giá trị, không áp đặt và không buông; product owner cũng hưởng lợi từ phản hồi."
+      },
+      {
+        "key": "D",
+        "text": "Allow stakeholders to skip iteration reviews and ask them to review dashboards instead of monthly reports.",
+        "text_vi": "Cho phép stakeholder bỏ iteration review và yêu cầu họ xem dashboard thay vì báo cáo hàng tháng.",
+        "why": "Sai: từ bỏ review trực tiếp; information radiator không thay được review."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi stakeholder muốn bỏ một thực hành agile, hãy coach về giá trị của thực hành đó (phản hồi thường xuyên), không chiều theo và không né tránh. Phạm vi: ECO People - Engage stakeholders; PMBOK 6: Manage Stakeholder Engagement; PMBOK 7: Stakeholders, Development approach.",
+    "source": "LMS QuizPMA De4 2026-11-22"
   }
 ]

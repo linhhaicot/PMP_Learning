@@ -1767,5 +1767,44 @@
     "answer": "D",
     "pmi_reasoning": "Muốn giá trị đều và khách hàng ủng hộ thì giao qua nhiều iteration, không phát hành một lần cuối.",
     "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0046",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "agile"
+    ],
+    "question": "A project manager presents the cumulative flow diagram during a sprint review, showing that the \"In Progress\" band has continued to grow over the last several sprints, while the \"Done\" band has not increased in the past three sprints. The sponsor is concerned about potential delays, the scrum master notes possible bottlenecks, and the product owner worries that stakeholder confidence may be lost. What should the project manager do? (Refer to the diagram)",
+    "question_vi": "CFD cho thấy dải \"In Progress\" phình ra trong nhiều sprint, \"Done\" không tăng suốt 3 sprint. PM nên làm gì? (Xem sơ đồ; sơ đồ không có trong nguồn.)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Allocate additional resources to the team to accelerate throughput and reduce the work-in-progress inventory.",
+        "text_vi": "Phân bổ thêm nguồn lực cho team để tăng throughput và giảm lượng work-in-progress.",
+        "why": "Sai: thêm người vào dòng đang tắc làm tăng chi phí phối hợp, chưa chắc tăng throughput."
+      },
+      {
+        "key": "B",
+        "text": "Extend the current sprint's timeline to give the team more time to complete any pending work items.",
+        "text_vi": "Kéo dài thời gian của sprint hiện tại để team có thêm thời gian hoàn thành các công việc còn dở.",
+        "why": "Sai: sprint là timebox cố định, kéo dài phá nhịp Scrum và không xử lý nguyên nhân."
+      },
+      {
+        "key": "C",
+        "text": "Review the team’s work-in-progress limits to address the bottlenecks identified three sprints ago.",
+        "text_vi": "Xem lại các work-in-progress limit của team để xử lý các nút thắt đã được xác định từ ba sprint trước.",
+        "why": "Đúng: WIP tăng mà không có việc hoàn thành cho thấy team bắt đầu quá nhiều việc, dòng bị tắc. Dùng dữ liệu CFD để cải tiến quy trình: giới hạn WIP, hoàn thành việc đang làm trước khi bắt đầu việc mới; PM cùng team và scrum master điều chỉnh."
+      },
+      {
+        "key": "D",
+        "text": "Prioritize and reduce backlog items to reallocate resources toward completing the key items from two sprints ago.",
+        "text_vi": "Ưu tiên và giảm các hạng mục backlog để phân bổ lại nguồn lực nhằm hoàn thành các hạng mục chính từ hai sprint trước.",
+        "why": "Sai: cắt backlog không làm giảm số việc đang dở (WIP)."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "CFD có 'In Progress' phình ra và 'Done' phẳng thì siết WIP limit, hoàn thành việc dở trước. Phạm vi: ECO Process, Plan and manage schedule / Agile practices; PMBOK 6 Control Schedule (Agile Practice Guide); PMBOK 7 Delivery, Measurement.",
+    "source": "LMS QuizPMA De2 2026-11-22"
   }
 ]

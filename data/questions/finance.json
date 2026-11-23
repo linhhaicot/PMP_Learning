@@ -587,5 +587,44 @@
     "answer": "B",
     "pmi_reasoning": "Sponsor từ chối thêm ngân sách thì cùng stakeholder tìm phương án trong ràng buộc, không tự chi thêm. Lưu ý: đáp án này có thể gây tranh cãi; key ưu tiên hợp tác tìm giải pháp ngân sách linh hoạt trong ràng buộc, không tiếp tục thuyết phục sponsor.",
     "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "finance-0016",
+    "domain": "finance",
+    "tags": [
+      "process",
+      "cost"
+    ],
+    "question": "A project has a total of 200 story points, and 120 story points have been completed. If the cost per story point is $150, what is the earned value (EV)?",
+    "question_vi": "Dự án có tổng 200 story point, đã hoàn thành 120. Nếu chi phí mỗi story point là $150 thì earned value (EV) là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "$12,000",
+        "text_vi": "$12.000",
+        "why": "Sai: $12.000 = 80 × $150, tức dùng nhầm phần còn lại."
+      },
+      {
+        "key": "B",
+        "text": "$18,000",
+        "text_vi": "$18.000",
+        "why": "Đúng: BAC = 200 × $150 = $30.000; % hoàn thành = 120 ÷ 200 = 60%; EV = 60% × $30.000 = $18.000 (hoặc 120 × $150)."
+      },
+      {
+        "key": "C",
+        "text": "$22,500",
+        "text_vi": "$22.500",
+        "why": "Sai: $22.500 = 150 × $150, không có căn cứ."
+      },
+      {
+        "key": "D",
+        "text": "$30,000",
+        "text_vi": "$30.000",
+        "why": "Sai: $30.000 chính là BAC (tổng ngân sách), không phải EV."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "EV = % hoàn thành × BAC = 60% × $30.000 = $18.000; đáp án D là BAC, đây là con số bẫy. Phạm vi: ECO Process - Plan and manage budget; PMBOK 6: Control Costs (EVM); PMBOK 7: Measurement.",
+    "source": "LMS QuizPMA De3 2026-11-22"
   }
 ]

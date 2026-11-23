@@ -5013,5 +5013,200 @@
     "answer": "B",
     "pmi_reasoning": "Thông tin chưa có nhưng được chỉ đạo tiếp tục thì ghi nhận thành giả định trong assumption log. Lưu ý (review): câu này có thể gây tranh cãi; C nghe hợp lý nhưng không thể lập chiến lược cho hướng dẫn chưa tồn tại; key yêu cầu ghi nhận giả định rồi tiếp tục. Giữ đáp án theo file câu hỏi.",
     "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "governance-0128",
+    "domain": "governance",
+    "tags": [
+      "business-environment",
+      "governance"
+    ],
+    "question": "A financial institution is launching a cross-departmental initiative that needs to comply with regional governance requirements. The CEO has authorized a project manager to draft the charter. The project management office (PMO) has provided organizational process assets (OPAs) that include governance structures, reporting periods, and escalation procedures. The project manager must ensure alignment with governance. What should the project manager do first?",
+    "question_vi": "PM được CEO ủy quyền soạn charter, PMO đã cấp OPAs về governance. PM phải bám governance, nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Develop a risk management plan to identify compliance risks before charter approval.",
+        "text_vi": "Lập risk management plan để nhận diện rủi ro tuân thủ trước khi charter được duyệt.",
+        "why": "Sai: risk management plan nằm ở giai đoạn Planning, sau khi có charter được duyệt (Plan Risk Management)."
+      },
+      {
+        "key": "B",
+        "text": "Request departmental communication guidelines from business analysts to support coordination.",
+        "text_vi": "Yêu cầu business analyst cung cấp hướng dẫn giao tiếp của các phòng ban để hỗ trợ phối hợp.",
+        "why": "Sai: không liên quan đến governance và PMO đã cấp sẵn OPAs, hỏi thêm là thừa."
+      },
+      {
+        "key": "C",
+        "text": "Prepare a stakeholder engagement plan to promote alignment in governance across departments.",
+        "text_vi": "Chuẩn bị stakeholder engagement plan để thúc đẩy sự thống nhất về governance giữa các phòng ban.",
+        "why": "Sai: quá sớm so với charter và không giải quyết yêu cầu governance (Plan Stakeholder Engagement)."
+      },
+      {
+        "key": "D",
+        "text": "Apply PMO governance templates and procedures when drafting the charter to ensure compliance.",
+        "text_vi": "Áp dụng template và quy trình governance của PMO khi soạn charter để đảm bảo tuân thủ.",
+        "why": "Đúng: dự án mới, charter chưa xong nên yêu cầu governance là ràng buộc đầu vào. Develop Project Charter dùng OPAs và EEFs làm input; dùng template/quy trình PMO đảm bảo tuân thủ ngay từ đầu. CEO cấp thẩm quyền, PMO sở hữu governance nên PM không cần hỏi thêm ai."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Đang ở Initiating: 'draft the charter' + có OPAs thì áp dụng template/quy trình của tổ chức trước. Phạm vi: ECO Business Environment, Compliance / Governance; PMBOK 6 Develop Project Charter; PMBOK 7 Governance performance domain.",
+    "source": "LMS QuizPMA De2 2026-11-22"
+  },
+  {
+    "id": "governance-0129",
+    "domain": "governance",
+    "tags": [
+      "business-environment",
+      "governance"
+    ],
+    "question": "During the sign-off phase of a strategic project, the project manager struggled to justify unexpected additional costs. These expenses could not be clearly connected to the business value gained from the project's successful completion. What should the project manager have done earlier to prevent being unable to justify the extra costs?",
+    "question_vi": "Lúc nghiệm thu, PM không giải thích được chi phí phát sinh vì không nối được với giá trị kinh doanh. Lẽ ra PM phải làm gì sớm hơn?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Aligned the additional costs with the anticipated benefits outlined in the original business case to justify the variance.",
+        "text_vi": "Gắn chi phí phát sinh với các lợi ích kỳ vọng nêu trong business case ban đầu để biện minh cho chênh lệch.",
+        "why": "Sai: là ghép số liệu sau sự việc để biện minh, không phải hành động 'earlier'."
+      },
+      {
+        "key": "B",
+        "text": "Tracked and evaluated the realization of business benefits throughout the project life cycle against the baseline defined in the business case.",
+        "text_vi": "Theo dõi và đánh giá việc hiện thực hóa lợi ích kinh doanh trong suốt vòng đời dự án so với baseline xác định trong business case.",
+        "why": "Đúng: khoảng trống là không theo dõi benefit khi chi phí phát sinh nên không còn dữ liệu giải trình. Benefits management đo lường định kỳ so với business case, báo cáo và điều chỉnh sớm; PM theo dõi, sponsor/business owner chịu trách nhiệm benefits và quyết định khi lệch."
+      },
+      {
+        "key": "C",
+        "text": "Conducted a post-implementation benefits realization review to assess organizational improvements and validate achieved outcomes.",
+        "text_vi": "Thực hiện đánh giá hiện thực hóa lợi ích sau triển khai để đánh giá cải thiện của tổ chức và xác nhận kết quả đạt được.",
+        "why": "Sai: diễn ra sau dự án, vẫn muộn so với yêu cầu 'earlier'."
+      },
+      {
+        "key": "D",
+        "text": "Communicated non-financial or intangible benefits such as enhanced customer satisfaction and reputation as key indicators of value realization.",
+        "text_vi": "Truyền thông các lợi ích phi tài chính hoặc vô hình như sự hài lòng của khách hàng và uy tín làm chỉ số chính của việc hiện thực hóa giá trị.",
+        "why": "Sai: truyền thông không thay được việc đo lường và đối chiếu với baseline."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "'Should have done earlier' + giá trị/chi phí thì theo dõi benefits liên tục so với baseline của business case, không chờ cuối dự án. Phạm vi: ECO Business Environment, Support organizational change; PMBOK 6 Monitor and Control Project Work; PMBOK 7 Measurement, Delivery.",
+    "source": "LMS QuizPMA De2 2026-11-22"
+  },
+  {
+    "id": "governance-0130",
+    "domain": "governance",
+    "tags": [
+      "process",
+      "communication",
+      "ethics"
+    ],
+    "question": "Two dependent projects are currently behind schedule, jeopardizing an upcoming integration milestone. The sponsor tells the project manager to maintain green status to protect executive perception. The project management office warns dependency risk is material and cannot be ignored. The client requests a realistic integration forecast with mitigation measures. What should the project manager do?",
+    "question_vi": "Hai dự án phụ thuộc nhau đều trễ. Sponsor muốn giữ trạng thái xanh; PMO cảnh báo rủi ro phụ thuộc; client cần dự báo thực tế kèm biện pháp giảm thiểu.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Report green status to align with the sponsor’s request and use earned value management to forecast schedule.",
+        "text_vi": "Báo cáo trạng thái xanh theo yêu cầu của sponsor và dùng earned value management để dự báo tiến độ.",
+        "why": "Sai: báo xanh khi thực tế đang trễ là thiếu trung thực, vi phạm đạo đức nghề nghiệp (Code of Ethics: honesty)."
+      },
+      {
+        "key": "B",
+        "text": "Report red status immediately and suspend all dependent work until full alignment is restored across projects.",
+        "text_vi": "Báo cáo trạng thái đỏ ngay lập tức và tạm dừng mọi công việc phụ thuộc cho đến khi các dự án được căn chỉnh đầy đủ.",
+        "why": "Sai: phản ứng quá mức; dừng toàn bộ công việc phụ thuộc làm trễ thêm."
+      },
+      {
+        "key": "C",
+        "text": "Report yellow status, highlight dependency risks, and present an updated forecast with recovery actions.",
+        "text_vi": "Báo cáo trạng thái vàng, nêu bật các rủi ro phụ thuộc và trình bày dự báo cập nhật cùng các hành động phục hồi.",
+        "why": "Đúng: trễ đã xảy ra và rủi ro phụ thuộc là thật nhưng chưa tới mức khủng hoảng nên yellow là mức phản ánh đúng. Báo cáo minh bạch, nêu rủi ro, đưa dự báo cập nhật và kế hoạch phục hồi; sponsor, PMO và client cùng có một bức tranh, client nhận đúng thứ họ yêu cầu."
+      },
+      {
+        "key": "D",
+        "text": "Report yellow status, reevaluate the critical path, and adjust as necessary to aid schedule recovery.",
+        "text_vi": "Báo cáo trạng thái vàng, đánh giá lại đường găng và điều chỉnh khi cần để hỗ trợ phục hồi tiến độ.",
+        "why": "Gần đúng nhưng thiếu: có yellow là đúng, nhưng chỉ xử lý nội bộ (Control Schedule), không nêu rủi ro phụ thuộc và không đưa dự báo kèm biện pháp cho client như yêu cầu."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi sponsor đòi \"giữ xanh\", PM báo trạng thái đúng thực tế, kèm rủi ro, dự báo và hành động phục hồi. Quy trình PMI: báo cáo minh bạch, nêu rủi ro, dự báo cập nhật, kế hoạch phục hồi. Phạm vi: ECO Process - Communicate project status / Ethics; PMBOK 6: Monitor Communications, Report Performance; PMBOK 7: Measurement, Stakeholders.",
+    "source": "LMS QuizPMA De3 2026-11-22"
+  },
+  {
+    "id": "governance-0131",
+    "domain": "governance",
+    "tags": [
+      "business-environment"
+    ],
+    "question": "A solar energy company needs to adapt to an energy market marked by rapid technological shifts, government incentives, and policy uncertainty. The sponsor stresses that strategic decisions must deliver clear customer value while safeguarding the organization’s long-term resilience. The manufacturing lead emphasizes that agreed-upon solutions must remain achievable within operational capacity. Stakeholders emphasize the need for decisions that are both practical and innovative. What should the project manager do?",
+    "question_vi": "Công ty năng lượng mặt trời cần thích ứng với thị trường biến động và cần quyết định chiến lược mang lại giá trị khách hàng, khả thi và sáng tạo. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Collaborate with internal stakeholders to define and prioritize the value that components' outcomes should deliver.",
+        "text_vi": "Hợp tác với các stakeholder nội bộ để xác định và ưu tiên giá trị mà kết quả của các thành phần cần mang lại.",
+        "why": "Đúng: có nhiều mục tiêu cạnh tranh nên cần thống nhất giá trị trước khi chọn giải pháp (value-driven); sponsor và manufacturing lead cho biết kỳ vọng và năng lực thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Gather input from external industry sources to supplement organizational strategic decision-making processes.",
+        "text_vi": "Thu thập thông tin từ các nguồn ngành bên ngoài để bổ sung cho quy trình ra quyết định chiến lược của tổ chức.",
+        "why": "Sai: bổ trợ nhưng chưa giải quyết việc thống nhất giá trị nội bộ (EEF)."
+      },
+      {
+        "key": "C",
+        "text": "Assess the project value, determine potential benefits and costs with stakeholders, and record the outcomes in the project plan.",
+        "text_vi": "Đánh giá giá trị dự án, xác định lợi ích và chi phí tiềm năng cùng stakeholder và ghi kết quả vào kế hoạch dự án.",
+        "why": "Sai: dựa trên giá trị chưa được xác định; ghi vào kế hoạch là bước sau (planning)."
+      },
+      {
+        "key": "D",
+        "text": "Perform a high-level risk analysis to estimate project uncertainties and potential return on investment (ROI).",
+        "text_vi": "Thực hiện phân tích rủi ro mức cao để ước tính các bất định của dự án và lợi tức đầu tư (ROI) tiềm năng.",
+        "why": "Sai: chỉ phân tích rủi ro/ROI, bỏ qua yếu tố giá trị khách hàng."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Quyết định chiến lược nhiều bên thì cùng stakeholder xác định và ưu tiên giá trị trước, rồi mới đánh đổi. Phạm vi: ECO Business Environment - Evaluate business value / Support organizational change; PMBOK 7: Value delivery, Stakeholders.",
+    "source": "LMS QuizPMA De3 2026-11-22"
+  },
+  {
+    "id": "governance-0132",
+    "domain": "governance",
+    "tags": [
+      "business-environment",
+      "knowledge-management"
+    ],
+    "question": "A project manager is retiring from a large enterprise. Management wants the project manager to share any tacit knowledge learned while on the job. A key stakeholder stresses the need to take a systematic approach to this task to ensure the company benefits from the project manager's experience. What should the project manager do first?",
+    "question_vi": "Một PM sắp nghỉ hưu tại một doanh nghiệp lớn. Ban quản lý muốn PM chia sẻ tri thức ngầm (tacit) đã tích lũy. Một stakeholder chủ chốt nhấn mạnh cần cách tiếp cận có hệ thống để công ty hưởng lợi từ kinh nghiệm của PM. PM nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Leverage collaborative digital tools, schedule virtual knowledge-sharing sessions, and create online communities to facilitate ongoing exchange.",
+        "text_vi": "Tận dụng công cụ số cộng tác, lên lịch các buổi chia sẻ tri thức trực tuyến và tạo cộng đồng online để trao đổi liên tục.",
+        "why": "Sai: đây chỉ là phương tiện, chọn trước khi biết đối tượng và nhu cầu."
+      },
+      {
+        "key": "B",
+        "text": "Ask the project management office (PMO) to identify the structure and typology of people involved in the enterprise's projects.",
+        "text_vi": "Nhờ PMO xác định cấu trúc và phân loại những người tham gia các dự án của doanh nghiệp.",
+        "why": "Đúng: chưa biết ai cần tri thức nào nên phải hiểu đối tượng trước, rồi mới thiết kế cách chuyển giao (stakeholder analysis / audience). PMO nắm cấu trúc con người và dự án toàn tổ chức."
+      },
+      {
+        "key": "C",
+        "text": "Devise a method to draw conclusions from data gathered at the closing of previous projects for continuous improvement.",
+        "text_vi": "Xây dựng phương pháp rút kết luận từ dữ liệu thu thập khi đóng các dự án trước để cải tiến liên tục.",
+        "why": "Sai: đó là dữ liệu đóng dự án (lessons learned), không phải tri thức ngầm của PM."
+      },
+      {
+        "key": "D",
+        "text": "Meet one-on-one with the incoming project manager to share insights and knowledge about previous projects in a personalized manner.",
+        "text_vi": "Gặp riêng PM kế nhiệm để chia sẻ hiểu biết và kiến thức về các dự án trước theo cách cá nhân hóa.",
+        "why": "Sai: chỉ truyền cho một người, không mang tính hệ thống (systematic)."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Với từ khóa 'systematic' và 'first': xác định đối tượng và cấu trúc trước, rồi mới chọn công cụ hay phương pháp chuyển giao. Phạm vi: ECO Business Environment - Manage project knowledge / Support organizational change; PMBOK 6: Manage Project Knowledge; PMBOK 7: Stakeholders.",
+    "source": "LMS QuizPMA De4 2026-11-22"
   }
 ]

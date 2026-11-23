@@ -9448,5 +9448,397 @@
     "answer": "D",
     "pmi_reasoning": "Chất lượng trong ngành bị quản lý thì đặt chỉ số và mục tiêu rõ trước, rồi mới kiểm định.",
     "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "resources-0241",
+    "domain": "resources",
+    "tags": [
+      "people",
+      "resources"
+    ],
+    "question": "A project manager discovers that recently hired interns lack the technical competencies required for critical project deliverables, despite completing mandatory training programs. The HR manager refuses to authorize additional training costs due to budget constraints and claims the original training met organizational standards. The project timeline is at risk, and stakeholders expect deliverable quality to remain unchanged. What should the project manager do to resolve this situation?",
+    "question_vi": "Interns hoàn thành đào tạo bắt buộc nhưng vẫn thiếu năng lực; HR từ chối thêm ngân sách đào tạo. PM nên giải quyết thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Conduct a competency gap analysis and collaborate with HR to develop cost-effective remediation strategies.",
+        "text_vi": "Thực hiện phân tích khoảng cách năng lực và phối hợp với HR để xây dựng các biện pháp khắc phục hiệu quả về chi phí.",
+        "why": "Đúng: thiếu năng lực đã làm trễ tiến độ nên là issue; chưa rõ thiếu kỹ năng nào nên cần đo trước. Gap analysis cho biết cần đào tạo gì để chọn phương án rẻ (mentoring, tài liệu, pairing). HR giữ ngân sách đào tạo nên phải collaborate, không escalate."
+      },
+      {
+        "key": "B",
+        "text": "Escalate the issue to senior management with documented evidence of training deficiencies and business impact.",
+        "text_vi": "Báo cáo vấn đề lên cấp quản lý cao với bằng chứng về thiếu sót đào tạo và tác động kinh doanh.",
+        "why": "Sai: PM chưa thương lượng trực tiếp với HR nên escalate sớm, có thể phá quan hệ với HR; escalation chỉ dùng khi vượt thẩm quyền."
+      },
+      {
+        "key": "C",
+        "text": "Reassign critical tasks to experienced team members while implementing peer mentoring for skill development.",
+        "text_vi": "Giao lại các công việc quan trọng cho thành viên có kinh nghiệm đồng thời triển khai peer mentoring để phát triển kỹ năng.",
+        "why": "Sai: là biện pháp tình thế, làm quá tải người giỏi và không biết gap thật sự; mentoring có thể là một phần giải pháp sau gap analysis."
+      },
+      {
+        "key": "D",
+        "text": "Document the training failure as a risk and implement additional quality assurance measures to mitigate impact.",
+        "text_vi": "Ghi nhận thất bại đào tạo như một risk và triển khai thêm biện pháp quality assurance để giảm tác động.",
+        "why": "Sai: sự việc đã xảy ra nên là issue, không phải risk; thêm QA chỉ phát hiện lỗi muộn, không nâng năng lực nên tiến độ tiếp tục trễ."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Thiếu năng lực đã xảy ra thì phân tích gap rồi phối hợp tìm giải pháp, không ghi 'risk' và không escalate ngay. Phạm vi: ECO People, Support team performance / Negotiate project agreements; PMBOK 6 Develop Team; PMBOK 7 Team performance domain.",
+    "source": "LMS QuizPMA De2 2026-11-22"
+  },
+  {
+    "id": "resources-0242",
+    "domain": "resources",
+    "tags": [
+      "process",
+      "agile",
+      "quality"
+    ],
+    "question": "Midway through an agile product development project, the team identifies recurring defects tied to unclear acceptance criteria. A retrospective highlights similar issues from two prior projects that were previously documented in the repository. The project manager is tasked with preventing further rework. What should the project manager do?",
+    "question_vi": "Lỗi lặp lại do tiêu chí chấp nhận mơ hồ, đã gặp ở 2 dự án trước và ghi trong repository. PM phải ngăn rework tiếp. Nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Record the recurring issue in the risk register so the project team can continue to monitor it as needed.",
+        "text_vi": "Ghi vấn đề lặp lại vào risk register để team tiếp tục theo dõi khi cần.",
+        "why": "Sai: lỗi đã xảy ra nên không phải risk; chỉ theo dõi, không ngăn được rework."
+      },
+      {
+        "key": "B",
+        "text": "Request a quality management plan change using repository insights to strengthen acceptance criteria practices.",
+        "text_vi": "Yêu cầu thay đổi quality management plan dựa trên thông tin từ repository để củng cố thực hành về acceptance criteria.",
+        "why": "Đúng: lỗi đã lặp lại và nguyên nhân gốc là acceptance criteria mơ hồ, cách làm hiện tại (QMP) chưa ngăn được. Manage/Plan Quality: cải tiến quy trình dựa trên lessons learned, thay đổi QMP đi qua change request. PM đề xuất, team và product owner siết acceptance criteria, change control phê duyệt."
+      },
+      {
+        "key": "C",
+        "text": "Escalate the recurring issue to the project management office (PMO) for resolution outside the project team.",
+        "text_vi": "Chuyển vấn đề lặp lại lên PMO để giải quyết bên ngoài project team.",
+        "why": "Sai: vấn đề nằm trong thẩm quyền PM và team, escalate làm mất quyền chủ động."
+      },
+      {
+        "key": "D",
+        "text": "Expand the number of test cycles in order to detect additional defects before the next scheduled release.",
+        "text_vi": "Tăng số vòng kiểm thử để phát hiện thêm lỗi trước lần phát hành tiếp theo.",
+        "why": "Sai: là Control Quality (QC), phát hiện lỗi muộn, tốn thêm chi phí và không sửa nguyên nhân gốc là tiêu chí mơ hồ nên rework vẫn lặp lại."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Lỗi lặp lại + nguyên nhân ở đầu vào thì sửa quy trình/kế hoạch chất lượng (QA), đừng chỉ test thêm (QC). Lưu ý: trong Agile team cũng tự cải tiến qua retrospective, nhưng đề nêu rõ 'quality management plan change' nên B hợp lý nhất vì xử lý nguyên nhân gốc. Phạm vi: ECO Process, Plan and manage quality / Continuous improvement; PMBOK 6 Manage Quality; PMBOK 7 Quality, Delivery.",
+    "source": "LMS QuizPMA De2 2026-11-22"
+  },
+  {
+    "id": "resources-0243",
+    "domain": "resources",
+    "tags": [
+      "process",
+      "agile",
+      "quality"
+    ],
+    "question": "A team uncovers 20 defects in a sprint that completed 100 tasks. What is the defect rate?",
+    "question_vi": "Team phát hiện 20 lỗi trong sprint hoàn thành 100 task. Tỷ lệ lỗi là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "100%",
+        "text_vi": "100%",
+        "why": "Sai: lẫn lộn với tổng số."
+      },
+      {
+        "key": "B",
+        "text": "80%",
+        "text_vi": "80%",
+        "why": "Sai: lấy phần task không lỗi (100 − 20), tức tỷ lệ đạt chứ không phải tỷ lệ lỗi."
+      },
+      {
+        "key": "C",
+        "text": "50%",
+        "text_vi": "50%",
+        "why": "Sai: không có căn cứ."
+      },
+      {
+        "key": "D",
+        "text": "20%",
+        "text_vi": "20%",
+        "why": "Đúng: defect rate = lỗi ÷ task hoàn thành = 20 ÷ 100 = 0,20 = 20%."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Tỷ lệ = phần quan tâm ÷ tổng; đọc kỹ xem hỏi tỷ lệ lỗi hay tỷ lệ đạt. Phạm vi: ECO Process, Quality metrics; PMBOK 6 Control Quality.",
+    "source": "LMS QuizPMA De2 2026-11-22"
+  },
+  {
+    "id": "resources-0244",
+    "domain": "resources",
+    "tags": [
+      "process",
+      "procurement"
+    ],
+    "question": "During the execution of repair work, the cause of the damage was discovered to be failures that occurred during the construction phase. The same contractor who performed the construction work is performing the repairs. The CEO insists on negotiating cost reductions for these repairs due to previous failures. What should the project manager do?",
+    "question_vi": "Trong khi sửa chữa, phát hiện nguyên nhân hư hỏng là lỗi từ giai đoạn thi công; cùng nhà thầu đó đang sửa. CEO muốn thương lượng giảm chi phí. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Request that the contractor cancel the repair work and pursue compensation for the defective prior work.",
+        "text_vi": "Yêu cầu nhà thầu hủy việc sửa chữa và theo đuổi bồi thường cho công việc lỗi trước đó.",
+        "why": "Sai: leo thang tranh chấp, dừng sửa chữa, trễ thêm (claims)."
+      },
+      {
+        "key": "B",
+        "text": "Establish a collaborative risk-sharing agreement with the contractor to manage costs and ensure quality.",
+        "text_vi": "Thiết lập thỏa thuận chia sẻ rủi ro mang tính hợp tác với nhà thầu để quản lý chi phí và bảo đảm chất lượng.",
+        "why": "Đúng: lỗi thuộc nhà thầu nhưng việc sửa vẫn cần họ nên đối đầu có thể làm trễ thêm; đàm phán hợp tác, win-win, giữ quan hệ. Trong các đáp án, B cân bằng nhất giữa chi phí, chất lượng và tiến độ."
+      },
+      {
+        "key": "C",
+        "text": "Proceed with the repair work without raising the issue of the past defects to prevent conflict and delays.",
+        "text_vi": "Tiến hành sửa chữa mà không nêu vấn đề lỗi trước đó để tránh xung đột và chậm trễ.",
+        "why": "Sai: lờ đi yêu cầu của CEO và quyền lợi của dự án (né tránh)."
+      },
+      {
+        "key": "D",
+        "text": "Notify the contractor that they are responsible for funding and repairing the damage caused by the failures.",
+        "text_vi": "Thông báo cho nhà thầu rằng họ chịu trách nhiệm tài trợ và sửa chữa thiệt hại do các lỗi gây ra.",
+        "why": "Sai: cách ép buộc, chưa kiểm tra điều khoản hợp đồng và chưa thương lượng; nguy cơ phá quan hệ và tranh chấp kéo dài."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Nhà thầu cũ cùng mục tiêu giảm chi phí thì thương lượng hợp tác (chia sẻ rủi ro), không ép buộc. Lưu ý: điểm có thể tranh cãi là nên xem lại hợp đồng/bảo hành trước, nhưng trong các đáp án B là phương án cân bằng nhất. Phạm vi: ECO Process - Plan and manage procurement / Negotiate project agreements; PMBOK 6: Conduct Procurements, Control Procurements; PMBOK 7: Stakeholders.",
+    "source": "LMS QuizPMA De3 2026-11-22"
+  },
+  {
+    "id": "resources-0245",
+    "domain": "resources",
+    "tags": [
+      "people",
+      "agile"
+    ],
+    "question": "On an agile project, a team member has been consistently selecting smaller, less complex user stories instead of those with the highest priority. This behavior is impacting the team’s ability to deliver the planned business value. What should the project manager do?",
+    "question_vi": "Trong dự án agile, một thành viên liên tục chọn các user story nhỏ, ít phức tạp thay vì story ưu tiên cao nhất, ảnh hưởng giá trị kinh doanh dự kiến. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Schedule a team meeting to remind everyone to prioritize high-value user stories from the backlog first.",
+        "text_vi": "Lên lịch họp team để nhắc mọi người ưu tiên các user story giá trị cao trong backlog trước.",
+        "why": "Sai: nhắc cả team trong khi vấn đề chỉ ở một người và chưa biết nguyên nhân; có thể làm người đó mất mặt."
+      },
+      {
+        "key": "B",
+        "text": "Instruct the team member to select larger and more complex user stories in upcoming iterations.",
+        "text_vi": "Chỉ đạo thành viên chọn các user story lớn và phức tạp hơn trong các iteration tới.",
+        "why": "Sai: chỉ đạo áp đặt, trái với tự tổ chức (force)."
+      },
+      {
+        "key": "C",
+        "text": "Provide targeted training on key deliverables to address any skill gaps for the team member.",
+        "text_vi": "Đào tạo có mục tiêu về các deliverable chính để khắc phục khoảng trống kỹ năng của thành viên.",
+        "why": "Sai: giả định thiếu kỹ năng khi chưa có dữ liệu."
+      },
+      {
+        "key": "D",
+        "text": "Meet with the team member to understand their selection behavior and tailor the workload accordingly.",
+        "text_vi": "Gặp thành viên để hiểu hành vi lựa chọn của họ và điều chỉnh khối lượng công việc cho phù hợp.",
+        "why": "Đúng: vấn đề của một người và chưa biết nguyên nhân (thiếu kỹ năng, tự tin, áp lực hay hiểu sai); gặp riêng, lắng nghe, rồi điều chỉnh công việc; team tự tổ chức nên PM không áp đặt."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Hành vi bất thường của một người thì gặp riêng, tìm nguyên nhân trước (servant leadership); không nhắc chung cả team, không giả định. Phạm vi: ECO People - Support team performance / Lead a team; PMBOK 6: Manage Team; PMBOK 7: Team.",
+    "source": "LMS QuizPMA De3 2026-11-22"
+  },
+  {
+    "id": "resources-0246",
+    "domain": "resources",
+    "tags": [
+      "process",
+      "quality"
+    ],
+    "question": "During a quality review, the project manager presents a chart depicting the project's defect frequency across multiple categories. Most defects fall into just two categories, but a few others exist. The sponsor insists that corrective action should be taken across all categories immediately. The quality manager suggests focusing on the categories with the highest frequency first. The risk manager argues that even low-frequency categories should be addressed regardless of their severity. What should the project manager do? (Refer to the chart)",
+    "question_vi": "Phần lớn lỗi tập trung ở hai nhóm. Sponsor muốn xử lý tất cả ngay, quality manager muốn xử lý nhóm tần suất cao nhất trước, risk manager muốn xử lý cả nhóm tần suất thấp. PM nên làm gì? (Xem biểu đồ)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Implement corrective actions across all categories to show stakeholders that all quality issues are being addressed.",
+        "text_vi": "Thực hiện hành động khắc phục trên tất cả các nhóm để cho stakeholder thấy mọi vấn đề chất lượng đều được xử lý.",
+        "why": "Sai: dàn trải nguồn lực, hiệu quả thấp."
+      },
+      {
+        "key": "B",
+        "text": "Escalate the issue to senior management and ask them to review the chart and decide which category to prioritize.",
+        "text_vi": "Báo cáo lên lãnh đạo cấp cao và nhờ họ xem biểu đồ để quyết định nhóm nào được ưu tiên.",
+        "why": "Sai: PM có đủ thẩm quyền và dữ liệu để quyết định (escalation)."
+      },
+      {
+        "key": "C",
+        "text": "Remove low-frequency categories from reports to simplify stakeholder communication and avoid confusion.",
+        "text_vi": "Loại bỏ các nhóm tần suất thấp khỏi báo cáo để đơn giản hóa giao tiếp và tránh nhầm lẫn.",
+        "why": "Sai: che giấu thông tin, thiếu minh bạch (đạo đức)."
+      },
+      {
+        "key": "D",
+        "text": "Prioritize corrective actions for categories with the highest frequency because they contribute most to overall defects.",
+        "text_vi": "Ưu tiên hành động khắc phục cho các nhóm có tần suất cao nhất vì chúng đóng góp nhiều nhất vào tổng số lỗi.",
+        "why": "Đúng: nguồn lực có hạn, vài nguyên nhân gây phần lớn vấn đề; theo Pareto, xử lý nhóm tần suất cao nhất trước để giảm lỗi nhiều nhất; PM quyết định dựa trên dữ liệu, tham vấn quality manager."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Biểu đồ lỗi tập trung vào vài nhóm thì áp dụng nguyên lý Pareto (80/20): xử lý nhóm lớn nhất trước. Lưu ý: tên file ảnh biểu đồ gắn trong văn bản gốc đã được loại bỏ khỏi câu hỏi. Phạm vi: ECO Process - Plan and manage quality; PMBOK 6: Control Quality (Pareto chart); PMBOK 7: Quality.",
+    "source": "LMS QuizPMA De3 2026-11-22"
+  },
+  {
+    "id": "resources-0247",
+    "domain": "resources",
+    "tags": [
+      "people",
+      "leadership"
+    ],
+    "question": "During the project's execution phase, the project manager is reassigned to another project. A new project manager takes over and quickly notices problems with the quality and scheduling of several deliverables. What should the new project manager do first?",
+    "question_vi": "Trong giai đoạn thực hiện dự án, PM được điều sang dự án khác. PM mới tiếp quản và nhanh chóng nhận thấy vấn đề về chất lượng và tiến độ của nhiều deliverable. PM mới nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the project management plan to reflect the new schedule and quality requirements.",
+        "text_vi": "Cập nhật project management plan để phản ánh tiến độ và yêu cầu chất lượng mới.",
+        "why": "Sai: cập nhật kế hoạch khi chưa biết tình hình thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Review the project schedule and focus on delivering the project on time and within budget.",
+        "text_vi": "Rà soát tiến độ dự án và tập trung giao dự án đúng hạn, đúng ngân sách.",
+        "why": "Sai: chỉ nhìn lịch và ngân sách, bỏ qua chất lượng (triple constraint)."
+      },
+      {
+        "key": "C",
+        "text": "Meet with the project team to assess the situation and develop a plan to address the concerns.",
+        "text_vi": "Họp với team dự án để đánh giá tình hình và xây dựng kế hoạch giải quyết các vấn đề.",
+        "why": "Đúng: vấn đề đã xảy ra nhưng PM mới chưa rõ nguyên nhân. Cần đánh giá và hiểu bối cảnh cùng team, những người nắm thông tin thực tế, trước khi cập nhật kế hoạch hay xin nguồn lực."
+      },
+      {
+        "key": "D",
+        "text": "Evaluate the project team's skills and request additional resources from the project sponsor.",
+        "text_vi": "Đánh giá kỹ năng của team dự án và xin thêm nguồn lực từ sponsor.",
+        "why": "Sai: giả định thiếu nguồn lực khi chưa đánh giá tình hình."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Nhận dự án đang chạy gặp vấn đề thì họp team để đánh giá trước, rồi mới hành động (cập nhật kế hoạch, xin nguồn lực). Phạm vi: ECO People - Lead a team; PMBOK 6: Direct and Manage Project Work; PMBOK 7: Team.",
+    "source": "LMS QuizPMA De4 2026-11-22"
+  },
+  {
+    "id": "resources-0248",
+    "domain": "resources",
+    "tags": [
+      "process",
+      "procurement"
+    ],
+    "question": "A vendor for a large and complex project has been performing more work than originally anticipated in the time and material contract. This type of contract caused the project to be behind schedule and over budget. The contract is about to expire. What should the project manager do?",
+    "question_vi": "Một vendor của dự án lớn và phức tạp đã làm nhiều việc hơn dự kiến ban đầu theo hợp đồng time and material. Loại hợp đồng này khiến dự án trễ tiến độ và vượt ngân sách. Hợp đồng sắp hết hạn. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Create a request for quotation (RFQ) to formulate a list of new vendors.",
+        "text_vi": "Tạo request for quotation (RFQ) để lập danh sách vendor mới.",
+        "why": "Sai: đổi nhà cung cấp là phản ứng quá mức (source selection)."
+      },
+      {
+        "key": "B",
+        "text": "Shift to a master services agreement with appendices for the additional work as required.",
+        "text_vi": "Chuyển sang master services agreement (MSA) với các phụ lục cho phần việc bổ sung khi cần.",
+        "why": "Đúng: phạm vi dự án lớn và phức tạp khó đóng băng trong fixed-price, còn T&M gây vượt ngân sách vì thiếu kiểm soát. MSA cung cấp khung điều khoản chung, mỗi phần việc thêm có phụ lục riêng với phạm vi và giá rõ ràng; PM phối hợp procurement và vendor."
+      },
+      {
+        "key": "C",
+        "text": "Consult the lessons learned repository to formulate a list of potential new vendors.",
+        "text_vi": "Tham khảo kho lessons learned để lập danh sách vendor tiềm năng mới.",
+        "why": "Sai: như A, đổi nhà cung cấp là phản ứng quá mức."
+      },
+      {
+        "key": "D",
+        "text": "Try to negotiate a fixed-price contract with the current vendor.",
+        "text_vi": "Cố gắng đàm phán hợp đồng fixed-price với vendor hiện tại.",
+        "why": "Sai: phạm vi dự án phức tạp nên fixed-price khó khả thi và vendor sẽ cộng thêm rủi ro vào giá."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "T&M vượt kiểm soát nhưng phạm vi chưa ổn định thì dùng MSA với phụ lục cho từng phần việc thay vì T&M hoặc FFP. Phạm vi: ECO Process - Plan and manage procurement; PMBOK 6: Plan Procurement Management, Control Procurements; PMBOK 7: Planning.",
+    "source": "LMS QuizPMA De4 2026-11-22"
+  },
+  {
+    "id": "resources-0249",
+    "domain": "resources",
+    "tags": [
+      "business-environment",
+      "knowledge-management"
+    ],
+    "question": "A global financial institution is executing multiple projects across its portfolio. The sponsor acknowledges that the volume of data and information makes it challenging to identify and apply relevant knowledge effectively. The project manager needs to ensure that teams can capture and share explicit knowledge as well as tacit knowledge, including professional experience and intuition, in a way that improves performance across the institution. What should the project manager do?",
+    "question_vi": "Một tổ chức tài chính toàn cầu đang thực hiện nhiều dự án trong portfolio. Sponsor thừa nhận khối lượng dữ liệu và thông tin khiến việc xác định và áp dụng tri thức phù hợp rất khó. PM cần bảo đảm các team nắm bắt và chia sẻ được cả tri thức hiện (explicit) lẫn tri thức ngầm (tacit), gồm kinh nghiệm chuyên môn và trực giác, nhằm cải thiện hiệu suất toàn tổ chức. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Align knowledge management practices with organizational goals and objectives.",
+        "text_vi": "Căn chỉnh các thực hành quản lý tri thức với mục tiêu của tổ chức.",
+        "why": "Sai: đúng hướng chiến lược nhưng quá chung chung, không tạo ra cơ chế chia sẻ tri thức ngầm."
+      },
+      {
+        "key": "B",
+        "text": "Incentivize technical expertise for building centralized repositories.",
+        "text_vi": "Khuyến khích chuyên môn kỹ thuật để xây dựng các kho lưu trữ tập trung.",
+        "why": "Sai: kho tập trung chỉ chứa tri thức hiện, không bắt được tri thức ngầm."
+      },
+      {
+        "key": "C",
+        "text": "Include knowledge-sharing behaviors in individual performance evaluations.",
+        "text_vi": "Đưa hành vi chia sẻ tri thức vào đánh giá hiệu suất cá nhân.",
+        "why": "Sai: tạo động lực nhưng không tạo ra cơ hội kết nối."
+      },
+      {
+        "key": "D",
+        "text": "Facilitate collaboration across cultural and organizational boundaries.",
+        "text_vi": "Tạo điều kiện cộng tác xuyên ranh giới văn hóa và tổ chức.",
+        "why": "Đúng: vấn đề không phải thiếu tài liệu mà là tri thức ngầm bị kẹt trong từng dự án, từng nền văn hóa. Manage Project Knowledge là tạo điều kiện kết nối, cộng đồng thực hành, tương tác trực tiếp giữa các team xuyên dự án và xuyên văn hóa."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Tri thức ngầm chỉ chuyển giao qua tương tác giữa người với người; khi đề nhắc tacit knowledge, chọn đáp án có cộng tác giữa người với người thay vì kho tài liệu hay đáp án chung chung. Phạm vi: ECO Business Environment - Manage project knowledge; PMBOK 6: Manage Project Knowledge; PMBOK 7: Stakeholders, Team.",
+    "source": "LMS QuizPMA De4 2026-11-22"
+  },
+  {
+    "id": "resources-0250",
+    "domain": "resources",
+    "tags": [
+      "people",
+      "team-changes"
+    ],
+    "question": "A key team member on a multi-year project announces their upcoming retirement. The project manager is concerned about the potential impact on several critical tasks. What should the project manager do?",
+    "question_vi": "Một thành viên chủ chốt của dự án nhiều năm thông báo sắp nghỉ hưu. PM lo ngại tác động tiềm ẩn lên một số task quan trọng. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Request that the remaining team members take on the tasks to mitigate the impact.",
+        "text_vi": "Yêu cầu các thành viên còn lại đảm nhận các task để giảm tác động.",
+        "why": "Sai: gây quá tải và mất chuyên môn."
+      },
+      {
+        "key": "B",
+        "text": "Inform stakeholders that the resource’s departure will impact critical task timelines.",
+        "text_vi": "Thông báo cho stakeholder rằng việc nhân sự ra đi sẽ ảnh hưởng đến tiến độ các task quan trọng.",
+        "why": "Sai: thông báo mà chưa có kế hoạch giảm thiểu."
+      },
+      {
+        "key": "C",
+        "text": "Work with the resource manager to identify and train a replacement for the retiring team member.",
+        "text_vi": "Phối hợp với resource manager để tìm và đào tạo người thay thế cho thành viên sắp nghỉ hưu.",
+        "why": "Đúng: việc ra đi được báo trước nên có thể lập kế hoạch kế nhiệm. Làm việc với resource manager, người nắm nhân sự, để tìm và đào tạo người thay, đồng thời chuyển giao tri thức."
+      },
+      {
+        "key": "D",
+        "text": "Ask the retiring team member to postpone their retirement to support a smooth project transition.",
+        "text_vi": "Đề nghị thành viên sắp nghỉ hưu hoãn nghỉ để hỗ trợ chuyển giao dự án suôn sẻ.",
+        "why": "Sai: gây áp lực lên quyết định cá nhân, không bền vững và không thực tế."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Mất nhân sự chủ chốt đã biết trước thì chủ động tìm và đào tạo người thay cùng resource manager, tận dụng thời gian báo trước. Phạm vi: ECO People - Build a team / Manage project knowledge; PMBOK 6: Acquire Resources, Develop Team; PMBOK 7: Team.",
+    "source": "LMS QuizPMA De4 2026-11-22"
   }
 ]

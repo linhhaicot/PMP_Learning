@@ -2121,5 +2121,83 @@
     "answer": "C",
     "pmi_reasoning": "PMI: quản lý rủi ro chủ động; nhận diện rủi ro sớm trong khởi động/lập kế hoạch và truyền thông cho stakeholder để tránh bất ngờ. (giải thích bổ sung)",
     "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "risk-0055",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A critical subsystem must be developed as part of a project. Two technical alternatives have been identified, but it is unclear whether either will meet performance requirements. If the selected approach fails, the project will be at risk. What should the project manager do?",
+    "question_vi": "Có hai phương án kỹ thuật cho hệ thống con quan trọng nhưng chưa rõ phương án nào đạt yêu cầu hiệu năng. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask the team to evaluate both alternatives through analysis or prototyping to determine feasibility.",
+        "text_vi": "Yêu cầu team đánh giá cả hai phương án bằng phân tích hoặc làm prototype để xác định tính khả thi.",
+        "why": "Đúng: chưa xảy ra gì, đây là bất định cần giảm, chưa phải issue. Thu thập thông tin (prototype, spike, phân tích) trước khi quyết định là phản ứng chủ động. Team kỹ thuật đánh giá, PM điều phối và quyết định dựa trên kết quả."
+      },
+      {
+        "key": "B",
+        "text": "Log the performance concern as an issue and assign it to a team member for monitoring.",
+        "text_vi": "Ghi mối lo về hiệu năng như một issue và giao cho một thành viên theo dõi.",
+        "why": "Sai: chưa xảy ra nên không phải issue; 'monitoring' là thụ động, không giảm bất định nên phát hiện hỏng muộn."
+      },
+      {
+        "key": "C",
+        "text": "Proceed with the more promising alternative and add management reserve for potential rework.",
+        "text_vi": "Tiến hành phương án có vẻ khả thi hơn và thêm management reserve cho khả năng làm lại.",
+        "why": "Sai: đánh cược; management reserve dành cho unknown-unknowns, không dùng để che bất định đã biết."
+      },
+      {
+        "key": "D",
+        "text": "Inform stakeholders about the risk and wait for their guidance on how to proceed.",
+        "text_vi": "Thông báo cho stakeholder về rủi ro và chờ hướng dẫn của họ.",
+        "why": "Sai: thụ động, chờ người khác quyết thay PM."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Bất định về tính khả thi thì thử nghiệm (prototype/spike/phân tích) trước; ghi log và theo dõi là thụ động. Phạm vi: ECO Process, Assess and manage risks; PMBOK 6 Perform Qualitative Risk Analysis, Plan Risk Responses; PMBOK 7 Uncertainty, Planning.",
+    "source": "LMS QuizPMA De2 2026-11-22"
+  },
+  {
+    "id": "risk-0056",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A global nonprofit organization is executing a large initiative in a region with frequent political instability. Local elections are approaching, and reports suggest a possible change in government that could restrict permits and disrupt supplier agreements. The sponsor instructs the project manager to recommend proactive actions to help the project continue without major interruptions. The project manager must ensure stakeholders remain confident despite the uncertainty What should the project manager do?",
+    "question_vi": "Bầu cử sắp tới có thể làm đổi chính phủ, ảnh hưởng giấy phép và hợp đồng nhà cung cấp. PM cần đề xuất hành động chủ động và giữ niềm tin của stakeholder. Nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Establish contractual relationships with experienced local suppliers positioned to navigate political disruptions effectively.",
+        "text_vi": "Thiết lập quan hệ hợp đồng với các nhà cung cấp địa phương giàu kinh nghiệm có khả năng vượt qua gián đoạn chính trị.",
+        "why": "Sai: chỉ xử lý được một phần (nhà cung cấp), bỏ qua giấy phép và các kịch bản khác (Procurement)."
+      },
+      {
+        "key": "B",
+        "text": "Include comprehensive force majeure clauses consistently across critical procurement and supplier agreements.",
+        "text_vi": "Đưa các điều khoản force majeure toàn diện nhất quán vào các hợp đồng mua sắm và nhà cung cấp quan trọng.",
+        "why": "Sai: chỉ là bảo vệ pháp lý trong hợp đồng (chuyển giao qua hợp đồng), không giúp dự án tiếp tục vận hành."
+      },
+      {
+        "key": "C",
+        "text": "Provide stakeholders with political risk updates and postpone implementing contingency responses until after the election.",
+        "text_vi": "Cập nhật cho stakeholder về rủi ro chính trị và hoãn thực hiện các phản ứng dự phòng đến sau bầu cử.",
+        "why": "Sai: trái với 'proactive'; không kịp phản ứng khi chính phủ đổi."
+      },
+      {
+        "key": "D",
+        "text": "Apply structured scenario planning techniques to anticipate multiple risks and define contingency strategies.",
+        "text_vi": "Áp dụng kỹ thuật scenario planning có cấu trúc để dự đoán nhiều rủi ro và xác định các chiến lược dự phòng.",
+        "why": "Đúng: rủi ro bên ngoài (EEF chính trị), nhiều kịch bản có thể xảy ra, chưa biết kết quả. Nhận diện, phân tích, lập contingency theo kịch bản, cập nhật risk register và báo cáo stakeholder; PM dẫn dắt, sponsor và stakeholder cùng xem kịch bản nên giữ được niềm tin."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Rủi ro bên ngoài nhiều kịch bản + yêu cầu proactive thì dùng scenario planning. Lưu ý: câu hỏi nguồn thiếu dấu chấm trước 'What should...' nhưng vẫn có câu hỏi cuối. Phạm vi: ECO Process, Assess and manage risks; PMBOK 6 Plan Risk Responses; PMBOK 7 Uncertainty, Planning.",
+    "source": "LMS QuizPMA De2 2026-11-22"
   }
 ]
