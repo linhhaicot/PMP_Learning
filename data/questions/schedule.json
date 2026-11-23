@@ -2,17 +2,1770 @@
   {
     "id": "schedule-0001",
     "domain": "schedule",
-    "tags": ["predictive"],
+    "tags": [
+      "predictive"
+    ],
     "question": "A critical path activity is two days behind. The sponsor approves extra budget. Which technique shortens the schedule by adding resources to critical path activities?",
     "question_vi": "Một hoạt động trên đường găng bị trễ hai ngày. Nhà tài trợ duyệt thêm ngân sách. Kỹ thuật nào rút ngắn tiến độ bằng cách thêm nguồn lực cho hoạt động trên đường găng?",
     "options": [
-      { "key": "A", "text": "Fast tracking", "text_vi": "Thực hiện song song (fast tracking)", "why": "Fast tracking làm các hoạt động song song, không thêm nguồn lực và làm tăng rủi ro." },
-      { "key": "B", "text": "Crashing", "text_vi": "Đẩy nhanh bằng nguồn lực (crashing)", "why": "Đúng: crashing thêm nguồn lực vào hoạt động đường găng để rút ngắn thời gian, đổi lại chi phí tăng." },
-      { "key": "C", "text": "Resource leveling", "text_vi": "San bằng nguồn lực", "why": "San bằng nguồn lực giải quyết xung đột nguồn lực và thường kéo dài tiến độ." },
-      { "key": "D", "text": "Rolling wave planning", "text_vi": "Lập kế hoạch cuốn chiếu", "why": "Là kỹ thuật lập kế hoạch chi tiết dần, không rút ngắn tiến độ." }
+      {
+        "key": "A",
+        "text": "Fast tracking",
+        "text_vi": "Thực hiện song song (fast tracking)",
+        "why": "Fast tracking làm các hoạt động song song, không thêm nguồn lực và làm tăng rủi ro."
+      },
+      {
+        "key": "B",
+        "text": "Crashing",
+        "text_vi": "Đẩy nhanh bằng nguồn lực (crashing)",
+        "why": "Đúng: crashing thêm nguồn lực vào hoạt động đường găng để rút ngắn thời gian, đổi lại chi phí tăng."
+      },
+      {
+        "key": "C",
+        "text": "Resource leveling",
+        "text_vi": "San bằng nguồn lực",
+        "why": "San bằng nguồn lực giải quyết xung đột nguồn lực và thường kéo dài tiến độ."
+      },
+      {
+        "key": "D",
+        "text": "Rolling wave planning",
+        "text_vi": "Lập kế hoạch cuốn chiếu",
+        "why": "Là kỹ thuật lập kế hoạch chi tiết dần, không rút ngắn tiến độ."
+      }
     ],
     "answer": "B",
     "pmi_reasoning": "Tư duy PMI: nén tiến độ có hai cách. Crashing đánh đổi chi phí lấy thời gian; fast tracking đánh đổi rủi ro lấy thời gian. Đề nói thêm nguồn lực nên chọn crashing.",
     "source": "sample"
+  },
+  {
+    "id": "schedule-0002",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "A team planned to complete 30 story points in an iteration, but only reached 25. What is the schedule performance index (SPI)?",
+    "question_vi": "Team dự kiến hoàn thành 30 story point trong một iteration nhưng chỉ đạt 25. Chỉ số hiệu suất tiến độ (SPI) là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.47",
+        "text_vi": "0,47",
+        "why": "Sai: không ra từ cách tính hợp lý nào với 25 và 30."
+      },
+      {
+        "key": "B",
+        "text": "0.65",
+        "text_vi": "0,65",
+        "why": "Sai: không ra từ cách tính hợp lý nào với 25 và 30."
+      },
+      {
+        "key": "C",
+        "text": "0.83",
+        "text_vi": "0,83",
+        "why": "Đúng: SPI = EV / PV = 25 / 30 = 0,83. SPI nhỏ hơn 1 nghĩa là chậm hơn kế hoạch."
+      },
+      {
+        "key": "D",
+        "text": "1.20",
+        "text_vi": "1,20",
+        "why": "Sai: đây là 30 / 25, bẫy chia ngược (PV / EV)."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "SPI = EV / PV. Story point kế hoạch là PV, story point đã hoàn thành là EV, nên SPI = story point đã xong chia story point kế hoạch. Nếu đang trễ mà kết quả lớn hơn 1 là dấu hiệu chia ngược. Phạm vi: Schedule – Control Schedule (EVM trong agile).",
+    "source": "LMS Mini Test NEW 2026-10-26 (De_goc_MiniNEW + Chua_de_MiniNEW)"
+  },
+  {
+    "id": "schedule-0003",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "After receiving the project charter, a project manager starts to prepare the project management plan. Although there is a limited amount of detailed activity information in the project management office (PMO), the project manager needs to calculate the expected duration of the project. What should the project manager use to determine this?",
+    "question_vi": "Vừa nhận project charter, PM bắt đầu lập project management plan. PMO có rất ít thông tin chi tiết về các hoạt động, nhưng PM cần tính thời gian dự kiến của cả dự án. PM nên dùng gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Analogous estimating",
+        "text_vi": "Analogous estimating (ước tính tương tự)",
+        "why": "Đúng: Đầu dự án chưa có WBS và danh sách hoạt động chi tiết, PM chỉ cần một con số tổng. Analogous estimating (top-down) dùng dữ liệu lịch sử dự án tương tự cùng expert judgment; nhanh, ít tốn kém, độ chính xác thấp hơn, phù hợp khi thông tin hạn chế."
+      },
+      {
+        "key": "B",
+        "text": "Bottom-up estimating",
+        "text_vi": "Bottom-up estimating (ước tính từ dưới lên)",
+        "why": "Sai: Cần WBS và hoạt động chi tiết để ước tính từng phần rồi cộng lên; thông tin này chưa có nên cố làm sẽ mất thời gian và vẫn dựa trên số liệu đoán."
+      },
+      {
+        "key": "C",
+        "text": "Kick-off meeting feedback",
+        "text_vi": "Phản hồi từ kick-off meeting",
+        "why": "Sai: Kick-off meeting diễn ra sau khi plan xong (hoặc đầu giai đoạn thực thi) nên chưa có để dùng; đây cũng không phải kỹ thuật ước tính."
+      },
+      {
+        "key": "D",
+        "text": "Input from the project sponsor",
+        "text_vi": "Ý kiến đóng góp từ project sponsor",
+        "why": "Sai: Sponsor có thể cho ràng buộc về mốc thời gian nhưng không phải phương pháp tính duration; dựa vào đó dễ thành số áp đặt, không có căn cứ."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Quy trình chuẩn PMI: analogous estimating là công cụ của Estimate Activity Durations/Estimate Costs; PM lấy dữ liệu lịch sử từ PMO/organizational process assets kết hợp ý kiến chuyên gia, sau đó tinh chỉnh dần (progressive elaboration). Bài học: đầu dự án, ít thông tin chi tiết, cần số tổng thì dùng analogous estimating; có WBS chi tiết thì bottom-up. Phạm vi: Schedule Management - Estimate Activity Durations.",
+    "source": "LMS Extra 2026-10-29"
+  },
+  {
+    "id": "schedule-0004",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "A project team is working on an older server to develop a software application. The team has ordered a new server for end-user testing as the older server cannot perform this testing. The new server has not arrived in time for the scheduled testing window, delaying the end-user testing. What should the project manager do for this situation?",
+    "question_vi": "Team đang phát triển phần mềm trên server cũ. Team đã đặt server mới để kiểm thử người dùng cuối vì server cũ không làm được việc này. Server mới chưa về kịp khung thời gian kiểm thử, nên kiểm thử bị trễ. PM nên làm gì trong tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Review and adjust the project timeline while waiting for the new server to arrive.",
+        "text_vi": "Xem lại và điều chỉnh tiến độ dự án trong lúc chờ server mới về.",
+        "why": "Đúng: Server trễ là issue đã xảy ra; không thể kiểm thử nếu chưa có thiết bị phù hợp và cũng không được bỏ kiểm thử. Control Schedule: đánh giá tác động, sắp xếp lại hoạt động (làm trước việc không phụ thuộc server, dùng float nếu có), cập nhật lịch và báo stakeholder."
+      },
+      {
+        "key": "B",
+        "text": "Perform user testing on the current server.",
+        "text_vi": "Thực hiện kiểm thử người dùng trên server hiện tại.",
+        "why": "Sai: Đề nói rõ server cũ không làm được kiểm thử này nên kết quả sẽ không có giá trị."
+      },
+      {
+        "key": "C",
+        "text": "Bypass user testing and proceed to the next task.",
+        "text_vi": "Bỏ qua kiểm thử người dùng và chuyển sang công việc tiếp theo.",
+        "why": "Sai: Bỏ bước kiểm thử là đánh đổi chất lượng và rủi ro nghiệm thu; PMI không chấp nhận cắt bước chất lượng để giữ lịch."
+      },
+      {
+        "key": "D",
+        "text": "Ask the supplier to rush the delivery of the new server.",
+        "text_vi": "Yêu cầu nhà cung cấp giao gấp server mới.",
+        "why": "Sai: Có thể là hành động phụ nhưng thường phát sinh chi phí và không chắc nhà cung cấp làm được; dù giao gấp lịch vẫn phải được xem lại."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Quy trình chuẩn PMI: Control Schedule; nếu điều chỉnh làm lệch schedule baseline thì gửi change request qua Perform Integrated Change Control và ghi sự việc vào issue log; báo người dùng cuối và stakeholder về lịch kiểm thử mới. Bài học: trễ do yếu tố ngoài tầm kiểm soát thì đánh giá và điều chỉnh lịch (qua change control nếu đụng baseline); không bỏ bước chất lượng. Phạm vi: Schedule Management - Control Schedule; Integration - issues/change control.",
+    "source": "LMS Extra 2026-10-29"
+  },
+  {
+    "id": "schedule-0005",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "agile",
+      "release-planning"
+    ],
+    "question": "In the most recent sprint review meeting, the client announced that they need to implement two of the five modules committed for the project in a few weeks. What should the project manager do?",
+    "question_vi": "Trong buổi sprint review gần nhất, khách hàng thông báo họ cần đưa vào sử dụng 2 trong 5 module đã cam kết cho dự án trong vài tuần tới. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Conduct a brainstorming meeting.",
+        "text_vi": "Tổ chức một buổi brainstorming.",
+        "why": "Sai: Là kỹ thuật thu thập ý tưởng (Collect Requirements); bài toán ở đây là lập kế hoạch phát hành."
+      },
+      {
+        "key": "B",
+        "text": "Employ the nominal group technique.",
+        "text_vi": "Dùng nominal group technique.",
+        "why": "Sai: Là kỹ thuật bỏ phiếu xếp hạng ý tưởng sau brainstorming; không lập kế hoạch phát hành."
+      },
+      {
+        "key": "C",
+        "text": "Conduct a release plan meeting.",
+        "text_vi": "Tổ chức một buổi họp release planning.",
+        "why": "Đúng: Khách cần một phần sản phẩm sớm hơn; câu hỏi là phát hành gì và khi nào, đúng nội dung release planning. Release planning xác định nội dung và thời điểm các bản phát hành dựa trên ưu tiên và velocity: đội cùng PO sắp lại backlog, đưa 2 module lên trước, kiểm tra khả thi, cập nhật roadmap (incremental delivery)."
+      },
+      {
+        "key": "D",
+        "text": "Use prototypes to refine the design.",
+        "text_vi": "Dùng prototype để tinh chỉnh thiết kế.",
+        "why": "Sai: Vấn đề không nằm ở thiết kế mà ở thời điểm phát hành."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Thay đổi về nội dung và thời điểm phát hành thì dùng release planning. Bài học: khách đổi thời điểm cần một phần sản phẩm thì release planning. Phạm vi: Agile – Release planning; Schedule (agile).",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "schedule-0006",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "During the first few days of executing a six-week project, an impediment is discovered by the project team. The project manager worked with the team to develop and implement a strategy to resolve the issue. Afterward, the project manager discovers that, as a result, the project can now be completed in only three weeks. What should the project manager do?",
+    "question_vi": "Trong những ngày đầu thực thi một dự án sáu tuần, team phát hiện một trở ngại. PM cùng team xây dựng và triển khai chiến lược giải quyết. Sau đó PM nhận ra nhờ vậy dự án giờ chỉ cần ba tuần là hoàn thành. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Work with stakeholders to determine the best course of action.",
+        "text_vi": "Làm việc với các stakeholder để xác định hướng đi tốt nhất.",
+        "why": "Đúng: xong sớm một nửa là thay đổi lớn so với schedule baseline, ảnh hưởng kế hoạch nguồn lực, ngân sách, việc tiếp nhận của khách hàng và các dự án khác; đây là cơ hội nhưng PM không tự quyết. Control Schedule phát hiện variance, đánh giá tác động, trao đổi với stakeholder (sponsor, khách hàng); nếu đổi baseline thì qua Perform Integrated Change Control."
+      },
+      {
+        "key": "B",
+        "text": "Change the project scope to include additional deliverables.",
+        "text_vi": "Thay đổi scope dự án để thêm các deliverable bổ sung.",
+        "why": "Sai: tự thêm việc không được yêu cầu là gold plating/scope creep."
+      },
+      {
+        "key": "C",
+        "text": "Maintain the original six-week timeline and milestone schedule.",
+        "text_vi": "Giữ nguyên timeline sáu tuần và lịch milestone ban đầu.",
+        "why": "Sai: giấu thông tin, lãng phí nguồn lực; công việc dễ kéo dài cho đủ thời gian (Parkinson's law); thiếu minh bạch."
+      },
+      {
+        "key": "D",
+        "text": "Reallocate the team to other projects to maximize efficiency.",
+        "text_vi": "Điều chuyển team sang các dự án khác để tối đa hóa hiệu quả.",
+        "why": "Sai: PM tự quyết nguồn lực khi stakeholder chưa biết, chưa đồng ý; nguồn lực còn thuộc functional manager (vượt thẩm quyền)."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Lệch lớn so với baseline, kể cả tin tốt, thì minh bạch và cùng stakeholder quyết định; không tự xử. Phạm vi: Schedule – Control Schedule; Integration – Perform Integrated Change Control; Stakeholder – Manage Stakeholder Engagement.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "schedule-0007",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "A project manager has a new project. The work breakdown structure (WBS) and sequence of activities have been defined, but the team has difficulty estimating the duration of each activity. Which approach should the project manager take to ensure the estimates are reliable?",
+    "question_vi": "PM có một dự án mới. WBS và trình tự các hoạt động đã được xác định, nhưng team gặp khó khăn khi ước tính thời lượng của từng hoạt động. PM nên chọn cách tiếp cận nào để đảm bảo các ước tính đáng tin cậy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask each team member to estimate the duration of each activity.",
+        "text_vi": "Yêu cầu từng thành viên team ước tính thời lượng của mỗi hoạt động.",
+        "why": "Sai: team đang gặp khó; thêm người ước tính mà không có căn cứ không làm kết quả đáng tin hơn (bottom-up nhưng thiếu dữ liệu)."
+      },
+      {
+        "key": "B",
+        "text": "Consider the project schedule constraints and estimate the activities accordingly.",
+        "text_vi": "Xét các ràng buộc lịch trình của dự án rồi ước tính các hoạt động cho phù hợp.",
+        "why": "Sai: ước tính theo ràng buộc là làm ngược (lấy deadline suy ra thời lượng), che giấu rủi ro trễ và không 'reliable'; ràng buộc dùng khi lập lịch (Develop Schedule)."
+      },
+      {
+        "key": "C",
+        "text": "Access performance records of similar, past projects and use them as a reference.",
+        "text_vi": "Truy cập hồ sơ hiệu suất của các dự án tương tự trong quá khứ và dùng làm tham chiếu.",
+        "why": "Đúng: team thiếu căn cứ và dữ liệu thực tế của dự án tương tự là căn cứ khách quan nhất. Estimate Activity Durations dùng OPA (historical duration database, lessons learned) với analogous, parametric, three-point (tE = (O + 4M + P)/6), expert judgment, bottom-up; PM cung cấp dữ liệu, team ước tính."
+      },
+      {
+        "key": "D",
+        "text": "Consult other project managers for the duration estimate of each activity.",
+        "text_vi": "Tham khảo các PM khác để lấy ước tính thời lượng cho từng hoạt động.",
+        "why": "Sai: expert judgment có giá trị nhưng PM khác không hiểu chi tiết dự án này; kém tin cậy hơn dữ liệu thực tế (chỉ bổ trợ)."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Cần ước tính 'reliable' thì dùng dữ liệu lịch sử của dự án tương tự (analogous/parametric); không ước tính cho vừa deadline. Phạm vi: Schedule – Estimate Activity Durations (analogous, parametric; OPA).",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "schedule-0008",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "agile"
+    ],
+    "question": "An experienced project manager joins an ongoing project and wants to estimate the amount of time required to tackle several complex tasks. The team uses a kanban board but is open to new approaches. The project manager suggests using story points. What is the first thing the team should do before implementing this new approach?",
+    "question_vi": "Một PM giàu kinh nghiệm tham gia dự án đang chạy và muốn ước lượng thời gian cho một số công việc phức tạp. Team dùng kanban board nhưng sẵn sàng thử cách tiếp cận mới. PM đề xuất dùng story point. Việc đầu tiên team nên làm trước khi áp dụng cách mới này là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Calculate the story points only for new backlog items.",
+        "text_vi": "Chỉ tính story point cho các backlog item mới.",
+        "why": "Sai: việc đang làm không có điểm, thiếu mốc so sánh và số liệu không nhất quán (board có hai loại đơn vị)."
+      },
+      {
+        "key": "B",
+        "text": "Estimate the story points required for the entire task board.",
+        "text_vi": "Ước lượng story point cần cho toàn bộ task board.",
+        "why": "Sai: bao gồm cả việc đã xong, tốn công mà không tạo giá trị (lãng phí)."
+      },
+      {
+        "key": "C",
+        "text": "Convert all work in progress (WIP) items to story points.",
+        "text_vi": "Quy đổi tất cả hạng mục work in progress (WIP) sang story point.",
+        "why": "Đúng: board có việc đang chạy; story point là relative estimation (Planning Poker, affinity estimating), team chọn vài item quen thuộc làm mốc và quy đổi WIP để mọi việc còn lại cùng một thang đo, rồi mới ước lượng backlog mới và theo dõi throughput/velocity."
+      },
+      {
+        "key": "D",
+        "text": "Measure and track story points over several sprints.",
+        "text_vi": "Đo lường và theo dõi story point qua nhiều sprint.",
+        "why": "Sai: là bước sau khi đã có điểm; team đang dùng Kanban, chưa có sprint (sai thứ tự)."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Chuyển sang story point thì đưa việc đang chạy (WIP) về cùng thang đo trước, rồi mới ước lượng việc mới và đo velocity; cả team ước lượng, PM facilitate. Lưu ý: A cũng có lý (nhiều agile coach khuyên không ước lượng lại việc đang làm); key C dựa trên nhu cầu có mốc so sánh và thang đo thống nhất. Phạm vi: Schedule (agile) - ước lượng story points; Kanban flow.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "schedule-0009",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "One day before starting a task, the technical lead proposed a new implementation approach that could reduce the schedule by one week. However, if the approach does not work, the task will be delayed by three days. What should the project manager do next?",
+    "question_vi": "Một ngày trước khi bắt đầu một task, technical lead đề xuất cách triển khai mới có thể rút ngắn tiến độ một tuần. Tuy nhiên nếu cách này không hiệu quả, task sẽ bị trễ ba ngày. PM nên làm gì tiếp theo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Initiate a change request to reduce the schedule by one week.",
+        "text_vi": "Khởi tạo change request để rút ngắn tiến độ một tuần.",
+        "why": "Sai: chưa chắc cách mới thành công và chưa phân tích (quá sớm)."
+      },
+      {
+        "key": "B",
+        "text": "Tell the technical lead that the new approach is not feasible.",
+        "text_vi": "Nói với technical lead rằng cách mới không khả thi.",
+        "why": "Sai: bỏ cơ hội khi chưa phân tích, làm team ngại đề xuất (bỏ qua opportunity)."
+      },
+      {
+        "key": "C",
+        "text": "Refer to the network diagram to determine the float for this task.",
+        "text_vi": "Tham chiếu network diagram để xác định float của task này.",
+        "why": "Đúng: có cả cơ hội (rút 1 tuần) và rủi ro (trễ 3 ngày); PM cần biết rủi ro có chấp nhận được không. Control Schedule - network diagram và CPM: total float = LS - ES = LF - EF; nếu float từ 3 ngày trở lên thì trễ 3 ngày không làm lùi ngày kết thúc dự án nên có thể thử; nếu task trên critical path (float = 0) thì phải cân nhắc kỹ và có kế hoạch dự phòng."
+      },
+      {
+        "key": "D",
+        "text": "Communicate the possible three-day delay to the sponsor.",
+        "text_vi": "Thông báo cho sponsor về khả năng trễ ba ngày.",
+        "why": "Sai: nếu có float thì trễ task không ảnh hưởng dự án; báo khi chưa phân tích gây lo ngại không cần thiết (quá sớm)."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Đề xuất có thể làm trễ một task thì xem float trên network diagram trước khi quyết; rút ngắn một task chỉ rút ngắn dự án khi task đó nằm trên critical path. Phạm vi: Schedule - Control Schedule (network diagram, float); Risk - threat và opportunity.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "schedule-0010",
+    "domain": "schedule",
+    "tags": [
+      "process"
+    ],
+    "question": "A project has a budgeted cost of $120,000. According to the schedule, 15% of the project should have been completed after one month. After a month, only 12% of the project has actually been completed. What is the scheduled performance index (SPI)?",
+    "question_vi": "Một dự án có ngân sách 120.000 đô la. Theo kế hoạch, 15% dự án phải hoàn thành sau một tháng. Sau một tháng, thực tế chỉ hoàn thành 12% dự án. Chỉ số hiệu suất tiến độ (SPI) là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.6",
+        "text_vi": "0,6",
+        "why": "Sai: không khớp phép tính chuẩn nào, là kết quả của việc lấy nhầm số."
+      },
+      {
+        "key": "B",
+        "text": "0.8",
+        "text_vi": "0,8",
+        "why": "Đúng: PV = 15% x 120.000 = 18.000; EV = 12% x 120.000 = 14.400; SPI = EV / PV = 14.400 / 18.000 = 0,8. Cách nhanh: cùng BAC nên SPI = 12% / 15% = 0,8. SPI < 1 nghĩa là chậm tiến độ (SV = -3.600)."
+      },
+      {
+        "key": "C",
+        "text": "0.9",
+        "text_vi": "0,9",
+        "why": "Sai: ước lượng cảm tính, không ra từ công thức."
+      },
+      {
+        "key": "D",
+        "text": "1.25",
+        "text_vi": "1,25",
+        "why": "Sai: là PV / EV = 18.000 / 14.400, tức đảo ngược công thức; SPI > 1 lại nói dự án nhanh hơn kế hoạch, trái với dữ liệu."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "SPI = EV / PV (EV luôn ở tử số); cùng BAC thì SPI = % thực tế chia % kế hoạch; SPI < 1 là chậm. Đề không cho AC vì SPI không cần AC. Phạm vi: Schedule - Control Schedule; Cost - Earned Value Management.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "schedule-0011",
+    "domain": "schedule",
+    "tags": [
+      "cost",
+      "process"
+    ],
+    "question": "During a steering committee meeting, a senior executive raised a concern that although the key cost parameters are reported to be on track, the project might not be delivering the work that was originally scheduled. What measurement should the project manager use to address this concern?",
+    "question_vi": "Trong họp steering committee, một lãnh đạo lo rằng tuy các chỉ số chi phí đều ổn, dự án có thể không hoàn thành khối lượng công việc theo kế hoạch. PM nên dùng chỉ số nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cost Variance (CV)",
+        "text_vi": "Cost Variance (CV)",
+        "why": "Sai: đo chi phí (EV − AC); đề nói chi phí đã ổn, và CV không cho biết tiến độ."
+      },
+      {
+        "key": "B",
+        "text": "Earned Value (EV)",
+        "text_vi": "Earned Value (EV)",
+        "why": "Sai: chỉ là giá trị công việc đã làm; đứng một mình không so được với kế hoạch."
+      },
+      {
+        "key": "C",
+        "text": "Schedule Variance (SV)",
+        "text_vi": "Schedule Variance (SV)",
+        "why": "Đúng: Câu hỏi là “đã làm được bao nhiêu so với kế hoạch”. SV = EV − PV trả lời đúng điều đó. SV < 0 nghĩa là chậm so với kế hoạch; SV > 0 là vượt. Control Schedule/Control Costs dùng Earned Value Management. Các công thức chính: CV = EV − AC, SV = EV − PV, CPI = EV/AC, SPI = EV/PV. Ví dụ: PV = 100k, EV = 80k → SV = −20k, SPI = 0,8. PM tính và trình bày cho steering committee trong báo cáo hiệu suất."
+      },
+      {
+        "key": "D",
+        "text": "Planned Value (PV)",
+        "text_vi": "Planned Value (PV)",
+        "why": "Sai: chỉ là giá trị công việc dự kiến; không cho biết thực tế."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Quy trình chuẩn PMI: Control Schedule/Control Costs dùng Earned Value Management. Các công thức chính: CV = EV − AC, SV = EV − PV, CPI = EV/AC, SPI = EV/PV. Ví dụ: PV = 100k, EV = 80k → SV = −20k, SPI = 0,8. Phạm vi: Cost/Schedule – Earned Value Analysis. Bài học: “Có làm đúng khối lượng theo kế hoạch không?” → SV = EV − PV (hoặc SPI = EV/PV). Chi phí → CV, CPI.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "schedule-0012",
+    "domain": "schedule",
+    "tags": [
+      "agile",
+      "people",
+      "process"
+    ],
+    "question": "An agile project is midway through its ten iteration cycles. During the last iteration, the team had to work overtime to accomplish the goal. In the iteration retrospective, the team agreed that they took more time than planned because they did not have the required experience when they executed the assigned tasks for the first time. What should the project manager do?",
+    "question_vi": "Dự án agile đang ở giữa 10 chu kỳ iteration. Trong iteration vừa rồi, team phải làm thêm giờ để đạt mục tiêu. Trong iteration retrospective, team thống nhất rằng họ mất nhiều thời gian hơn dự kiến vì chưa có kinh nghiệm khi thực hiện các việc được giao lần đầu. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask the project sponsor for additional team training.",
+        "text_vi": "Xin sponsor đào tạo thêm cho team.",
+        "why": "Sai: team đã học được qua lần làm đầu; vấn đề còn lại là ước lượng. Nếu thật sự thiếu kỹ năng, PM xử lý trong team (pairing, mentoring) trước khi xin sponsor."
+      },
+      {
+        "key": "B",
+        "text": "Ask the sponsor to approve a change request for more time in future iterations.",
+        "text_vi": "Xin sponsor duyệt change request để có thêm thời gian cho các iteration sau.",
+        "why": "Sai: iteration là timebox cố định; agile điều chỉnh khối lượng việc, không kéo dài iteration."
+      },
+      {
+        "key": "C",
+        "text": "Ask the team to re-assess their effort estimates in the iteration planning session.",
+        "text_vi": "Yêu cầu team đánh giá lại ước lượng effort trong buổi iteration planning.",
+        "why": "Đúng: nguyên nhân là ước lượng thấp vì làm lần đầu; giờ team có kinh nghiệm và velocity thực tế nên ước lượng lại sẽ sát hơn. Team (người làm là người ước lượng) dùng story points/planning poker, nhận khối lượng phù hợp; PM/scrum master facilitate."
+      },
+      {
+        "key": "D",
+        "text": "Ask the product owner to reprioritize the product backlog.",
+        "text_vi": "Yêu cầu product owner sắp xếp lại product backlog.",
+        "why": "Sai: thứ tự ưu tiên không phải vấn đề, vấn đề là ước lượng."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Retrospective tạo action item rồi áp dụng ở iteration planning; Agile Manifesto principle 8: sustainable pace, không lấy overtime làm cách bù. Phạm vi: Schedule (estimating); Agile (iteration planning, retrospective). Bài học: retrospective cho thấy ước lượng thấp thì team ước lượng lại ở iteration planning, giữ timebox và sustainable pace.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "schedule-0013",
+    "domain": "schedule",
+    "tags": [
+      "adaptive-planning",
+      "agile",
+      "business-environment",
+      "process"
+    ],
+    "question": "An agile project team is building a website for a client. The client informs the product owner that their company has decided to release the website one month ahead of schedule, in order to take advantage of a business opportunity. What should the project manager have the team do?",
+    "question_vi": "Một team dự án agile đang xây dựng website cho khách hàng. Khách hàng báo với product owner rằng công ty họ quyết định phát hành website sớm hơn kế hoạch một tháng để tận dụng một cơ hội kinh doanh. PM nên cho team làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Commit additional resources to complete work a month in advance.",
+        "text_vi": "Bổ sung nguồn lực để hoàn thành công việc sớm một tháng.",
+        "why": "Sai: chưa biết cần gì đã thêm người; thêm người giữa chừng cần thời gian làm quen, chưa chắc nhanh hơn (giải pháp trước phân tích)."
+      },
+      {
+        "key": "B",
+        "text": "Meet as a group to assess what is possible to complete by the new timelines.",
+        "text_vi": "Họp cả nhóm để đánh giá những gì có thể hoàn thành theo mốc thời gian mới.",
+        "why": "Đúng: thời gian bị rút ngắn và cơ hội kinh doanh có thật; agile giữ cố định time và cost, linh hoạt scope, nên câu hỏi đúng là 'trong thời gian mới, giao được những gì có giá trị nhất?'. Team ước lượng theo velocity, product owner xếp backlog theo giá trị (MoSCoW, MVP), rồi thống nhất với khách hàng phạm vi bản phát hành sớm; phần còn lại ra ở release sau."
+      },
+      {
+        "key": "C",
+        "text": "Tell the client it is not possible to release the website this early.",
+        "text_vi": "Nói với khách hàng rằng không thể phát hành website sớm như vậy.",
+        "why": "Sai: từ chối khi chưa đánh giá, đi ngược tinh thần hợp tác với khách hàng; có thể giao được một phần giá trị."
+      },
+      {
+        "key": "D",
+        "text": "Conduct a retrospective meeting to understand how they could have worked faster.",
+        "text_vi": "Tổ chức retrospective để hiểu làm thế nào họ có thể làm nhanh hơn.",
+        "why": "Sai: retrospective nhìn lại quá khứ để cải tiến quy trình, không trả lời câu hỏi phạm vi cho mốc mới, và có ý trách team."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Adaptive planning, lập lại release plan: team dựa trên velocity ước lượng khối lượng làm được, product owner ưu tiên theo giá trị, PM facilitate và trao đổi với khách hàng. Phạm vi: Business Environment (external changes); Schedule (release planning); Scope (backlog prioritization). Bài học: deadline bị rút ngắn thì team cùng đánh giá làm được gì, product owner ưu tiên theo giá trị; giữ time, linh hoạt scope.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "schedule-0014",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "An entrepreneur has initiated a software development project. The project charter has been approved, and a project manager has been assigned to oversee the project's execution. During development, unforeseen political risks arise, causing an urgent need to expedite the project. The project's sponsor has requested a report on any anticipated delays. Which tool should the project manager use to prepare the report on expected delays?",
+    "question_vi": "Một doanh nhân khởi xướng một dự án phát triển phần mềm. Project charter đã được duyệt và một PM được giao điều hành thực hiện dự án. Trong quá trình phát triển, xuất hiện các rủi ro chính trị bất ngờ, gây nhu cầu cấp bách phải đẩy nhanh dự án. Sponsor yêu cầu báo cáo về các khả năng trễ dự kiến. PM nên dùng công cụ nào để lập báo cáo về độ trễ dự kiến?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trend analysis",
+        "text_vi": "Trend analysis.",
+        "why": "Đúng: sponsor muốn biết sẽ trễ bao nhiêu, tức cần dự báo; trend analysis dùng dữ liệu hiệu suất theo thời gian để xem dự án đang tốt lên hay xấu đi và dự đoán kết quả tương lai (ví dụ xu hướng SPI theo từng kỳ). Kết quả là schedule forecasts gửi sponsor."
+      },
+      {
+        "key": "B",
+        "text": "Root cause analysis",
+        "text_vi": "Root cause analysis.",
+        "why": "Sai: tìm nguyên nhân của vấn đề đã xảy ra, không dự báo độ trễ tương lai."
+      },
+      {
+        "key": "C",
+        "text": "Quality reports",
+        "text_vi": "Quality reports.",
+        "why": "Sai: báo cáo về vấn đề chất lượng và đề xuất cải tiến, không phải tiến độ."
+      },
+      {
+        "key": "D",
+        "text": "Milestone list",
+        "text_vi": "Milestone list.",
+        "why": "Sai: danh sách các mốc quan trọng, cho biết mốc nào nhưng không tự dự báo trễ."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Control Schedule và Monitor and Control Project Work dùng data analysis: trend analysis, earned value analysis (SPI = EV/PV, SV = EV - PV), variance analysis. Phạm vi: Schedule (Control Schedule).",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "schedule-0015",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "A project manager is planning the next release for the software development team. The team has completed two releases to date, and the product backlog for the next release has been confirmed. Which of the following tools should the project manager use to plan the duration for the next release?",
+    "question_vi": "Một project manager đang lập kế hoạch cho release kế tiếp của team phát triển phần mềm. Team đã hoàn thành hai release đến nay và product backlog cho release kế tiếp đã được xác nhận. Project manager nên dùng công cụ nào sau đây để lập kế hoạch thời lượng cho release kế tiếp?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Product roadmap",
+        "text_vi": "Product roadmap",
+        "why": "Sai: cho thấy hướng phát triển sản phẩm qua nhiều release ở mức cao, không đủ chi tiết để tính thời gian một release."
+      },
+      {
+        "key": "B",
+        "text": "Resource calendar",
+        "text_vi": "Resource calendar",
+        "why": "Sai: cho biết ai rảnh lúc nào, là đầu vào phụ cho lịch; một mình nó không tính được thời gian release."
+      },
+      {
+        "key": "C",
+        "text": "Work breakdown structure (WBS)",
+        "text_vi": "Work breakdown structure (WBS)",
+        "why": "Đúng: backlog release đã chốt nên phạm vi đã rõ; muốn biết cần bao lâu thì phân rã phạm vi thành các phần việc nhỏ để ước lượng rồi cộng lại (Create WBS, Define Activities, Estimate Durations, Develop Schedule). Trong hybrid, backlog release có thể tổ chức theo feature, story, task giống WBS, kết hợp dữ liệu hai release trước. PM điều phối, team phân rã và ước lượng, PO xác nhận phạm vi."
+      },
+      {
+        "key": "D",
+        "text": "Burndown chart",
+        "text_vi": "Burndown chart",
+        "why": "Sai: công cụ theo dõi công việc còn lại trong quá trình thực hiện, chỉ dùng gián tiếp để lấy velocity; theo đáp án của đề, đây là công cụ monitoring chứ không phải planning."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Scope – Create WBS; Schedule – Estimate Activity Durations, release planning. Lưu ý: đáp án này gây tranh cãi; theo tư duy agile thuần, thời gian release = tổng story point / velocity và velocity của hai release trước đọc từ burndown chart nên nhiều người chọn D. File đề chọn C vì burndown là công cụ theo dõi tiến độ, còn WBS là công cụ lập kế hoạch. Bài học: 'plan' + phạm vi đã chốt thì phân rã công việc; 'track/monitor' thì burndown.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "schedule-0016",
+    "domain": "schedule",
+    "tags": [
+      "agile",
+      "people",
+      "process"
+    ],
+    "question": "A project team is working on backlog items within a four-week sprint. Suddenly, a critical team member announces that they will unexpectedly be absent for one week, leaving ongoing tasks incomplete. What would be the most appropriate action for the project manager to take in this situation?",
+    "question_vi": "Một team dự án đang làm các hạng mục backlog trong sprint bốn tuần. Đột nhiên một thành viên chủ chốt báo sẽ vắng bất ngờ một tuần, để lại các việc đang làm dở. Hành động phù hợp nhất của PM trong tình huống này là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Support a knowledge transfer between the team member who will be away and the other project team members.",
+        "text_vi": "Hỗ trợ chuyển giao kiến thức giữa thành viên sắp vắng và các thành viên còn lại của team.",
+        "why": "Gần đúng nhưng chưa đủ: tốt cho việc dở dang nhưng không bù được năng lực bị mất; người khác nhận thêm việc thì việc của họ sẽ chậm."
+      },
+      {
+        "key": "B",
+        "text": "Add a temporary resource to the team to help increase velocity and complete the items for this sprint.",
+        "text_vi": "Thêm một nguồn lực tạm thời vào team để tăng velocity và hoàn thành các hạng mục của sprint này.",
+        "why": "Sai: người mới cần thời gian làm quen và được kèm, ngắn hạn thường giảm velocity; agile ưu tiên team ổn định."
+      },
+      {
+        "key": "C",
+        "text": "Remove a few items from the current sprint after getting the approval of the product owner.",
+        "text_vi": "Bỏ bớt vài hạng mục khỏi sprint hiện tại sau khi được product owner chấp thuận.",
+        "why": "Đúng: năng lực team giảm thật; giữ nguyên cam kết dẫn tới làm dở hoặc ép chất lượng. Sprint là timebox cố định, phạm vi sprint được thương lượng lại với product owner (PO chọn hạng mục bỏ, hạng mục đó quay về product backlog)."
+      },
+      {
+        "key": "D",
+        "text": "Increase the sprint duration so the team can complete all the planned items and present them to the product owner.",
+        "text_vi": "Kéo dài thời lượng sprint để team hoàn thành mọi hạng mục đã lên kế hoạch và trình bày cho product owner.",
+        "why": "Sai: vi phạm timebox; sprint không kéo dài, phạm vi mới là thứ điều chỉnh."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Scrum/Agile Practice Guide: độ dài sprint cố định, phạm vi sprint thương lượng với PO miễn không phá sprint goal. Phạm vi: Agile - sprint backlog, timebox; Schedule - capacity. Lưu ý: đáp án gây tranh luận, A (knowledge transfer) cũng hợp lý và khớp tag Process 16; key chọn C vì người vắng 'unexpectedly' có thể không kịp bàn giao và dù bàn giao xong team vẫn thiếu một người một tuần. Thực tế nên làm cả hai nếu có thời gian.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "schedule-0017",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "A project manager is planning for a complex project that must deliver a high-quality product within the agreed-upon budget. The project stakeholders are eager to see the product launched and are pressuring the team to deliver the product as soon as possible. The project manager must determine the project's estimated duration and address stakeholder expectations. How should the project manager determine a realistic project duration estimate?",
+    "question_vi": "PM đang lập kế hoạch cho một dự án phức tạp phải giao sản phẩm chất lượng cao trong ngân sách đã thống nhất. Các stakeholder nôn nóng muốn thấy sản phẩm ra mắt và đang ép team giao càng sớm càng tốt. PM phải xác định thời gian dự án ước tính và xử lý kỳ vọng của stakeholder. PM nên xác định ước lượng thời gian dự án thực tế bằng cách nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Confirm stakeholder delivery expectations.",
+        "text_vi": "Xác nhận kỳ vọng giao hàng của stakeholder.",
+        "why": "Sai: đó là mong muốn, không phải ước lượng; lấy kỳ vọng làm căn cứ dễ dẫn tới lịch thiếu thực tế (quản lý kỳ vọng là bước sau)."
+      },
+      {
+        "key": "B",
+        "text": "Estimate the duration of each project task.",
+        "text_vi": "Ước lượng thời gian của từng công việc trong dự án.",
+        "why": "Đúng: dự án phức tạp và bị ép tiến độ nên cần con số thực tế có sức thuyết phục. Bottom-up estimating (ước từng activity rồi tổng hợp theo network diagram/critical path) cho độ chính xác cao nhất, người trực tiếp làm cùng tham gia; có con số rồi mới đặt kỳ vọng cho stakeholder."
+      },
+      {
+        "key": "C",
+        "text": "Analyze industry benchmarks and standards.",
+        "text_vi": "Phân tích các benchmark và tiêu chuẩn ngành.",
+        "why": "Sai: gần với analogous estimating, nhanh nhưng kém chính xác, nhất là với dự án phức tạp có đặc thù riêng."
+      },
+      {
+        "key": "D",
+        "text": "Tell the team to create a detailed release plan.",
+        "text_vi": "Bảo team lập release plan chi tiết.",
+        "why": "Sai: release plan là công cụ agile và cũng cần ước lượng làm đầu vào; 'tell the team' là mệnh lệnh, không trả lời ước lượng thế nào."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Define Activities, Sequence Activities, Estimate Activity Durations, Develop Schedule; bottom-up cho dự án phức tạp. Phạm vi: Schedule Management - Estimate Activity Durations. Bài học: ước lượng thực tế cho dự án phức tạp thì bottom-up từ từng công việc cùng team; áp lực của stakeholder không phải căn cứ.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "schedule-0018",
+    "domain": "schedule",
+    "tags": [
+      "people",
+      "process",
+      "risk",
+      "schedule"
+    ],
+    "question": "A team member is unable to work for one week because of sick leave. The team member is currently assigned to a task on the critical path. What is the next step the project manager should take?",
+    "question_vi": "Một thành viên nhóm không thể làm việc một tuần vì nghỉ ốm. Người này đang được giao một công việc nằm trên critical path. Bước tiếp theo PM nên làm là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Choose another team member to take over the task immediately.",
+        "text_vi": "Chọn ngay một thành viên khác tiếp quản công việc.",
+        "why": "Sai: hành động ngay khi chưa biết mức độ tác động là vội vàng, có thể không cần thiết hoặc tốn kém (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Evaluate the possible impacts of a project delay.",
+        "text_vi": "Đánh giá các tác động có thể có của việc dự án bị trễ.",
+        "why": "Đúng: trước khi hành động phải biết tác động lên schedule; công việc nằm trên critical path nên trễ một tuần có thể làm trễ dự án, và còn float hay không quyết định hướng xử lý (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Refer to the risk response plan to mitigate this issue.",
+        "text_vi": "Tham khảo risk response plan để giảm thiểu vấn đề này.",
+        "why": "Sai: nghỉ ốm của một thành viên là sự việc đã xảy ra, cần đánh giá tác động trước khi dùng kế hoạch ứng phó (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Convince the team member to proceed with completing the task.",
+        "text_vi": "Thuyết phục thành viên tiếp tục hoàn thành công việc.",
+        "why": "Sai: ép người đang nghỉ ốm làm việc là phi đạo đức và không thực tế (giải thích bổ sung)"
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Quy trình chuẩn PMI: khi có sự kiện ảnh hưởng đến công việc trên critical path, PM trước hết phân tích tác động lên schedule rồi mới chọn phương án như crashing, fast tracking hoặc phân công lại. Phân tích trước, hành động sau. (giải thích bổ sung)",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "schedule-0019",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule",
+      "hybrid"
+    ],
+    "question": "A project manager works in an organization using a hybrid project delivery approach. The scope of the project is to implement a new human resources system. The infrastructure will be delivered by another project, and both projects are part of a business transformation program aimed to improve human resources processes. The project schedule needs to be finalized, but the project manager of the other project is unable to provide delivery dates for the infrastructure. What should the project manager do?",
+    "question_vi": "PM làm việc trong tổ chức dùng cách tiếp cận hybrid. Phạm vi dự án là triển khai hệ thống nhân sự mới. Hạ tầng do một dự án khác cung cấp, cả hai dự án thuộc một chương trình chuyển đổi kinh doanh. Schedule cần được chốt nhưng PM của dự án kia chưa thể đưa ra ngày giao hạ tầng. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Wait for the infrastructure project to have a schedule and then develop the human resources system project's schedule.",
+        "text_vi": "Chờ dự án hạ tầng có schedule rồi mới lập schedule cho dự án hệ thống nhân sự.",
+        "why": "Sai: chờ đợi làm dự án đứng yên và trễ (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Discuss the situation with the other project manager, agree on a few milestones, and then continue working on the human resources system project's schedule.",
+        "text_vi": "Trao đổi với PM kia, thống nhất vài milestone rồi tiếp tục lập schedule.",
+        "why": "Sai: hợp lý nhưng chỉ thống nhất vài milestone chứ chưa dùng thông tin sẵn có từ program và chưa có cơ chế căn chỉnh liên tục (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Develop a schedule based on the information available from the program management team and then progressively align the milestones with the infrastructure project.",
+        "text_vi": "Lập schedule dựa trên thông tin có sẵn từ program management team rồi dần căn chỉnh các milestone với dự án hạ tầng.",
+        "why": "Đúng: dùng thông tin hiện có từ cấp program để tiến lên, đồng thời lập kế hoạch cuốn chiếu (rolling wave) và căn chỉnh dần khi có thêm dữ liệu, phù hợp với hybrid và phụ thuộc giữa các dự án trong program (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Develop a schedule based on the information available and ask the other project manager to align the infrastructure milestones with the human resources project's delivery dates.",
+        "text_vi": "Lập schedule theo thông tin có sẵn và yêu cầu PM kia căn chỉnh milestone hạ tầng theo ngày giao của dự án mình.",
+        "why": "Sai: áp đặt cho dự án khác, không hợp tác và không phối hợp qua program (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Trong program, các dự án phụ thuộc nhau; PM dùng thông tin có từ program, lập kế hoạch tiến dần (progressive elaboration) và căn chỉnh liên tục thay vì chờ hoặc áp đặt. (giải thích bổ sung)",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "schedule-0020",
+    "domain": "schedule",
+    "tags": [
+      "adaptive-planning",
+      "process"
+    ],
+    "question": "A team is working on a new technology deployment project. This product has never been implemented before so there is no past data or historical records. The team is challenged to provide an initial timeline, budget, and other critical estimations to the client. How should the project manager handle this situation?",
+    "question_vi": "Nhóm triển khai một công nghệ mới chưa từng được thực hiện nên không có dữ liệu lịch sử. Nhóm gặp khó khi đưa ra timeline, ngân sách và các ước lượng quan trọng ban đầu cho khách hàng. PM nên xử lý thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Develop up-front project management plans with a detailed budget.",
+        "text_vi": "Lập trước các kế hoạch quản lý dự án với ngân sách chi tiết.",
+        "why": "Sai: không có dữ liệu lịch sử nên kế hoạch chi tiết ngay từ đầu thiếu căn cứ và dễ sai (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Provide guidance on project cost, time, and quality.",
+        "text_vi": "Đưa hướng dẫn về chi phí, thời gian và chất lượng của dự án.",
+        "why": "Sai: chỉ hướng dẫn chung, không giải quyết việc đưa ra ước lượng (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Develop estimations with the team and explain the assumptions to the client.",
+        "text_vi": "Cùng nhóm lập ước lượng và giải thích các giả định cho khách hàng.",
+        "why": "Đúng: nhóm là người hiểu công việc nhất; ước lượng kèm giả định minh bạch giúp khách hàng hiểu mức bất định (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Encourage the team to perform retrospectives at intervals.",
+        "text_vi": "Khuyến khích nhóm làm retrospective định kỳ.",
+        "why": "Sai: retrospective giúp cải tiến quy trình, không giúp đưa ra ước lượng ban đầu (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi thiếu dữ liệu lịch sử, PM cùng nhóm ước lượng, ghi rõ giả định và truyền thông minh bạch với khách hàng, sau đó tinh chỉnh khi có thêm thông tin. (giải thích bổ sung)",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "schedule-0021",
+    "domain": "schedule",
+    "tags": [
+      "adaptive-planning",
+      "process"
+    ],
+    "question": "Operations for a new technology-based project are being transitioned to a new project team. Early in the execution phase, the project manager discovers major gaps in the documentation, which will hamper knowledge transfer. The solution launch date cannot be delayed, and the budget cannot be increased. How should the project manager structure the project to optimize the work within the project constraints?",
+    "question_vi": "Hoạt động của một dự án công nghệ mới đang được chuyển giao cho một team mới. Đầu giai đoạn thực hiện, PM phát hiện khoảng trống lớn trong tài liệu, cản trở chuyển giao tri thức. Ngày ra mắt không thể trì hoãn và ngân sách không thể tăng. PM nên cấu trúc dự án thế nào để tối ưu công việc trong các ràng buộc?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Double the team size by assigning less expensive, outsourced resources.",
+        "text_vi": "Nhân đôi quy mô team bằng nguồn lực thuê ngoài rẻ hơn.",
+        "why": "Sai: Tăng nhân lực làm tăng chi phí và chi phí giao tiếp, trong khi tri thức đang thiếu. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Split knowledge transfer and knowledge testing to run in parallel.",
+        "text_vi": "Tách chuyển giao tri thức và kiểm tra tri thức để chạy song song.",
+        "why": "Sai: Chạy song song khó khi tài liệu còn thiếu; không giải quyết việc học nhanh. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Eliminate all slack and re-plan the tasks using a rolling wave approach.",
+        "text_vi": "Loại bỏ toàn bộ slack và lập kế hoạch lại bằng rolling wave.",
+        "why": "Sai: Bỏ slack làm tăng rủi ro; rolling wave không giúp lấp khoảng trống tri thức. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Use agile sprints and Kanban to accelerate learning and fault-finding.",
+        "text_vi": "Dùng agile sprint và Kanban để đẩy nhanh việc học và tìm lỗi.",
+        "why": "Đúng: Vòng lặp ngắn và Kanban giúp học nhanh, phát hiện lỗ hổng sớm trong ràng buộc cố định. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi thời gian và ngân sách cố định nhưng thông tin thiếu, cách tiếp cận lặp (agile sprint, Kanban) cho phản hồi nhanh và học hỏi sớm, tối ưu công việc trong ràng buộc (adaptive planning). (giải thích bổ sung; file Chua_de cung cấp không chứa phần chữa cho bài này)",
+    "source": "LMS Test 2026-10-20"
+  },
+  {
+    "id": "schedule-0022",
+    "domain": "schedule",
+    "tags": [
+      "people",
+      "team"
+    ],
+    "question": "A project manager is leading a team that is developing a new software product. The deadline for the product launch is approaching, but the team is very behind schedule. The project manager has tried to motivate the team and help them catch up, but they have been unwilling and unsuccessful. What should the project manager do first?",
+    "question_vi": "Sắp đến hạn mà team chậm nhiều. PM đã thử tạo động lực và giúp đỡ nhưng không được. Việc đầu tiên là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meet with the project sponsor to discuss and develop a revised project plan.",
+        "text_vi": "Gặp sponsor để thảo luận và xây dựng project plan điều chỉnh.",
+        "why": "Đúng: kế hoạch không còn khả thi và PM đã thử hết cách trong thẩm quyền; sponsor cấp tiền, nguồn lực và có quyền quyết kế hoạch mới (giảm scope, dời hạn, thêm nguồn lực)."
+      },
+      {
+        "key": "B",
+        "text": "Request a project deadline extension and continue motivating the team.",
+        "text_vi": "Xin gia hạn deadline và tiếp tục tạo động lực cho team.",
+        "why": "Sai: chọn trước giải pháp dời hạn khi chưa phân tích cùng sponsor; tạo động lực đã chứng minh không hiệu quả."
+      },
+      {
+        "key": "C",
+        "text": "Use the forcing method to require the team to work overtime to meet the deadline.",
+        "text_vi": "Dùng phương pháp forcing để bắt team làm thêm giờ cho kịp deadline.",
+        "why": "Sai: ép buộc, trái tinh thần servant leader và làm team kiệt sức."
+      },
+      {
+        "key": "D",
+        "text": "Escalate the issue to the functional manager for additional resources.",
+        "text_vi": "Escalate vấn đề lên functional manager để xin thêm nguồn lực.",
+        "why": "Sai: chưa chắc thêm người giúp được; vấn đề là kế hoạch tổng thể, cần sponsor."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Quy trình PMI: điều chỉnh baseline tiến độ cần quyết định của người có thẩm quyền (Perform Integrated Change Control). Bài học: PM đã thử hết trong thẩm quyền mà kế hoạch vẫn không khả thi thì gặp sponsor để cùng làm kế hoạch mới. Phạm vi: ECO People 2, Process 6, PMBOK 6 Control Schedule.",
+    "source": "LMS Test 2026-10-22 (De_goc + Chua_de)"
+  },
+  {
+    "id": "schedule-0023",
+    "domain": "schedule",
+    "tags": [
+      "people",
+      "process",
+      "schedule"
+    ],
+    "question": "An organization has just has been shortlisted to win a project for implementing three magnetic resonance units in the main hospital for the country. The hospital's CEO asked the project manager for an updated proposal where the implementation time is reduced by 30%. Who should the project manager consult with to reduce the estimates in the most realistic way?",
+    "question_vi": "Công ty vào vòng chọn để lắp 3 máy cộng hưởng từ cho bệnh viện. CEO bệnh viện muốn rút ngắn thời gian triển khai 30%. PM nên hỏi ai để ước lượng lại thực tế nhất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hospital radiology team",
+        "text_vi": "Team khoa chẩn đoán hình ảnh của bệnh viện",
+        "why": "Đúng: thời gian triển khai phụ thuộc điều kiện tại khoa (mặt bằng, lịch hoạt động, quy trình nghiệm thu thiết bị); khoa radiology là người dùng cuối, hiểu rõ ràng buộc (expert judgment)."
+      },
+      {
+        "key": "B",
+        "text": "Project team",
+        "text_vi": "Project team",
+        "why": "Sai: thường là đáp án đúng cho ước lượng, nhưng ở đây công ty mới được shortlist, chưa có project team chính thức và ràng buộc nằm ở phía bệnh viện."
+      },
+      {
+        "key": "C",
+        "text": "Project sponsor",
+        "text_vi": "Project sponsor",
+        "why": "Sai: sponsor cấp tiền, không phải nguồn ước lượng chi tiết."
+      },
+      {
+        "key": "D",
+        "text": "Hospital procurement officer",
+        "text_vi": "Cán bộ mua sắm của bệnh viện",
+        "why": "Sai: phụ trách mua sắm, hợp đồng; không biết điều kiện kỹ thuật lắp đặt."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Quy trình PMI: Estimate Activity Durations dựa trên expert judgment của người hiểu công việc và điều kiện thực tế. Bài học: 'most realistic estimate' thì hỏi người hiểu rõ nơi công việc diễn ra; đọc kỹ bối cảnh dự án đã có team chưa. Phạm vi: ECO Process 6.",
+    "source": "LMS Test 2026-10-22 (De_goc + Chua_de)"
+  },
+  {
+    "id": "schedule-0024",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "dependencies"
+    ],
+    "question": "During a team meeting, team members were discussing the external dependencies of a project and asked the project manager for advice. What should the project manager ask the team to do?",
+    "question_vi": "Trong buổi họp, team thảo luận về các phụ thuộc bên ngoài của dự án và xin ý kiến PM. PM nên yêu cầu team làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Team must list out products launched by the competitors and try to copy their style.",
+        "text_vi": "Team phải liệt kê các sản phẩm đối thủ đã tung ra và cố gắng sao chép phong cách của họ.",
+        "why": "Sai: lạc đề, không liên quan tới dependency; sao chép đối thủ cũng không phải cách xác định yêu cầu."
+      },
+      {
+        "key": "B",
+        "text": "Team must list out all external dependencies and assess the impact of it on project deliveries.",
+        "text_vi": "Team phải liệt kê tất cả các phụ thuộc bên ngoài và đánh giá tác động của chúng lên việc giao sản phẩm của dự án.",
+        "why": "Đúng: external dependency là quan hệ giữa công việc dự án và việc bên ngoài (nhà cung cấp, cơ quan cấp phép, dự án khác) mà team không kiểm soát được, nên phải biết trước để lên kế hoạch và ứng phó. Team nhận diện và đánh giá vì hiểu công việc; PM hướng dẫn và theo dõi."
+      },
+      {
+        "key": "C",
+        "text": "Team must list out impact of a new competitor in the market.",
+        "text_vi": "Team phải liệt kê tác động của một đối thủ mới trên thị trường.",
+        "why": "Sai: đối thủ là yếu tố môi trường kinh doanh (EEF), không phải dependency của công việc dự án."
+      },
+      {
+        "key": "D",
+        "text": "Team must concentrate on their assigned work and forget external dependencies. This will not affect their work.",
+        "text_vi": "Team phải tập trung vào công việc được giao và quên các phụ thuộc bên ngoài. Điều này sẽ không ảnh hưởng công việc của họ.",
+        "why": "Sai: bỏ qua dependency sẽ dẫn đến trễ tiến độ bất ngờ; PMI luôn yêu cầu chủ động nhận diện."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Sequence Activities xác định loại dependency (mandatory/discretionary, internal/external); dependency có thể gây trễ nên cần đánh giá tác động và đưa vào risk register (nhiều tổ chức dùng RAID log). Bài học: external dependency thì liệt kê, đánh giá tác động, theo dõi (lịch + risk register), không bao giờ bỏ qua. Phạm vi: Schedule Management - Sequence Activities; Risk Management - Identify Risks.",
+    "source": "LMS Quiz 2026-11-03"
+  },
+  {
+    "id": "schedule-0025",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "agile",
+      "burndown"
+    ],
+    "question": "A stakeholder of an agile project asks the project manager to provide the remaining time planned for the project. What tool should the project manager use to provide this information?",
+    "question_vi": "Một stakeholder của dự án agile hỏi PM thời gian còn lại theo kế hoạch của dự án. PM nên dùng công cụ nào để cung cấp thông tin này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The planning poker analysis",
+        "text_vi": "Phân tích planning poker",
+        "why": "Sai: planning poker là kỹ thuật ước lượng đồng thuận cho từng user story, không cho thấy tiến độ hay thời gian còn lại. Chữ planned trong đề khớp với planning trong đáp án nên dễ nhầm."
+      },
+      {
+        "key": "B",
+        "text": "The release burndown chart",
+        "text_vi": "Release burndown chart",
+        "why": "Đúng: release burndown chart vẽ phần việc còn lại (thường bằng story point) qua từng iteration của release; dựa vào đường xu hướng và velocity có thể dự báo khi nào xong. Là information radiator phù hợp để báo cáo stakeholder (sprint burndown chỉ cho một sprint)."
+      },
+      {
+        "key": "C",
+        "text": "The count of story points for the remaining user stories",
+        "text_vi": "Số story point của các user story còn lại",
+        "why": "Sai: chỉ cho biết khối lượng còn lại, không phải thời gian; muốn ra thời gian còn phải chia cho velocity. Burndown chart đã thể hiện cả hai và xu hướng."
+      },
+      {
+        "key": "D",
+        "text": "The work breakdown structure",
+        "text_vi": "Work breakdown structure",
+        "why": "Sai: WBS phân rã scope trong predictive, không có thông tin thời gian hay tiến độ còn lại."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Agile + remaining work/time của release/dự án thì dùng release burndown chart; planning poker là ước lượng, không phải báo cáo. Cẩn thận chữ giống nhau giữa đề và đáp án. Phạm vi: Agile - release planning, burndown chart; Schedule - Control Schedule; Communications.",
+    "source": "LMS Quiz 2026-11-03"
+  },
+  {
+    "id": "schedule-0026",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "A project's statement of work (SOW) requires that the project be delivered in nine months. The project manager believes that the timeline is not realistic. What should the project manager do?",
+    "question_vi": "SOW yêu cầu giao dự án trong 9 tháng; PM cho rằng không thực tế. PM làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Involve the change control board (CCB) in the Perform Integrated Change Control process",
+        "text_vi": "Đưa change control board (CCB) vào quy trình Perform Integrated Change Control",
+        "why": "Sai: chưa có baseline nên chưa có gì để CCB duyệt thay đổi (Change control)."
+      },
+      {
+        "key": "B",
+        "text": "Submit a written request to the project sponsor for additional resources and budget",
+        "text_vi": "Gửi sponsor văn bản đề nghị thêm nguồn lực và ngân sách",
+        "why": "Sai: đã chọn trước giải pháp khi chưa có căn cứ (Resources)."
+      },
+      {
+        "key": "C",
+        "text": "Meet with subject matter experts (SMEs) and the project sponsor to set expectations",
+        "text_vi": "Họp với các subject matter expert (SME) và sponsor để thống nhất kỳ vọng",
+        "why": "Đúng: PM mới chỉ \"tin\" là không khả thi, cần SME xác nhận bằng ước lượng thực tế (expert judgment), rồi cùng sponsor (người có quyền quyết định) thống nhất kỳ vọng: giảm scope, thêm nguồn lực hoặc điều chỉnh thời hạn."
+      },
+      {
+        "key": "D",
+        "text": "Negotiate a new timeline with the project sponsor",
+        "text_vi": "Đàm phán thời hạn mới với sponsor",
+        "why": "Sai: đàm phán khi chưa có số liệu từ SME; chỉ có một phương án (dời hạn) (Negotiation)."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "SOW là đầu vào, chưa có baseline; \"believes\" mới là cảm nhận. Dùng expert judgment lấy căn cứ rồi cùng sponsor thống nhất kỳ vọng. Phạm vi: ECO Process 6, Process 10; PMBOK 6: Estimate Activity Durations - expert judgment. Bài học: PM \"tin\" kế hoạch không khả thi → hỏi SME lấy căn cứ, rồi cùng sponsor thống nhất kỳ vọng.",
+    "source": "LMS QuizPMA 2026-10-23"
+  },
+  {
+    "id": "schedule-0027",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "While reviewing the approved project schedule, the project manager realizes that the milestones are unrealistic due to longer-than-expected procurement lead times for certain key project components. The project manager needs to update the schedule baseline to reflect the long lead times. What should the project manager do first?",
+    "question_vi": "Xem lại lịch đã duyệt, PM thấy các mốc không thực tế vì thời gian mua sắm dài hơn dự kiến. PM cần cập nhật schedule baseline. Việc đầu tiên là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Modify the work breakdown structure (WBS).",
+        "text_vi": "Sửa work breakdown structure (WBS).",
+        "why": "Sai: công việc không đổi, chỉ thời gian đổi; WBS cũng thuộc baseline (Create WBS)."
+      },
+      {
+        "key": "B",
+        "text": "Update the assumption log.",
+        "text_vi": "Cập nhật assumption log.",
+        "why": "Sai: có thể cần (giả định về lead time sai) nhưng không phải bước đầu để đổi baseline (Assumption log)."
+      },
+      {
+        "key": "C",
+        "text": "Modify the procurement management plan.",
+        "text_vi": "Sửa procurement management plan.",
+        "why": "Sai: kế hoạch mua sắm không sai; vấn đề là lịch (Procurement)."
+      },
+      {
+        "key": "D",
+        "text": "Submit a change request.",
+        "text_vi": "Gửi change request.",
+        "why": "Đúng: baseline đã duyệt chỉ được đổi qua change request và integrated change control; mọi cập nhật tài liệu khác (assumption log, kế hoạch mua sắm) là bước sau hoặc đi kèm."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Đề nói thẳng \"update the schedule baseline\" cho lịch đã duyệt → change request trước. Phạm vi: ECO Process 10, Process 6; PMBOK 6: Perform Integrated Change Control, Control Schedule. Bài học: đề có chữ \"approved\" / \"baseline\" + cần đổi → change request là bước đầu.",
+    "source": "LMS QuizPMA 2026-10-23"
+  },
+  {
+    "id": "schedule-0028",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "A project manager is developing the schedule for a new software development project. The project network diagram shows two separate paths: Path A: Tasks 1-2-3-4 (all with a duration of 5 days each) Path B: Tasks 5-6-7 (durations of 3, 7, and 2 days respectively) There are no external dependencies between these paths. What is the critical path for this project?",
+    "question_vi": "Sơ đồ mạng có hai đường độc lập. Đường A gồm 4 việc, mỗi việc 5 ngày. Đường B gồm 3 việc dài 3, 7 và 2 ngày. Đường găng là đường nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1-2-3-4",
+        "text_vi": "1-2-3-4",
+        "why": "Đúng: đường găng là đường dài nhất. Đường A = 5+5+5+5 = 20 ngày, đường B = 3+7+2 = 12 ngày; 20 > 12 nên A là đường găng, đường B có float = 8 ngày."
+      },
+      {
+        "key": "B",
+        "text": "5-6-7",
+        "text_vi": "5-6-7",
+        "why": "Sai: đây là đường ngắn hơn (12 ngày); nhầm \"việc dài nhất\" (việc 6, 7 ngày) với \"đường dài nhất\". (Trong file gốc ghi \"5-6-2007\" do Excel đổi \"5-6-7\" thành ngày tháng.)"
+      },
+      {
+        "key": "C",
+        "text": "1-2-3-4-5-6-7",
+        "text_vi": "1-2-3-4-5-6-7",
+        "why": "Sai: nối hai đường thành một; đề nói rõ hai đường độc lập, chạy song song nên không cộng nối tiếp."
+      },
+      {
+        "key": "D",
+        "text": "1-2-6-7",
+        "text_vi": "1-2-6-7",
+        "why": "Sai: trộn việc của hai đường; không có quan hệ nào nối việc 2 với việc 6."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Đây là bài tính: cộng thời lượng từng đường rồi lấy đường dài nhất (CPM); việc trên đường găng có float = 0. Phạm vi: Schedule Management - phương pháp đường găng. Lưu ý nguồn: đáp án B trong file ghi \"5-6-2007\", đã sửa thành \"5-6-7\" theo ghi chú của bài chữa (Excel đổi thành ngày). Bài học: không chọn theo số việc hay theo một việc dài.",
+    "source": "LMS QuizPMA 2026-10-23"
+  },
+  {
+    "id": "schedule-0029",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule",
+      "estimating"
+    ],
+    "question": "During the planning phase, a project manager is creating the project schedule. The designated project team is finishing an unrelated project, so temporary resources are assigned to assist with planning and task duration estimation. The project team will replace the temporary resources prior to starting the project. What should the project manager do before the project schedule is finalized?",
+    "question_vi": "Trong giai đoạn lập kế hoạch, project manager đang tạo lịch trình dự án. Team dự án được chỉ định đang hoàn tất một dự án khác không liên quan, nên các nguồn lực tạm thời được giao hỗ trợ lập kế hoạch và ước lượng thời lượng công việc. Team dự án sẽ thay thế các nguồn lực tạm thời trước khi bắt đầu dự án. Project manager nên làm gì trước khi lịch trình dự án được chốt?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Review the estimates with the designated team.",
+        "text_vi": "Rà soát các ước lượng với team được chỉ định.",
+        "why": "Đúng: Ước lượng chỉ đáng tin khi người sẽ thực hiện công việc xác nhận; người ước lượng tạm thời không phải người làm nên số liệu có thể lệch."
+      },
+      {
+        "key": "B",
+        "text": "Check the task durations of previous projects.",
+        "text_vi": "Kiểm tra thời lượng công việc của các dự án trước.",
+        "why": "Sai: Chỉ là thông tin tham khảo, không thay được việc team thật xác nhận."
+      },
+      {
+        "key": "C",
+        "text": "Update duration estimation in the risk register.",
+        "text_vi": "Cập nhật ước lượng thời lượng trong risk register.",
+        "why": "Sai: Ước lượng không thuộc risk register."
+      },
+      {
+        "key": "D",
+        "text": "Request approval from the project sponsor.",
+        "text_vi": "Xin sponsor phê duyệt.",
+        "why": "Sai: Duyệt khi chưa kiểm chứng ước lượng là quá sớm."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Estimate Activity Durations: người trực tiếp thực hiện công việc rà soát và xác nhận ước lượng trước khi chốt baseline lịch. Bài học: ước lượng do người khác làm, nhờ team thực hiện rà soát lại trước khi chốt lịch. Từ khóa: temporary resources, replace prior to starting, before finalized.",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0030",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "agile",
+      "velocity"
+    ],
+    "question": "A project is estimated to have a total of 250 story points. The team planned 40 story points for each iteration and delivered 40, 10, 20, and 15 story points in the first four iterations. What should the project manager do?",
+    "question_vi": "Một dự án được ước lượng tổng cộng 250 story point. Team lên kế hoạch 40 story point cho mỗi iteration và đã giao 40, 10, 20 và 15 story point trong bốn iteration đầu. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reassign undelivered tasks to team members to complete during the next iteration.",
+        "text_vi": "Giao lại các task chưa giao cho các thành viên team để hoàn thành trong iteration tiếp theo.",
+        "why": "Sai: Dồn task chưa xong sang iteration sau thêm tải lên sprint vốn đã quá sức."
+      },
+      {
+        "key": "B",
+        "text": "Work with team members to adjust the planned story points for the next iterations.",
+        "text_vi": "Cùng các thành viên team điều chỉnh số story point kế hoạch cho các iteration tiếp theo.",
+        "why": "Đúng: Team chưa bao giờ giao quá 40 sau iteration đầu, kế hoạch 40 không thực tế; lập lại kế hoạch theo velocity đã đo cùng team. Velocity trung bình (40 + 10 + 20 + 15) / 4 = 21,25 point mỗi iteration, chỉ bằng khoảng 53% kế hoạch."
+      },
+      {
+        "key": "C",
+        "text": "Remove the features that cannot be delivered from the product backlog and update the customer.",
+        "text_vi": "Loại bỏ các tính năng không thể giao khỏi product backlog và cập nhật cho khách hàng.",
+        "why": "Sai: Cắt scope khi chưa lập lại kế hoạch và chưa bàn với PO."
+      },
+      {
+        "key": "D",
+        "text": "Negotiate with the customer for an extension of the deliverables due to holiday schedules.",
+        "text_vi": "Thương lượng với khách hàng gia hạn các deliverable do lịch nghỉ lễ.",
+        "why": "Sai: Gán lý do, không phải nguyên nhân."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Agile: lập kế hoạch theo velocity đã đo, team tự quản lý và thích ứng. Bài học: velocity thực tế thấp hơn kế hoạch thì lập lại kế hoạch theo velocity đã đo cùng team. Tính nhanh: 21,25 point mỗi iteration.",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0031",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "During a project schedule review meeting, the project team identified that one of the critical path activities has slipped due to external dependencies. The project schedule is now at risk. What should the project manager prioritize as the initial response to address the issue?",
+    "question_vi": "Trong buổi họp rà soát schedule, team nhận thấy một activity trên critical path bị trễ do phụ thuộc bên ngoài. Schedule hiện có rủi ro. PM nên ưu tiên phản ứng ban đầu nào để xử lý vấn đề?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Issue a change request and meet with the customer.",
+        "text_vi": "Ban hành change request và họp với khách hàng.",
+        "why": "Sai: chưa biết cần thay đổi gì thì chưa thể lập change request; phải xác định hành động khắc phục (corrective action) trước, và chưa cần họp khách hàng ngay. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Rebaseline the schedule and notify the project sponsor.",
+        "text_vi": "Rebaseline schedule và thông báo cho project sponsor.",
+        "why": "Sai: rebaseline là biện pháp cuối cùng, chỉ làm khi mọi cách khôi phục schedule đều không khả thi và change request được duyệt. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Update the documentation and identify corrective actions.",
+        "text_vi": "Cập nhật tài liệu và xác định các hành động khắc phục.",
+        "why": "Đúng: PM trước hết ghi nhận tình trạng trễ vào tài liệu dự án (schedule, issue log) và xác định các hành động khắc phục để đưa dự án về đúng hướng, trước khi đề xuất thay đổi hay leo thang. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Notify the customer and request that the timeline be extended.",
+        "text_vi": "Thông báo cho khách hàng và yêu cầu gia hạn timeline.",
+        "why": "Sai: xin gia hạn là phản ứng vội, chưa phân tích và chưa thử các biện pháp khắc phục như crashing hoặc fast tracking. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi có sai lệch schedule, quy trình PMI là Control Schedule: phân tích dữ liệu, cập nhật tài liệu và xác định corrective action; chỉ khi cần thay đổi baseline mới lập change request qua integrated change control. Rebaseline và xin gia hạn là bước sau cùng. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0032",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule",
+      "agile"
+    ],
+    "question": "During product development, two functional departments indicate that they are short on resources and cannot build and deliver all the products on time. What should the project manager do to address this concern?",
+    "question_vi": "Trong quá trình phát triển sản phẩm, hai phòng chức năng cho biết họ thiếu nguồn lực và không thể làm và giao toàn bộ sản phẩm đúng hạn. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Escalate the issue to the sponsor and request confirmation of the project scope.",
+        "text_vi": "Escalate lên sponsor và yêu cầu xác nhận lại scope dự án.",
+        "why": "Sai: chưa phân tích đã leo thang và đặt lại scope. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Ask the functional manager to hire additional resources to meet the requirements.",
+        "text_vi": "Yêu cầu functional manager tuyển thêm nguồn lực để đáp ứng yêu cầu.",
+        "why": "Sai: tuyển người mất thời gian, không phải việc của PM tự quyết và không giải quyết ngay. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Request team members work extra hours to meet the commercial needs.",
+        "text_vi": "Yêu cầu thành viên làm thêm giờ để đáp ứng nhu cầu thương mại.",
+        "why": "Sai: làm thêm giờ kéo dài gây kiệt sức, không bền vững. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Analyze the critical path to deliver the minimum viable product (MVP).",
+        "text_vi": "Phân tích critical path để giao minimum viable product (MVP).",
+        "why": "Đúng: phân tích critical path để tập trung nguồn lực hạn chế vào phần tạo giá trị trước (MVP), chủ động xử lý trong phạm vi quyền hạn. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi thiếu nguồn lực, PM tối ưu schedule (critical path, ưu tiên giá trị/MVP) trước khi xin thêm nguồn lực hay leo thang. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0033",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "hybrid",
+      "velocity"
+    ],
+    "question": "During a hybrid project, a project manager reviews the project team's performance and realizes that the team's velocity is not fast enough to meet the next review gate goal. What should the project manager do?",
+    "question_vi": "Trong một dự án hybrid, project manager rà soát hiệu suất của team và nhận thấy velocity của team không đủ nhanh để đạt mục tiêu của review gate tiếp theo. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prioritize the contents of the backlog and remove some stories.",
+        "text_vi": "Ưu tiên hóa nội dung backlog và loại bỏ một số story.",
+        "why": "Sai: cắt phạm vi khi chưa tìm nguyên nhân là phản ứng sớm. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Increase the sprint duration to allow the team more time.",
+        "text_vi": "Tăng độ dài sprint để team có thêm thời gian.",
+        "why": "Sai: đổi độ dài sprint phá nhịp làm việc của team, không xử lý nguyên nhân. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Use the daily coordination meeting to assess impediments and problems.",
+        "text_vi": "Dùng cuộc họp phối hợp hằng ngày (daily coordination meeting) để đánh giá các impediment và vấn đề.",
+        "why": "Đúng: bước đầu là tìm impediment làm giảm velocity, qua daily meeting; đây là cách xử lý nhẹ nhất, trong quyền của team và PM. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Create a change request to modify the review gate goals.",
+        "text_vi": "Tạo change request để sửa mục tiêu của review gate.",
+        "why": "Sai: change request là biện pháp chính thức sau cùng, chưa cần khi chưa tìm hiểu nguyên nhân. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Velocity thấp thì trước hết tìm và gỡ impediment qua các sự kiện agile thường xuyên, chưa vội đổi phạm vi, sprint hay baseline. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0034",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "A project manager is assigned to a long-term project with a duration of three years. Which approach should the project manager take to address near-term activities, while long-term work is planned at a high level and detailed later?",
+    "question_vi": "Project manager được giao một dự án dài hạn kéo dài ba năm. Project manager nên chọn cách tiếp cận nào để xử lý các hoạt động gần hạn, trong khi công việc dài hạn được lập kế hoạch ở mức cao và chi tiết hóa sau?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Focus on acquiring a team and deliver as soon as possible.",
+        "text_vi": "Tập trung tuyển team và giao sản phẩm càng sớm càng tốt.",
+        "why": "Sai: vội giao sớm không phải cách lập kế hoạch theo mức chi tiết tăng dần. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Engage the sponsor in the validation and prioritization processes.",
+        "text_vi": "Mời sponsor tham gia vào quá trình xác nhận và ưu tiên.",
+        "why": "Sai: sponsor tham gia là tốt nhưng không mô tả cách lập kế hoạch chi tiết gần hạn, cao cấp dài hạn. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Perform workshops with the client for delivery dates.",
+        "text_vi": "Tổ chức workshop với khách hàng về ngày giao hàng.",
+        "why": "Sai: workshop về ngày giao không giải quyết việc phân rã công việc theo từng giai đoạn. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Validate the requirements and perform rolling wave planning.",
+        "text_vi": "Xác nhận yêu cầu và thực hiện lập kế hoạch cuốn chiếu (rolling wave planning).",
+        "why": "Đúng: rolling wave planning là kỹ thuật lập kế hoạch chi tiết cho công việc gần hạn và để công việc xa hơn ở mức cao, chi tiết hóa dần khi có thêm thông tin. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Rolling wave planning là dạng elaboration tiệm tiến (progressive elaboration): chi tiết cho công việc sắp làm, mức cao cho phần xa. Phù hợp dự án dài hạn nhiều bất định. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0035",
+    "domain": "schedule",
+    "tags": [
+      "hybrid",
+      "schedule",
+      "agile"
+    ],
+    "question": "A company in the financial industry is kicking off a new hybrid project to be in compliance with new government regulations. The team has established a reliable velocity of 65 story points per iteration. Every iteration lasts 2 weeks. The sponsor wants to know when the project will be done if there are 1,040 story points remaining. How many months will it take to complete the project?",
+    "question_vi": "Một công ty tài chính khởi động dự án hybrid mới để tuân thủ quy định mới của chính phủ. Team có velocity ổn định 65 story point mỗi iteration, mỗi iteration kéo dài 2 tuần. Sponsor muốn biết khi nào dự án xong nếu còn 1.040 story point. Cần bao nhiêu tháng để hoàn thành?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2 months",
+        "text_vi": "2 tháng",
+        "why": "Sai: 2 tháng quá ngắn; 16 iteration không thể xong trong 8 tuần. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "4 months",
+        "text_vi": "4 tháng",
+        "why": "Sai: 4 tháng (khoảng 17 tuần) thấp hơn 32 tuần cần thiết. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "8 months",
+        "text_vi": "8 tháng",
+        "why": "Đúng: 1.040 / 65 = 16 iteration; 16 x 2 tuần = 32 tuần, tức khoảng 7,4 tháng, làm tròn lên 8 tháng. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "16 months",
+        "text_vi": "16 tháng",
+        "why": "Sai: 16 tháng nhầm số iteration (16) với số tháng. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Số iteration = backlog còn lại / velocity = 1.040 / 65 = 16. Thời gian = 16 x 2 = 32 tuần, chia cho khoảng 4,33 tuần mỗi tháng ra khoảng 7,4 tháng, nên chọn 8 tháng. Dự báo dựa trên velocity là công cụ lập lịch của agile/hybrid. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0036",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "agile"
+    ],
+    "question": "A project manager is tasked with addressing the product owner's concerns about the delivery of the minimum viable product (MVP) in sprint four. Which of the following metrics should the project manager use?",
+    "question_vi": "Project manager được giao giải đáp mối lo của product owner về việc giao minimum viable product (MVP) ở sprint bốn. PM nên dùng chỉ số nào sau đây?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Scheduled Performance Index (SPI)",
+        "text_vi": "Scheduled Performance Index (SPI)",
+        "why": "Sai: SPI là chỉ số EVM của phương pháp predictive, không phù hợp để theo dõi sprint."
+      },
+      {
+        "key": "B",
+        "text": "Schedule Cost Index (SCI)",
+        "text_vi": "Schedule Cost Index (SCI)",
+        "why": "Sai: Schedule Cost Index không phải chỉ số chuẩn."
+      },
+      {
+        "key": "C",
+        "text": "Burndown Rate",
+        "text_vi": "Burndown Rate",
+        "why": "Đúng: dự án agile có sprint và product owner; burndown chart cho thấy công việc còn lại và dự báo khả năng giao MVP đúng hạn."
+      },
+      {
+        "key": "D",
+        "text": "Qualitative Risk Analysis",
+        "text_vi": "Phân tích rủi ro định tính",
+        "why": "Sai: phân tích rủi ro định tính không đo tiến độ giao MVP."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Câu có sprint, product owner, MVP thì chọn chỉ số agile (burndown, velocity), không chọn SPI/CPI. Burndown cho thấy công việc còn lại so với thời gian và trả lời trực tiếp lo ngại của PO.",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0037",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "A project manager has identified that a task on the critical path is behind schedule. The project manager thinks that additional resources will help, but higher management declined a request for the additional funding necessary to add resources. The project manager must work with the approved resources and budget. What would be the best-suited practice for the project manager to address this situation?",
+    "question_vi": "Project manager xác định một task trên critical path bị trễ. Project manager nghĩ thêm nguồn lực sẽ giúp, nhưng ban lãnh đạo từ chối yêu cầu cấp thêm vốn để thêm nguồn lực. Project manager phải làm việc với nguồn lực và ngân sách đã duyệt. Kỹ thuật nào phù hợp nhất để xử lý tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Resource leveling",
+        "text_vi": "Resource leveling",
+        "why": "Sai: cân bằng nguồn lực thường kéo dài lịch, không rút ngắn."
+      },
+      {
+        "key": "B",
+        "text": "Crashing",
+        "text_vi": "Crashing",
+        "why": "Sai: crashing cần thêm nguồn lực và tiền, đã bị từ chối."
+      },
+      {
+        "key": "C",
+        "text": "Fast tracking",
+        "text_vi": "Fast tracking",
+        "why": "Đúng: cần rút ngắn critical path nhưng không được thêm tiền; fast tracking chạy song song các việc vốn nối tiếp, không tăng chi phí nhưng tăng rủi ro."
+      },
+      {
+        "key": "D",
+        "text": "What-if scenario analysis",
+        "text_vi": "Phân tích kịch bản what-if",
+        "why": "Sai: chỉ là phân tích, không rút ngắn lịch."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Rút ngắn lịch mà không thêm tiền thì fast tracking; có tiền thì crashing; leveling không rút ngắn lịch.",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0038",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "agile"
+    ],
+    "question": "An agile team is doing an excellent job of focusing on high-priority items and completing them in less time than required. Which key performance indicator (KPI) would best demonstrate this information to the project manager?",
+    "question_vi": "Một agile team làm rất tốt việc tập trung vào các hạng mục ưu tiên cao và hoàn thành chúng trong thời gian ngắn hơn yêu cầu. Chỉ số hiệu suất chính (KPI) nào thể hiện tốt nhất thông tin này cho PM?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The number of defects or missed requirements identified by the product owner.",
+        "text_vi": "Số lỗi hoặc yêu cầu bị bỏ sót do product owner phát hiện.",
+        "why": "Sai: số lỗi phản ánh chất lượng, không phản ánh tốc độ hoàn thành hạng mục ưu tiên (giải thích bổ sung). (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "The number of action items coming out of the end-of-iteration retrospective.",
+        "text_vi": "Số action item phát sinh từ retrospective cuối iteration.",
+        "why": "Sai: số action item phản ánh cải tiến quy trình, không đo kết quả giao hàng (giải thích bổ sung). (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "The number of user stories from the backlog that are completed per iteration.",
+        "text_vi": "Số user story từ backlog được hoàn thành mỗi iteration.",
+        "why": "Đúng: số story hoàn thành mỗi iteration (throughput/velocity) cho thấy team hoàn thành nhiều hạng mục ưu tiên từ backlog trong thời gian ngắn, đo trực tiếp năng suất giao giá trị (giải thích bổ sung). (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "The team consistently remains within the kanban board work in process limits.",
+        "text_vi": "Team liên tục giữ trong giới hạn work in process (WIP) của kanban board.",
+        "why": "Sai: tuân thủ giới hạn WIP cho thấy kỷ luật luồng công việc, không chứng minh việc hoàn thành nhanh hạng mục ưu tiên (giải thích bổ sung). (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Để đo việc giao giá trị nhanh và đúng ưu tiên trong agile, dùng chỉ số kết quả như số story hoàn thành mỗi iteration (velocity/throughput), không dùng chỉ số tuân thủ quy trình. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0039",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "agile"
+    ],
+    "question": "A key deadline is approaching, and a specialized team member has suddenly received news that they must leave the office for two weeks. They have approximately three workdays until they leave, and they will be unavailable through any communication channels. What should the agile project manager do?",
+    "question_vi": "Một hạn chót quan trọng đang đến gần, và một thành viên có chuyên môn đặc thù đột nhiên nhận tin phải rời văn phòng hai tuần. Họ còn khoảng ba ngày làm việc trước khi đi và sẽ không liên lạc được qua bất kỳ kênh nào. Agile project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Adjust the project plan and timeline to accommodate the absence.",
+        "text_vi": "Điều chỉnh project plan và timeline để phù hợp với việc vắng mặt.",
+        "why": "Sai: điều chỉnh plan khi chưa biết tác động cụ thể là quá sớm (giải thích bổ sung). (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Identify critical tasks and dependencies that may be affected.",
+        "text_vi": "Xác định các nhiệm vụ quan trọng và phụ thuộc có thể bị ảnh hưởng.",
+        "why": "Đúng: cần hiểu rõ tác động trước khi hành động: xác định task quan trọng và phụ thuộc chịu ảnh hưởng, rồi cùng team lên phương án như chuyển giao kiến thức, sắp xếp lại ưu tiên (giải thích bổ sung). (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Introduce a replacement resource for the leaving team member.",
+        "text_vi": "Đưa vào một nguồn lực thay thế cho thành viên sắp nghỉ.",
+        "why": "Sai: thay thế khi chưa biết cần gì là quá sớm và thời gian ba ngày quá ngắn để đưa người mới vào (giải thích bổ sung). (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Ask the team member to quickly complete as much as they can.",
+        "text_vi": "Yêu cầu thành viên đó hoàn thành nhanh nhiều nhất có thể.",
+        "why": "Sai: làm vội trong ba ngày có thể giảm chất lượng và không giải quyết rủi ro trong hai tuần vắng mặt (giải thích bổ sung). (giải thích bổ sung)"
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi có sự kiện bất ngờ, thu thập thông tin và đánh giá tác động trước (task quan trọng, phụ thuộc), rồi mới điều chỉnh kế hoạch hoặc nguồn lực. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0040",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "A construction project has progressed for about 18 months, and the schedule performance index (SPI) is 0.68. The project manager intends to complete the project as planned without additional cost. What should the project manager do to complete the project on time?",
+    "question_vi": "Một dự án xây dựng đã chạy khoảng 18 tháng và chỉ số hiệu suất tiến độ (SPI) là 0,68. Project manager muốn hoàn thành dự án đúng kế hoạch mà không tốn thêm chi phí. PM nên làm gì để hoàn thành đúng hạn?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Crash the schedule.",
+        "text_vi": "Crash lịch trình.",
+        "why": "Sai: crashing cần thêm nguồn lực và chi phí."
+      },
+      {
+        "key": "B",
+        "text": "Fast track the schedule.",
+        "text_vi": "Fast track lịch trình.",
+        "why": "Đúng: fast tracking chạy song song các việc vốn nối tiếp, không tốn thêm tiền nhưng tăng rủi ro."
+      },
+      {
+        "key": "C",
+        "text": "Reduce the project scope.",
+        "text_vi": "Giảm scope dự án.",
+        "why": "Sai: làm khác đi sản phẩm đã cam kết."
+      },
+      {
+        "key": "D",
+        "text": "Reduce the project quality.",
+        "text_vi": "Giảm chất lượng dự án.",
+        "why": "Sai: không chấp nhận được."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Giữ tiến độ mà không thêm tiền thì dùng fast tracking; crashing tốn tiền, không cắt scope hay chất lượng. (Giống Câu 117.)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0041",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "agile"
+    ],
+    "question": "A project manager is responsible for leading a product release that has aggressive go-to-market timelines. A total of 600 story points is estimated with a velocity of 60 points per iteration. A team of up to 12 members has been assigned to this project. Which statement about this scenario is true?",
+    "question_vi": "Một project manager chịu trách nhiệm dẫn dắt một bản phát hành sản phẩm có mốc ra thị trường rất gấp. Tổng 600 story point được ước lượng, velocity là 60 điểm mỗi iteration. Một team tối đa 12 thành viên được giao cho dự án. Phát biểu nào sau đây về tình huống này là đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A velocity of 60 points per iteration represents the minimum work to be done, and 12 team members represent the maximum size of the team.",
+        "text_vi": "Velocity 60 điểm mỗi iteration thể hiện khối lượng công việc tối thiểu cần làm, và 12 thành viên là quy mô tối đa của team.",
+        "why": "Đúng: theo đề, 600 điểm với velocity 60 cần ít nhất khoảng 10 iteration, tức là khối lượng tối thiểu mỗi iteration cần đạt để kịp tiến độ; 'up to 12' nghĩa là mức tối đa. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "A velocity of 60 points per iteration means the project is under control, and 12 team members mean that the project is out of control.",
+        "text_vi": "Velocity 60 điểm mỗi iteration nghĩa là dự án trong tầm kiểm soát, và 12 thành viên nghĩa là dự án mất kiểm soát.",
+        "why": "Sai: velocity đơn thuần không cho biết dự án có trong tầm kiểm soát, và quy mô team không nói lên mất kiểm soát. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "A velocity of 60 points per iteration means the project is under control, and 12 team members represent the maximum size of the team.",
+        "text_vi": "Velocity 60 điểm mỗi iteration nghĩa là dự án trong tầm kiểm soát, và 12 thành viên là quy mô tối đa của team.",
+        "why": "Sai: vế đầu suy diễn sai, velocity ở đây là mức cần đạt chứ chưa chứng tỏ kiểm soát. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "A velocity of 60 points per iteration represents the minimum work to be done, and 12 team members means the project is under control.",
+        "text_vi": "Velocity 60 điểm mỗi iteration là khối lượng công việc tối thiểu, và 12 thành viên nghĩa là dự án trong tầm kiểm soát.",
+        "why": "Sai: vế sau suy diễn sai, số thành viên không cho biết mức kiểm soát. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Trong lập kế hoạch release agile, velocity cho biết năng lực/khối lượng cần đạt mỗi iteration; số liệu này không tự nó phản ánh mức độ kiểm soát. Cần đọc đúng cụm từ 'up to' của đề. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0042",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "agile"
+    ],
+    "question": "An information technology (IT) project manager was assigned a new team for a software development project in an agile environment. The project manager estimates that the project will take a certain number of days based on past experience in another organization. How should the project manager validate this assumption and properly plan and manage the project schedule?",
+    "question_vi": "Một project manager công nghệ thông tin được giao một team mới cho dự án phát triển phần mềm trong môi trường agile. PM ước lượng dự án sẽ mất một số ngày nhất định dựa trên kinh nghiệm ở tổ chức khác. PM nên xác thực giả định này và lập kế hoạch, quản lý lịch trình dự án đúng cách như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Conduct a survey in the organization and generate data to validate claims.",
+        "text_vi": "Khảo sát trong tổ chức và tạo dữ liệu để xác thực các nhận định.",
+        "why": "Sai: dữ liệu chung, không phản ánh team này."
+      },
+      {
+        "key": "B",
+        "text": "Estimate based on sprint review meetings and stakeholder input.",
+        "text_vi": "Ước lượng dựa trên các buổi sprint review và ý kiến stakeholder.",
+        "why": "Sai: sprint review không dùng để ước lượng."
+      },
+      {
+        "key": "C",
+        "text": "Study previous sprint planning meetings and the organization's project culture.",
+        "text_vi": "Nghiên cứu các buổi sprint planning trước đây và văn hóa dự án của tổ chức.",
+        "why": "Sai: dữ liệu của team khác, không đúng team mới."
+      },
+      {
+        "key": "D",
+        "text": "Ask the team members to estimate the number of story points and observe team velocity.",
+        "text_vi": "Nhờ các thành viên team ước lượng story point và quan sát velocity của team.",
+        "why": "Đúng: team mới, kinh nghiệm cũ không đại diện cho tốc độ thực của họ; agile dựa vào team tự ước lượng và velocity đo được làm căn cứ lập lịch."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Team mới trong agile thì team tự ước lượng bằng story point và quan sát velocity thực tế.",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0043",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "hybrid",
+      "compliance"
+    ],
+    "question": "A company is kicking off a new hybrid project to be in compliance with government regulations. The team has established a velocity of 50 story points per iteration. Every iteration lasts 1 week. The sponsor wants to know when the project will be done if there are 1,500 story points remaining.",
+    "question_vi": "Một công ty đang khởi động dự án hybrid mới để tuân thủ quy định của chính phủ. Team đã xác lập velocity 50 story point mỗi iteration. Mỗi iteration kéo dài 1 tuần. Sponsor muốn biết khi nào dự án hoàn thành nếu còn 1.500 story point.",
+    "options": [
+      {
+        "key": "A",
+        "text": "30 weeks",
+        "text_vi": "30 tuần",
+        "why": "Đúng: 1.500 / 50 = 30 iteration, mỗi iteration 1 tuần nên 30 tuần. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "15 weeks",
+        "text_vi": "15 tuần",
+        "why": "Sai: 1.500 chia 100 mới ra 15, không khớp velocity 50. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "4 weeks",
+        "text_vi": "4 tuần",
+        "why": "Sai: không khớp phép tính 1.500 / 50. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "1 week",
+        "text_vi": "1 tuần",
+        "why": "Sai: chỉ là độ dài một iteration, không phải tổng thời gian. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Dự báo agile: số iteration còn lại = backlog còn lại / velocity = 1.500 / 50 = 30; nhân với độ dài iteration (1 tuần) = 30 tuần. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0044",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "business-environment"
+    ],
+    "question": "A project manager has just taken over a 5-year project that is at the midpoint. At the steering committee meeting, the CEO asked if the project was on track to deliver the target of a 40% increase in production. The project manager responded that since they only worked on the project for one month, they did not know the status of the project. What should the project manager have done to avoid this situation?",
+    "question_vi": "Một project manager vừa tiếp quản dự án 5 năm đang ở giữa chừng. Tại cuộc họp steering committee, CEO hỏi dự án có đang đi đúng hướng để đạt mục tiêu tăng 40% sản lượng hay không. PM trả lời rằng vì mới làm dự án một tháng nên không biết tình trạng dự án. PM lẽ ra nên làm gì để tránh tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reviewed the last status report to understand the project status.",
+        "text_vi": "Xem lại báo cáo tình trạng gần nhất để hiểu tình trạng dự án.",
+        "why": "Sai: báo cáo trạng thái là thông tin thứ cấp và có thể đã cũ, chưa cho thấy tiến độ thực so với kế hoạch. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Validated the project status with the lead developer.",
+        "text_vi": "Xác thực tình trạng dự án với lead developer.",
+        "why": "Sai: ý kiến một người, góc nhìn hẹp. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Reviewed the last project status with the project sponsor.",
+        "text_vi": "Xem lại tình trạng dự án gần nhất cùng với project sponsor.",
+        "why": "Sai: thông tin gián tiếp, chưa tự kiểm tra dữ liệu gốc. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Checked the project schedule to understand the project status.",
+        "text_vi": "Kiểm tra lịch trình dự án để hiểu tình trạng dự án.",
+        "why": "Đúng: schedule là dữ liệu gốc cho thấy công việc đã hoàn thành và còn lại so với baseline, giúp PM nắm tình trạng thực. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "PMI: PM mới tiếp quản cần tự nắm tình trạng dự án từ tài liệu kế hoạch gốc và baseline (schedule), không chỉ dựa vào báo cáo hay ý kiến người khác. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "schedule-0045",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "agile"
+    ],
+    "question": "During a project planning session, the project manager is trying to define a release plan to achieve consistent value delivery and customer buy-in. A senior stakeholder suggests having a release at the end of the project to make sure the customer sees all of the product features at once. What should the project manager do?",
+    "question_vi": "Trong buổi lập kế hoạch dự án, PM đang cố xác định release plan để giao giá trị đều đặn và có sự ủng hộ của khách hàng. Một stakeholder cấp cao đề nghị phát hành một lần vào cuối dự án để khách hàng thấy mọi tính năng sản phẩm cùng lúc. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask the project team to propose a release schedule based on the complexity of specific product features.",
+        "text_vi": "Yêu cầu team dự án đề xuất lịch phát hành dựa trên độ phức tạp của từng tính năng.",
+        "why": "Sai: không xử lý mục tiêu giá trị và phản hồi."
+      },
+      {
+        "key": "B",
+        "text": "Recommend three releases with one at the beginning, one in the middle, and one at the end of the project.",
+        "text_vi": "Đề xuất ba lần phát hành: một lần đầu, một lần giữa và một lần cuối dự án.",
+        "why": "Sai: số lần tùy ý, không dựa trên phản hồi."
+      },
+      {
+        "key": "C",
+        "text": "Create release plans for each time a product feature is delivered to conduct quality testing and reviews.",
+        "text_vi": "Tạo release plan cho mỗi lần một tính năng được giao để kiểm thử chất lượng và review.",
+        "why": "Sai: tốn công, không phải cách giao tăng dần."
+      },
+      {
+        "key": "D",
+        "text": "Propose that the product be delivered over the course of multiple iterations to gather customer feedback.",
+        "text_vi": "Đề xuất giao sản phẩm qua nhiều iteration để thu thập phản hồi của khách hàng.",
+        "why": "Đúng: mục tiêu là giao giá trị đều và có sự ủng hộ; agile giao tăng dần và thu phản hồi sớm để điều chỉnh."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Muốn giá trị đều và khách hàng ủng hộ thì giao qua nhiều iteration, không phát hành một lần cuối.",
+    "source": "LMS Hall3 2026-11-14"
   }
 ]

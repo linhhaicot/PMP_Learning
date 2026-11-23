@@ -2,17 +2,590 @@
   {
     "id": "finance-0001",
     "domain": "finance",
-    "tags": ["predictive"],
+    "tags": [
+      "predictive"
+    ],
     "question": "A project has a CPI of 0.8 and an SPI of 1.1. What does this indicate?",
     "question_vi": "Dự án có CPI = 0,8 và SPI = 1,1. Điều này cho biết gì?",
     "options": [
-      { "key": "A", "text": "Under budget and behind schedule.", "text_vi": "Dưới ngân sách và chậm tiến độ.", "why": "CPI < 1 nghĩa là vượt ngân sách, không phải dưới ngân sách." },
-      { "key": "B", "text": "Over budget and ahead of schedule.", "text_vi": "Vượt ngân sách và nhanh hơn tiến độ.", "why": "Đúng: CPI 0,8 < 1 là vượt chi phí; SPI 1,1 > 1 là vượt tiến độ." },
-      { "key": "C", "text": "Over budget and behind schedule.", "text_vi": "Vượt ngân sách và chậm tiến độ.", "why": "SPI 1,1 > 1 nghĩa là nhanh hơn kế hoạch, không phải chậm." },
-      { "key": "D", "text": "Under budget and ahead of schedule.", "text_vi": "Dưới ngân sách và nhanh hơn tiến độ.", "why": "CPI 0,8 < 1 nghĩa là vượt ngân sách." }
+      {
+        "key": "A",
+        "text": "Under budget and behind schedule.",
+        "text_vi": "Dưới ngân sách và chậm tiến độ.",
+        "why": "CPI < 1 nghĩa là vượt ngân sách, không phải dưới ngân sách."
+      },
+      {
+        "key": "B",
+        "text": "Over budget and ahead of schedule.",
+        "text_vi": "Vượt ngân sách và nhanh hơn tiến độ.",
+        "why": "Đúng: CPI 0,8 < 1 là vượt chi phí; SPI 1,1 > 1 là vượt tiến độ."
+      },
+      {
+        "key": "C",
+        "text": "Over budget and behind schedule.",
+        "text_vi": "Vượt ngân sách và chậm tiến độ.",
+        "why": "SPI 1,1 > 1 nghĩa là nhanh hơn kế hoạch, không phải chậm."
+      },
+      {
+        "key": "D",
+        "text": "Under budget and ahead of schedule.",
+        "text_vi": "Dưới ngân sách và nhanh hơn tiến độ.",
+        "why": "CPI 0,8 < 1 nghĩa là vượt ngân sách."
+      }
     ],
     "answer": "B",
     "pmi_reasoning": "Tư duy PMI: chỉ số lớn hơn 1 là tốt, nhỏ hơn 1 là xấu. CPI đo hiệu quả chi phí, SPI đo hiệu quả tiến độ.",
     "source": "sample"
+  },
+  {
+    "id": "finance-0002",
+    "domain": "finance",
+    "tags": [
+      "process",
+      "cost"
+    ],
+    "question": "A project has an earned Value (EV) of $200,000, and the actual cost (AC) is $140,000. What is the cost variance (CV)?",
+    "question_vi": "Dự án có giá trị thu được (EV) là 200.000 USD và chi phí thực tế (AC) là 140.000 USD. Chênh lệch chi phí (CV) là bao nhiêu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "-$340,000",
+        "text_vi": "-340.000 USD",
+        "why": "Sai: cộng EV với AC, phép tính không có ý nghĩa."
+      },
+      {
+        "key": "B",
+        "text": "-$60,000",
+        "text_vi": "-60.000 USD",
+        "why": "Sai: tính ngược AC − EV, bẫy đảo dấu."
+      },
+      {
+        "key": "C",
+        "text": "$60,000",
+        "text_vi": "60.000 USD",
+        "why": "Đúng: CV = EV − AC = 200.000 − 140.000 = +60.000. CV dương nghĩa là tiêu ít hơn giá trị làm được (dưới ngân sách). CPI = 200 / 140 ≈ 1,43."
+      },
+      {
+        "key": "D",
+        "text": "$340,000",
+        "text_vi": "340.000 USD",
+        "why": "Sai: cộng EV với AC, phép tính không có ý nghĩa."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "CV = EV − AC. CV dương là tốt (dưới ngân sách), âm là vượt chi. Luôn bắt đầu bằng EV. Phạm vi: Cost – Control Costs (EVM).",
+    "source": "LMS Mini Test NEW 2026-10-26 (De_goc_MiniNEW + Chua_de_MiniNEW)"
+  },
+  {
+    "id": "finance-0003",
+    "domain": "finance",
+    "tags": [
+      "business-environment",
+      "cost",
+      "process"
+    ],
+    "question": "During a project performance evaluation meeting, a team established that the performance of the project as of the status date was as follows: schedule performance index (SPI) = 0.5; cost performance index (CPI) = 1.5. The client had identified cost and schedule performance as key in terms of value. Based on these performance figures, which of the following describes the value being delivered to the client as of the status date?",
+    "question_vi": "Tại ngày đánh giá, SPI = 0,5 và CPI = 1,5. Khách hàng coi chi phí và tiến độ là yếu tố chính của giá trị. Dựa vào số liệu, giá trị đang giao cho khách hàng được mô tả thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Good cost value and poor schedule value",
+        "text_vi": "Giá trị chi phí tốt và giá trị tiến độ kém",
+        "why": "Đúng: SPI = EV/PV = 0,5 nghĩa là khối lượng hoàn thành chỉ bằng một nửa kế hoạch, tức chậm tiến độ; CPI = EV/AC = 1,5 nghĩa là mỗi 1 đồng chi ra tạo 1,5 đồng giá trị công việc, tức dưới ngân sách (ví dụ PV = 100, EV = 50, AC ≈ 33,3)."
+      },
+      {
+        "key": "B",
+        "text": "Poor cost value and good schedule value",
+        "text_vi": "Giá trị chi phí kém và giá trị tiến độ tốt",
+        "why": "Sai: đọc ngược cả hai chỉ số (nhầm ý nghĩa index)."
+      },
+      {
+        "key": "C",
+        "text": "Good cost value and good schedule value",
+        "text_vi": "Giá trị chi phí tốt và giá trị tiến độ tốt",
+        "why": "Sai: bỏ qua SPI = 0,5, tức chỉ làm được một nửa kế hoạch."
+      },
+      {
+        "key": "D",
+        "text": "Poor cost value and poor schedule value",
+        "text_vi": "Giá trị chi phí kém và giá trị tiến độ kém",
+        "why": "Sai: hiểu sai CPI > 1 là vượt chi; thực tế CPI > 1 là chi ít hơn giá trị tạo ra."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Index (CPI, SPI) > 1 là tốt, < 1 là kém; CPI = EV/AC, SPI = EV/PV, luôn lấy EV làm tử số. Ở đây SV = EV - PV < 0, CV = EV - AC > 0. Lưu ý thực tế: CPI cao khi SPI rất thấp có thể do chưa huy động đủ nguồn lực hoặc ước tính ban đầu quá cao nên PM cần tìm nguyên nhân, nhưng theo số liệu kết luận vẫn là A. Phạm vi: Control Costs, Control Schedule (EVM).",
+    "source": "LMS ExtraMini 2026-10-27"
+  },
+  {
+    "id": "finance-0004",
+    "domain": "finance",
+    "tags": [
+      "process",
+      "cost"
+    ],
+    "question": "A firm is currently facing a cost overrun and needs liquidity to overcome the financial crisis. A critical project is underway and is expected to bring a reasonable monetary return for the firm, yet, the project is over budget. Senior management needs to assess the project's alignment with organizational objectives and requests that the project manager provide a report on the matter. What should the project manager do to prepare a report for management?",
+    "question_vi": "Một công ty đang bị vượt chi phí và cần thanh khoản để vượt qua khủng hoảng tài chính. Một dự án quan trọng đang chạy và dự kiến mang lại lợi nhuận hợp lý, nhưng dự án đang vượt ngân sách. Lãnh đạo cấp cao cần đánh giá mức phù hợp của dự án với mục tiêu tổ chức và yêu cầu PM báo cáo về vấn đề này. PM nên làm gì để chuẩn bị báo cáo cho lãnh đạo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Examine and evaluate documents to gain insights and extract meaningful information.",
+        "text_vi": "Xem xét và đánh giá các tài liệu để có hiểu biết và rút ra thông tin có ý nghĩa.",
+        "why": "Sai: đây là document analysis, quá chung chung và thường dùng khi thu thập requirement; không trực tiếp cho thấy mức vượt ngân sách."
+      },
+      {
+        "key": "B",
+        "text": "Compare actual results to planned ones by analyzing the differences between actual performance and budgeted values.",
+        "text_vi": "So sánh kết quả thực tế với kế hoạch bằng cách phân tích chênh lệch giữa hiệu suất thực tế và giá trị ngân sách.",
+        "why": "Đúng: dự án đã chạy và đang over budget nên lãnh đạo cần dữ liệu thật để quyết định tiếp tục, điều chỉnh hay dừng. Control Costs – variance analysis với EVM: CV = EV − AC, CPI = EV/AC, dự báo EAC (ví dụ BAC/CPI), VAC = BAC − EAC; kết quả là work performance information trong báo cáo, lãnh đạo dựa vào đó đánh giá lại business case."
+      },
+      {
+        "key": "C",
+        "text": "Identify and analyze patterns, tendencies, or changes in data over a specific period of time.",
+        "text_vi": "Xác định và phân tích các mẫu hình, xu hướng hoặc thay đổi của dữ liệu trong một khoảng thời gian.",
+        "why": "Sai: trend analysis hữu ích để dự báo nhưng không so với baseline; thường đi sau variance analysis."
+      },
+      {
+        "key": "D",
+        "text": "Assess the economic feasibility of the project, by comparing the costs with the benefits expected by senior management.",
+        "text_vi": "Đánh giá tính khả thi kinh tế của dự án bằng cách so sánh chi phí với lợi ích mà lãnh đạo cấp cao kỳ vọng.",
+        "why": "Sai: cost-benefit/feasibility thuộc business case, làm trước khi duyệt dự án và do sponsor sở hữu; báo cáo hiện trạng cần variance."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Dự án đang chạy và vượt ngân sách, lãnh đạo cần báo cáo thì dùng variance analysis (CV, CPI, EAC); đánh giá lại business case là bước sau của lãnh đạo. Lưu ý: D cũng có lý vì đề nhắc 'alignment with organizational objectives', nhưng key chọn B vì báo cáo của PM phải dựa trên dữ liệu thực tế so với kế hoạch. Phạm vi: Cost – Control Costs (variance analysis, EVM); Integration – Monitor and Control Project Work.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "finance-0005",
+    "domain": "finance",
+    "tags": [
+      "process",
+      "cost"
+    ],
+    "question": "A project manager has been assigned to a new, multimillion-dollar project that is similar to a project the company executed three years ago. What should the project manager do to create a reliable cost estimate?",
+    "question_vi": "PM được giao một dự án mới trị giá nhiều triệu đô, tương tự một dự án công ty đã thực hiện ba năm trước. PM nên làm gì để có ước tính chi phí đáng tin cậy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Identify the critical parameters and generate an estimate based on the variation of the parameters.",
+        "text_vi": "Xác định các tham số quan trọng và lập ước tính dựa trên sự biến thiên của các tham số.",
+        "why": "Sai: Parametric cần mối quan hệ thống kê đã kiểm chứng; đáp án không nêu dữ liệu nào và bỏ qua dự án tương tự."
+      },
+      {
+        "key": "B",
+        "text": "Take the original estimate and multiply it by a factor determined by the company's standard for every year.",
+        "text_vi": "Lấy ước tính gốc và nhân với một hệ số theo tiêu chuẩn của công ty cho mỗi năm.",
+        "why": "Sai: Dùng estimate cũ (không phải actual) nhân hệ số chung là top-down, kém tin cậy."
+      },
+      {
+        "key": "C",
+        "text": "Use the actual cost of the previous project as a reference and compute an estimated cost for each task and roll up.",
+        "text_vi": "Dùng actual cost của dự án trước làm tham chiếu, tính chi phí ước tính cho từng task rồi cộng dồn.",
+        "why": "Đúng: Có dự án tương tự thì có dữ liệu thật (actual cost) đáng tin hơn estimate cũ; \"reliable\" cho dự án lớn thì ước tính chi tiết từng task rồi cộng dồn (bottom-up) cho độ chính xác cao nhất."
+      },
+      {
+        "key": "D",
+        "text": "Use a commodity exchange for material cost and labor rates for the cost variation and compute a new estimate.",
+        "text_vi": "Dùng sàn giao dịch hàng hóa cho giá vật liệu và đơn giá nhân công để tính biến động chi phí rồi lập ước tính mới.",
+        "why": "Sai: Chỉ cập nhật một phần đơn giá, không xem khối lượng công việc."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Estimate Costs: expert judgment, analogous, parametric, bottom-up, three-point; inputs gồm historical information và lessons learned (OPA). Bottom-up chính xác nhất nhưng tốn công, đáng làm với dự án nhiều triệu đô. Bài học: dự án tương tự + cần reliable thì dùng actual cost lịch sử + bottom-up. Phạm vi: Cost Management – Estimate Costs, Determine Budget.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "finance-0006",
+    "domain": "finance",
+    "tags": [
+      "cost",
+      "process"
+    ],
+    "question": "A project manager is appointed to design and develop a strategy for a government organization. The project manager recognizes that the project has a limited amount of detailed information to prepare project estimates. However, several other government organizations have already successfully adopted the same strategy. In this scenario, which type of estimating method should the project manager select?",
+    "question_vi": "PM xây dựng chiến lược cho một cơ quan nhà nước. Thông tin chi tiết để ước tính rất ít, nhưng nhiều cơ quan khác đã áp dụng thành công chiến lược tương tự. PM nên chọn phương pháp ước tính nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Parametric modeling",
+        "text_vi": "Mô hình tham số (parametric modeling)",
+        "why": "Sai: cần quan hệ thống kê giữa biến số và chi phí (ví dụ đơn giá/m²) và dữ liệu đủ chi tiết; đề nói thiếu chi tiết."
+      },
+      {
+        "key": "B",
+        "text": "Analogous estimation",
+        "text_vi": "Ước tính tương tự (analogous estimation)",
+        "why": "Đúng: Hai dấu hiệu kinh điển: giai đoạn đầu, ít chi tiết; và có dự án tương tự. Analogous estimating (top-down) dùng chi phí/thời gian thực tế của dự án trước làm cơ sở. Estimate Costs / Estimate Activity Durations. Analogous: nhanh, rẻ, độ chính xác thấp hơn; dùng historical information kết hợp expert judgment. PM thu thập dữ liệu từ các cơ quan đã triển khai, có thể nhờ chuyên gia hiệu chỉnh khác biệt."
+      },
+      {
+        "key": "C",
+        "text": "Three-point estimating",
+        "text_vi": "Ước tính ba điểm (three-point estimating)",
+        "why": "Sai: cần ước tính lạc quan, khả dĩ, bi quan cho từng hoạt động; không khả thi khi thiếu chi tiết."
+      },
+      {
+        "key": "D",
+        "text": "Expert judgment",
+        "text_vi": "Expert judgment",
+        "why": "Sai: là công cụ hỗ trợ cho hầu hết các process, không phải phương pháp ước tính dựa trên dự án tương tự như đề mô tả."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Quy trình chuẩn PMI: Estimate Costs / Estimate Activity Durations. Analogous: nhanh, rẻ, độ chính xác thấp hơn; dùng historical information kết hợp expert judgment. Phạm vi: Cost/Schedule – Estimate Costs, Estimate Activity Durations. Bài học: Ít thông tin chi tiết + có dự án tương tự → analogous estimating.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "finance-0007",
+    "domain": "finance",
+    "tags": [
+      "process",
+      "procurement"
+    ],
+    "question": "At project initiation, a quote for the required services was requested from a vendor, and the work was estimated at US$100,000. As the project progressed, requirements were updated following the company's procurement process, and a modified quote was received for more than US$250,000. The allocated contingency funds are not sufficient to cover the difference. What should the project manager do?",
+    "question_vi": "Lúc khởi động, vendor báo giá 100.000 USD. Sau khi yêu cầu được cập nhật đúng quy trình mua sắm, báo giá mới là hơn 250.000 USD. Contingency reserve không đủ bù phần chênh. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Restart the procurement process and select a new vendor.",
+        "text_vi": "Khởi động lại quy trình mua sắm và chọn vendor mới.",
+        "why": "Sai: yêu cầu đã đổi nên vendor khác cũng có thể báo giá cao; mất thời gian, và quyết định này vượt quyền PM."
+      },
+      {
+        "key": "B",
+        "text": "Review the contract type that will be awarded to the vendor.",
+        "text_vi": "Xem lại loại hợp đồng sẽ trao cho vendor.",
+        "why": "Sai: loại hợp đồng phân bổ rủi ro giữa hai bên, không lấp được khoản thiếu hụt ngân sách."
+      },
+      {
+        "key": "C",
+        "text": "Proceed with the best offer as per the procurement process.",
+        "text_vi": "Tiến hành với đề nghị tốt nhất theo quy trình mua sắm.",
+        "why": "Sai: cam kết chi vượt ngân sách khi chưa được phê duyệt."
+      },
+      {
+        "key": "D",
+        "text": "Engage the steering committee and escalate the issue.",
+        "text_vi": "Báo cáo steering committee và escalate vấn đề.",
+        "why": "Đúng: PM chỉ được dùng contingency reserve trong cost baseline. Phần chênh vượt quá nên cần thêm tiền từ management reserve hoặc thay đổi ngân sách, việc này cần cấp trên phê duyệt. Control Costs/Control Procurements; ngân sách vượt ngưỡng → governance (steering committee) quyết định: cấp thêm tiền, giảm phạm vi hay dừng. Thay đổi cost baseline đi qua integrated change control. PM chuẩn bị phân tích (nguyên nhân, phương án, tác động); steering committee ra quyết định."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Quy trình chuẩn PMI: Control Costs/Control Procurements; ngân sách vượt ngưỡng → governance (steering committee) quyết định: cấp thêm tiền, giảm phạm vi hay dừng. Thay đổi cost baseline đi qua integrated change control. Phạm vi: Procurement & Cost – Control Procurements, Control Costs, governance escalation. Bài học: Chi phí vượt cả contingency reserve → vượt quyền PM → phân tích phương án rồi escalate lên sponsor/steering committee.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "finance-0008",
+    "domain": "finance",
+    "tags": [
+      "cost",
+      "process"
+    ],
+    "question": "A project manager is working on an agile project. The project has 100 user stories broken down into ten iterations. Each user story is worth US$100. The actual expenditure is US$4,500 and 50 user stories have been delivered after 5 iterations. Which statement is accurate?",
+    "question_vi": "100 story chia 10 iteration, mỗi story trị giá 100 USD. Sau 5 iteration giao được 50 story, đã chi 4.500 USD. Nhận định nào đúng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The project is behind schedule and is over budget.",
+        "text_vi": "Dự án chậm tiến độ và vượt ngân sách.",
+        "why": "Sai: SPI = 1 và CPI > 1, ngược với cả hai vế."
+      },
+      {
+        "key": "B",
+        "text": "The project is on schedule and is under budget.",
+        "text_vi": "Dự án đúng tiến độ và dưới ngân sách.",
+        "why": "Đúng: PV = 5 iteration x 10 story x 100 = 5.000 USD; EV = 50 x 100 = 5.000 USD; AC = 4.500 USD. SPI = EV/PV = 1,0 (đúng tiến độ); CPI = EV/AC = 1,11 (dưới ngân sách)."
+      },
+      {
+        "key": "C",
+        "text": "The project is on schedule and on budget.",
+        "text_vi": "Dự án đúng tiến độ và đúng ngân sách.",
+        "why": "Sai: 'on budget' cần AC = EV = 5.000; thực tế chi ít hơn."
+      },
+      {
+        "key": "D",
+        "text": "The project is behind schedule and under budget.",
+        "text_vi": "Dự án chậm tiến độ và dưới ngân sách.",
+        "why": "Sai: EV = PV nên không chậm."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Quy trình PMI: EVM trong agile, PV = số iteration đã qua x giá trị kế hoạch mỗi iteration; EV = giá trị story đã giao. SPI = 1,0; CPI = 1,11. Phạm vi: ECO Process 5, 6, PMBOK 6 Control Costs.",
+    "source": "LMS Test 2026-10-22 (De_goc + Chua_de)"
+  },
+  {
+    "id": "finance-0009",
+    "domain": "finance",
+    "tags": [
+      "cost",
+      "process"
+    ],
+    "question": "A project manager is assigned to join a mega industrial project already underway. The latest performance indices are CPI=0.42 and SPI=0.20. This project is:",
+    "question_vi": "CPI 0,42 và SPI 0,20. Dự án đang ở tình trạng nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ahead of schedule and under budget",
+        "text_vi": "Sớm tiến độ và dưới ngân sách",
+        "why": "Sai: cần SPI > 1 và CPI > 1."
+      },
+      {
+        "key": "B",
+        "text": "Ahead of schedule and over budget",
+        "text_vi": "Sớm tiến độ và vượt ngân sách",
+        "why": "Sai: cần SPI > 1."
+      },
+      {
+        "key": "C",
+        "text": "Behind schedule and under budget",
+        "text_vi": "Chậm tiến độ và dưới ngân sách",
+        "why": "Sai: cần CPI > 1."
+      },
+      {
+        "key": "D",
+        "text": "Behind schedule and over budget",
+        "text_vi": "Chậm tiến độ và vượt ngân sách",
+        "why": "Đúng: CPI < 1 nghĩa là vượt ngân sách (mỗi 1 USD chi chỉ được 0,42 USD giá trị); SPI < 1 nghĩa là chậm tiến độ (mới đạt 20% kế hoạch)."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Quy trình PMI: đọc chỉ số EVM, lớn hơn 1 là tốt, nhỏ hơn 1 là xấu. Phạm vi: ECO Process 5, PMBOK 6 Control Costs.",
+    "source": "LMS Test 2026-10-22 (De_goc + Chua_de)"
+  },
+  {
+    "id": "finance-0010",
+    "domain": "finance",
+    "tags": [
+      "cost",
+      "process"
+    ],
+    "question": "During an iteration the team realizes that the project will overrun the budget. This is due to the support resources being involved for longer than planned. Company policy requires immediate notification when there is any change to the budget. What should project manager do to manage the project budget?",
+    "question_vi": "Trong iteration, team thấy dự án sẽ vượt ngân sách vì nhân sự hỗ trợ tham gia lâu hơn kế hoạch. Chính sách công ty yêu cầu báo ngay khi ngân sách thay đổi. PM làm gì để quản lý ngân sách?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Estimate the additional project cost and plan to propose the new budget to the change review board.",
+        "text_vi": "Ước tính chi phí bổ sung và lên kế hoạch đề xuất ngân sách mới lên change review board.",
+        "why": "Sai: chấp nhận vượt chi khi chưa cùng team tìm cách giữ ngân sách; 'plan to propose' cũng không phải báo ngay."
+      },
+      {
+        "key": "B",
+        "text": "Reduce the resources and ask the team to manage tasks within the planned cost.",
+        "text_vi": "Cắt giảm nguồn lực và yêu cầu team quản lý công việc trong chi phí đã lập.",
+        "why": "Sai: PM tự cắt nguồn lực rồi áp cho team, không bàn bạc."
+      },
+      {
+        "key": "C",
+        "text": "Discuss with the project team to reduce the use of support resources by the project.",
+        "text_vi": "Thảo luận với project team để giảm việc dự án sử dụng nguồn lực hỗ trợ.",
+        "why": "Đúng: vượt chi mới là dự báo và nguyên nhân nằm trong tầm kiểm soát của team; PM xử lý trong thẩm quyền trước, cùng team giảm nguyên nhân (agile: team tự tìm cách)."
+      },
+      {
+        "key": "D",
+        "text": "Accept the cost overrun risk, depending on the contingency amount of the project.",
+        "text_vi": "Chấp nhận rủi ro vượt chi, tùy vào mức contingency của dự án.",
+        "why": "Sai: contingency reserve dành cho rủi ro đã nhận diện; đây là nguyên nhân kiểm soát được nên chấp nhận là thụ động."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Quy trình PMI: Control Costs, cùng team xử lý nguyên nhân vượt chi trước khi xin thêm tiền. Lưu ý: đáp án gây tranh cãi vì chi tiết 'chính sách báo ngay' khiến A có vẻ đúng, nhưng đề hỏi 'manage the budget' nên chọn C. Bài học: sắp vượt chi vì nguyên nhân team kiểm soát được thì cùng team xử lý trước. Phạm vi: ECO Process 5.",
+    "source": "LMS Test 2026-10-22 (De_goc + Chua_de)"
+  },
+  {
+    "id": "finance-0011",
+    "domain": "finance",
+    "tags": [
+      "cost",
+      "process"
+    ],
+    "question": "A project that should have been 90 percent complete by now is only 45 percent complete. The total project budget is US$110,000 and the actual cost of work performed is US$60,000. What can be determined from this information?",
+    "question_vi": "Đáng lẽ xong 90%, thực tế mới xong 45%. Tổng ngân sách 110.000 USD, chi phí thực tế 60.000 USD. Kết luận được gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The project is under budget with a CPI of 1.21.",
+        "text_vi": "Dự án dưới ngân sách với CPI là 1,21.",
+        "why": "Sai: 1,21 = AC/EV, chia ngược công thức."
+      },
+      {
+        "key": "B",
+        "text": "The project is over budget with a CPI of 0.83.",
+        "text_vi": "Dự án vượt ngân sách với CPI là 0,83.",
+        "why": "Đúng: EV = 45% x 110.000 = 49.500; AC = 60.000; CPI = 49.500/60.000 = 0,825, làm tròn 0,83, nhỏ hơn 1 nên vượt ngân sách."
+      },
+      {
+        "key": "C",
+        "text": "The project is under budget CPI of 0.83.",
+        "text_vi": "Dự án dưới ngân sách, CPI là 0,83.",
+        "why": "Sai: CPI đúng nhưng kết luận sai; CPI < 1 là vượt ngân sách."
+      },
+      {
+        "key": "D",
+        "text": "The project is over budget with a CPI of 1.21.",
+        "text_vi": "Dự án vượt ngân sách với CPI là 1,21.",
+        "why": "Sai: kết luận đúng nhưng số sai (chia ngược)."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "EV = % thực tế x BAC = 49.500 USD; PV = 90% x 110.000 = 99.000 USD; AC = 60.000 USD. CPI = EV/AC = 0,83 (vượt ngân sách); SPI = EV/PV = 0,5 (chậm nhiều). Bài học: CPI = EV/AC (EV ở trên). Phạm vi: ECO Process 5, PMBOK 6 Control Costs.",
+    "source": "LMS Test 2026-10-22 (De_goc + Chua_de)"
+  },
+  {
+    "id": "finance-0012",
+    "domain": "finance",
+    "tags": [
+      "process",
+      "budget",
+      "agile"
+    ],
+    "question": "A project manager secures project approval with a constrained budget due to fiscal limitations. The sponsor emphasizes no additional funds are available during the current fiscal year. The product owner is concerned that the tight budget will impact the project. What should the project manager prioritize?",
+    "question_vi": "Dự án được duyệt với ngân sách bị giới hạn do hạn chế tài chính. Sponsor nhấn mạnh năm tài chính này không có thêm tiền. Product owner lo ngân sách eo hẹp sẽ ảnh hưởng dự án. PM nên ưu tiên việc gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Monitoring the budget throughout the project and demonstrating the value of the project to the company.",
+        "text_vi": "Theo dõi ngân sách suốt dự án và chứng minh giá trị của dự án cho công ty.",
+        "why": "Đúng: ngân sách là ràng buộc đã chốt, mối lo của PO mới là khả năng chứ chưa có dữ liệu vượt ngân sách. PM kiểm soát chi phí chặt (Control Costs, EVM như CPI = EV/AC để cảnh báo sớm) và theo dõi, báo cáo giá trị/lợi ích (benefits management) để giữ sự ủng hộ của sponsor."
+      },
+      {
+        "key": "B",
+        "text": "Meeting with the sponsor to express the need for a potential budget increase or the project will be delayed.",
+        "text_vi": "Gặp sponsor để nêu nhu cầu tăng ngân sách, nếu không dự án sẽ bị trễ.",
+        "why": "Sai: sponsor đã nói không có tiền; đòi thêm kèm dọa trễ hạn khi chưa có số liệu là thiếu căn cứ và gây căng thẳng; ngân sách đã chốt."
+      },
+      {
+        "key": "C",
+        "text": "Removing secondary deliverables from the project plan and monitoring the budget after each iteration.",
+        "text_vi": "Bỏ các deliverable phụ khỏi kế hoạch dự án và theo dõi ngân sách sau mỗi iteration.",
+        "why": "Sai: cắt scope khi chưa có bằng chứng thiếu tiền là quá sớm; bỏ deliverable cũng cần PO và stakeholder quyết định qua kiểm soát thay đổi."
+      },
+      {
+        "key": "D",
+        "text": "Requesting the sponsor to allocate funds from the next fiscal year to supplement the current budget.",
+        "text_vi": "Đề nghị sponsor lấy tiền của năm tài chính sau để bổ sung ngân sách hiện tại.",
+        "why": "Sai: trái với điều sponsor vừa nhấn mạnh; PM không có quyền tự đề xuất điều chuyển ngân sách liên năm (ngoài thẩm quyền PM)."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Control Costs: theo dõi so với cost baseline, dùng EVM để cảnh báo sớm; song song theo dõi và báo cáo giá trị (benefits management). PO tiếp tục ưu tiên backlog theo giá trị. Bài học: ngân sách cố định, sponsor nói không có thêm thì kiểm soát chi phí sát và chứng minh giá trị; không xin thêm tiền, không tự cắt scope khi chưa có số liệu. Phạm vi: Cost Management - Control Costs; Business Environment - deliver business value.",
+    "source": "LMS Quiz 2026-11-03"
+  },
+  {
+    "id": "finance-0013",
+    "domain": "finance",
+    "tags": [
+      "process",
+      "cost",
+      "risk"
+    ],
+    "question": "A project manager is developing a project budget. After estimating the cost of each activity, the manager adds a contingency reserve by increasing the estimated cost of all activities by the same percentage. However, this resulted in the total cost exceeding the allocated budget even before adding the management reserve. What should the project manager do?",
+    "question_vi": "Một project manager đang xây dựng ngân sách dự án. Sau khi ước lượng chi phí của từng hoạt động, người quản lý thêm contingency reserve bằng cách tăng chi phí ước lượng của tất cả hoạt động theo cùng một tỷ lệ phần trăm. Tuy nhiên, điều này làm tổng chi phí vượt quá ngân sách được phân bổ ngay cả trước khi thêm management reserve. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Request additional budget to ensure that all cost estimations are appropriately funded.",
+        "text_vi": "Xin thêm ngân sách để đảm bảo tất cả ước lượng chi phí được tài trợ đầy đủ.",
+        "why": "Sai: Xin thêm tiền khi phương pháp tính dự phòng chưa đúng là sai gốc rễ. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Reduce the percentage increase to reduce the total cost of the project.",
+        "text_vi": "Giảm tỷ lệ phần trăm tăng để giảm tổng chi phí dự án.",
+        "why": "Sai: Giảm tỷ lệ tùy tiện không dựa trên cơ sở rủi ro. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Recalculate the contingency reserve based on identified risks and response strategies.",
+        "text_vi": "Tính lại contingency reserve dựa trên các rủi ro đã xác định và chiến lược ứng phó.",
+        "why": "Đúng: Contingency reserve phải dựa trên rủi ro cụ thể đã xác định và response, không tăng đều theo phần trăm. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Allocate a portion of the contingency reserve to the management reserve.",
+        "text_vi": "Chuyển một phần contingency reserve sang management reserve.",
+        "why": "Sai: Contingency và management reserve phục vụ mục đích khác nhau; chuyển qua lại không giải quyết cách tính sai. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Determine Budget/Estimate Costs: contingency reserve dành cho known-unknowns, tính từ risk register và chiến lược ứng phó, không phải phần trăm đều cho mọi hoạt động. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "finance-0014",
+    "domain": "finance",
+    "tags": [
+      "process",
+      "hybrid",
+      "cost"
+    ],
+    "question": "A team is working on a new product development project using a hybrid approach. After the fourth sprint, they learn that the exchange rate for imported goods will increase significantly. What should the project manager do in order to make sure the final product gets launched on time and as defined?",
+    "question_vi": "Một team đang làm dự án phát triển sản phẩm mới theo cách tiếp cận hybrid. Sau sprint thứ tư, họ biết tỷ giá cho hàng nhập khẩu sẽ tăng đáng kể. Project manager nên làm gì để đảm bảo sản phẩm cuối cùng được ra mắt đúng hạn và đúng như định nghĩa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Work with the stakeholders to develop incremental budgeting approaches.",
+        "text_vi": "Làm việc với các stakeholder để xây dựng các phương pháp lập ngân sách tăng dần (incremental budgeting).",
+        "why": "Đúng: cần giữ cả tiến độ lẫn phạm vi, nên làm việc với stakeholder để có phương án ngân sách linh hoạt, phù hợp bối cảnh hybrid. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Reduce the product’s specifications to use less imported material.",
+        "text_vi": "Giảm thông số kỹ thuật sản phẩm để dùng ít vật liệu nhập khẩu hơn.",
+        "why": "Sai: giảm thông số làm sản phẩm không còn 'đúng như định nghĩa'. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Spend the extra money and plan to compensate for it in the next sprint.",
+        "text_vi": "Chi thêm tiền và lên kế hoạch bù đắp ở sprint tiếp theo.",
+        "why": "Sai: chi thêm khi chưa được phê duyệt là vi phạm kiểm soát chi phí. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Review the backlog to see the impact of a budget increase.",
+        "text_vi": "Rà soát backlog để xem tác động của việc tăng ngân sách.",
+        "why": "Sai: backlog không giải quyết vấn đề thiếu ngân sách do tỷ giá. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Biến động bên ngoài ảnh hưởng ngân sách: làm việc với stakeholder/sponsor để điều chỉnh cách cấp vốn (incremental funding) thay vì cắt phạm vi hoặc tự chi thêm. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "finance-0015",
+    "domain": "finance",
+    "tags": [
+      "process",
+      "agile",
+      "cost"
+    ],
+    "question": "A team is working on a new project and the sponsor refuses to approve a budget increase needed for the current iteration. What should the project manager do to address this situation?",
+    "question_vi": "Một team đang thực hiện dự án mới và sponsor từ chối duyệt tăng ngân sách cần cho iteration hiện tại. PM nên làm gì để xử lý tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Submit a change request to get formal approval for a budget increase.",
+        "text_vi": "Gửi change request để được duyệt chính thức việc tăng ngân sách.",
+        "why": "Sai: sponsor đã quyết định nên cần tìm cách thích ứng. Agile: thích ứng và hợp tác với stakeholder để tìm phương án khả thi."
+      },
+      {
+        "key": "B",
+        "text": "Work with the stakeholders to develop flexible budgeting approaches.",
+        "text_vi": "Làm việc với các stakeholder để xây dựng cách lập ngân sách linh hoạt.",
+        "why": "Đúng: lặp lại yêu cầu sponsor vừa từ chối."
+      },
+      {
+        "key": "C",
+        "text": "Explain to the sponsor the risk of not having the budget approval.",
+        "text_vi": "Giải thích cho sponsor rủi ro của việc không được duyệt ngân sách.",
+        "why": "Sai: tiếp tục thuyết phục sponsor chứ chưa tìm giải pháp."
+      },
+      {
+        "key": "D",
+        "text": "Spend the extra money and plan to compensate in the next sprint.",
+        "text_vi": "Chi thêm tiền và dự định bù lại ở sprint tiếp theo.",
+        "why": "Sai: vi phạm kiểm soát ngân sách."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Sponsor từ chối thêm ngân sách thì cùng stakeholder tìm phương án trong ràng buộc, không tự chi thêm. Lưu ý: đáp án này có thể gây tranh cãi; key ưu tiên hợp tác tìm giải pháp ngân sách linh hoạt trong ràng buộc, không tiếp tục thuyết phục sponsor.",
+    "source": "LMS Hall3 2026-11-14"
   }
 ]

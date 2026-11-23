@@ -1,5 +1,5 @@
 {
-  "dataVersion": 1,
+  "dataVersion": 4,
   "files": [
     "questions/governance.json",
     "questions/scope.json",
@@ -9,5 +9,13 @@
     "questions/resources.json",
     "questions/risk.json"
   ],
-  "counts": { "governance": 1, "scope": 1, "schedule": 1, "finance": 1, "stakeholders": 1, "resources": 1, "risk": 1 }
+  "counts": {
+    "governance": 127,
+    "scope": 84,
+    "schedule": 45,
+    "finance": 15,
+    "stakeholders": 123,
+    "resources": 240,
+    "risk": 54
+  }
 }

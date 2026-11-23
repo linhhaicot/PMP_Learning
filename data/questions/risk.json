@@ -2,17 +2,2124 @@
   {
     "id": "risk-0001",
     "domain": "risk",
-    "tags": ["agile", "predictive"],
+    "tags": [
+      "agile",
+      "predictive"
+    ],
     "question": "A risk that was not in the risk register occurs, and no contingency plan exists. What should you use to respond?",
     "question_vi": "Một rủi ro không có trong sổ đăng ký rủi ro xảy ra và chưa có kế hoạch dự phòng. Bạn nên dùng gì để ứng phó?",
     "options": [
-      { "key": "A", "text": "Mitigation", "text_vi": "Giảm thiểu", "why": "Giảm thiểu áp dụng trước khi rủi ro xảy ra." },
-      { "key": "B", "text": "A workaround", "text_vi": "Giải pháp tình thế (workaround)", "why": "Đúng: workaround là phản ứng với rủi ro đã xảy ra mà chưa có kế hoạch." },
-      { "key": "C", "text": "The contingency plan", "text_vi": "Kế hoạch dự phòng", "why": "Đề nói chưa có kế hoạch dự phòng cho rủi ro này." },
-      { "key": "D", "text": "Transfer", "text_vi": "Chuyển giao", "why": "Chuyển giao là chiến lược lập kế hoạch trước, không phù hợp khi rủi ro đã xảy ra." }
+      {
+        "key": "A",
+        "text": "Mitigation",
+        "text_vi": "Giảm thiểu",
+        "why": "Giảm thiểu áp dụng trước khi rủi ro xảy ra."
+      },
+      {
+        "key": "B",
+        "text": "A workaround",
+        "text_vi": "Giải pháp tình thế (workaround)",
+        "why": "Đúng: workaround là phản ứng với rủi ro đã xảy ra mà chưa có kế hoạch."
+      },
+      {
+        "key": "C",
+        "text": "The contingency plan",
+        "text_vi": "Kế hoạch dự phòng",
+        "why": "Đề nói chưa có kế hoạch dự phòng cho rủi ro này."
+      },
+      {
+        "key": "D",
+        "text": "Transfer",
+        "text_vi": "Chuyển giao",
+        "why": "Chuyển giao là chiến lược lập kế hoạch trước, không phù hợp khi rủi ro đã xảy ra."
+      }
     ],
     "answer": "B",
     "pmi_reasoning": "Tư duy PMI: rủi ro chưa xác định xảy ra thì dùng workaround, sau đó cập nhật sổ đăng ký rủi ro và rà soát quy trình nhận diện rủi ro.",
     "source": "sample"
+  },
+  {
+    "id": "risk-0002",
+    "domain": "risk",
+    "tags": [
+      "business-environment",
+      "risk",
+      "scope"
+    ],
+    "question": "Economic fluctuations have affected project funding and resource availability. The sponsor has asked for a re-evaluation of project objectives and deliverables to remain competitive in the industry. The project manager needs to ensure that the project is still viable. What should the project manager do first?",
+    "question_vi": "Biến động kinh tế ảnh hưởng ngân sách và nguồn lực dự án. Sponsor yêu cầu đánh giá lại mục tiêu và deliverable để giữ sức cạnh tranh trong ngành. PM cần bảo đảm dự án vẫn khả thi. Việc đầu tiên PM nên làm là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the project brief to reflect the current economic environment and submit a change order through project governance.",
+        "text_vi": "Cập nhật project brief theo môi trường kinh tế hiện tại và nộp change order qua cơ chế quản trị dự án.",
+        "why": "Sai: đề xuất thay đổi khi chưa phân tích xem cần đổi gì; change control ở đây là quá sớm."
+      },
+      {
+        "key": "B",
+        "text": "Submit a formal request for additional funding to position the project to meet the challenges of changes in the economy.",
+        "text_vi": "Gửi yêu cầu chính thức xin thêm vốn để dự án ứng phó với thay đổi của nền kinh tế.",
+        "why": "Sai: chưa biết dự án còn khả thi không mà đã xin thêm tiền, trong khi chính ngân sách đang bị ảnh hưởng."
+      },
+      {
+        "key": "C",
+        "text": "Review the business case and project charter to ensure the project still aligns with the organization's evolving strategies.",
+        "text_vi": "Xem lại business case và project charter để bảo đảm dự án vẫn phù hợp với chiến lược đang thay đổi của tổ chức.",
+        "why": "Gần đúng nhưng là bước sau: có dữ liệu thị trường thì mới đánh giá được business case còn đúng không; so với chiến lược nội bộ chưa đủ khi câu hỏi là cạnh tranh trên thị trường."
+      },
+      {
+        "key": "D",
+        "text": "Analyze market information to identify potential opportunities and threats, and add the information to the risk management plan.",
+        "text_vi": "Phân tích thông tin thị trường để xác định cơ hội và đe dọa tiềm năng, rồi đưa thông tin vào kế hoạch quản lý rủi ro.",
+        "why": "Đúng: nguyên nhân nằm ở bên ngoài (kinh tế, cạnh tranh); muốn biết dự án còn khả thi, trước hết phải hiểu thị trường thay đổi thế nào và xác định cơ hội/đe dọa. Lưu ý: cơ hội/đe dọa cụ thể đúng ra ghi ở risk register, risk management plan chỉ mô tả cách quản lý rủi ro; đề vẫn chấm D."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Thay đổi bên ngoài và từ khóa first → phân tích thông tin thị trường, xác định cơ hội/đe dọa trước; chưa sửa kế hoạch, chưa xin tiền. ECO Business Environment 3: khảo sát thay đổi bên ngoài, đánh giá tác động, coi đó là cơ hội/đe dọa và đưa vào quản lý rủi ro; sau đó mới đề xuất thay đổi scope, ngân sách. Phạm vi: Risk – Identify Risks.",
+    "source": "LMS Mini Test NEW 2026-10-26 (De_goc_MiniNEW + Chua_de_MiniNEW)"
+  },
+  {
+    "id": "risk-0003",
+    "domain": "risk",
+    "tags": [
+      "business-environment",
+      "process",
+      "risk"
+    ],
+    "question": "A new project manager at an events company is planning a biannual conference for a client. After reviewing the lessons learned log from the previous event, they identify a recurring issue that may happen again. What should the project manager do?",
+    "question_vi": "PM mới tại công ty sự kiện lên kế hoạch hội nghị tổ chức hai lần một năm cho khách hàng. Sau khi đọc sổ lessons learned của sự kiện trước, PM thấy một vấn đề lặp lại có thể xảy ra nữa. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Identify the root cause and consult with stakeholders.",
+        "text_vi": "Xác định nguyên nhân gốc và trao đổi với các stakeholder.",
+        "why": "Đúng: vấn đề lặp lại nghĩa là cách xử lý trước đây chỉ chữa triệu chứng, phải tìm nguyên nhân gốc; PM mới nên hỏi stakeholder đã trải qua sự kiện trước để hiểu bối cảnh."
+      },
+      {
+        "key": "B",
+        "text": "Address the issue if it comes up during event planning.",
+        "text_vi": "Xử lý vấn đề nếu nó xảy ra trong lúc lập kế hoạch sự kiện.",
+        "why": "Sai: bị động, bỏ qua thông tin đã biết trước."
+      },
+      {
+        "key": "C",
+        "text": "Recommend rescheduling the upcoming conference.",
+        "text_vi": "Đề xuất dời hội nghị sắp tới.",
+        "why": "Sai: phản ứng quá mức khi chưa phân tích."
+      },
+      {
+        "key": "D",
+        "text": "Implement the same strategies used in the last event.",
+        "text_vi": "Áp dụng lại những chiến lược đã dùng ở sự kiện trước.",
+        "why": "Sai: cách cũ đã không ngăn được vấn đề lặp lại."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Vấn đề lặp lại → tìm root cause và trao đổi với stakeholder, xử lý từ trước. Lessons learned (OPA) → root cause analysis → đưa vào risk register và kế hoạch phòng ngừa. Phạm vi: Knowledge – lessons learned; Risk – Identify Risks; Quality – root cause analysis.",
+    "source": "LMS Mini Test NEW 2026-10-26 (De_goc_MiniNEW + Chua_de_MiniNEW)"
+  },
+  {
+    "id": "risk-0004",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A looming fuel price increase was identified as a risk during the planning stages of a large construction project. The identified risk was assigned high probability with low impact; the price increase would not be more than 2%. The project begins and a 20% fuel price increase goes into effect. What should the project manager do?",
+    "question_vi": "Khi lập kế hoạch, việc giá nhiên liệu sắp tăng đã được nhận diện là rủi ro: xác suất cao, tác động thấp, mức tăng không quá 2%. Dự án bắt đầu và giá nhiên liệu thực tế tăng 20%. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the risk register.",
+        "text_vi": "Cập nhật risk register.",
+        "why": "Sai: Risk register dành cho sự kiện chưa chắc chắn; chỉ cập nhật nó thì sự kiện đã xảy ra không có ai theo dõi xử lý, chi phí tiếp tục bị ảnh hưởng."
+      },
+      {
+        "key": "B",
+        "text": "Update the assumption log.",
+        "text_vi": "Cập nhật assumption log.",
+        "why": "Sai: Giả định giá tăng không quá 2% đã sai và có thể ghi nhận sau, nhưng sửa assumption log không giải quyết tác động đang diễn ra."
+      },
+      {
+        "key": "C",
+        "text": "Update the issue log.",
+        "text_vi": "Cập nhật issue log.",
+        "why": "Đúng: Rủi ro đã thành hiện thực; sự kiện đã xảy ra và đang tác động tới dự án là issue. Mức tăng 20% gấp 10 lần dự tính nên phải xử lý như một vấn đề thực tế: ghi issue log (mô tả, người phụ trách, hạn xử lý, trạng thái)."
+      },
+      {
+        "key": "D",
+        "text": "Update the lessons learned register.",
+        "text_vi": "Cập nhật lessons learned register.",
+        "why": "Sai: Nên ghi bài học (ước tính tác động quá thấp) nhưng đây là việc phụ; làm trước thì vấn đề chính chưa được xử lý."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Quy trình chuẩn PMI: ghi issue log, sau đó phân tích tác động lên cost/schedule, áp dụng workaround hoặc lập change request (dùng contingency reserve hay xin management reserve); risk register cũng được cập nhật (đóng rủi ro, ghi kết quả thực tế) nhưng chỉ là việc đi kèm. Nếu vượt ngân sách dự phòng, PM báo sponsor qua change control. Bài học: rủi ro đã xảy ra = issue, ghi issue log và xử lý. Phạm vi: Integration/Risk - Direct and Manage Project Work (issue log), Implement Risk Responses.",
+    "source": "LMS Extra 2026-10-29"
+  },
+  {
+    "id": "risk-0005",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "After comparing actual results to the performance measurement baseline, the project manager discovers that the project's work and cost performance measures are better than expected. The project manager doubts that these positive variances can continue until the end of the project. What should the project manager do?",
+    "question_vi": "So sánh kết quả thực tế với performance measurement baseline, PM thấy tiến độ công việc và chi phí đều tốt hơn dự kiến. PM nghi ngờ các chênh lệch tích cực này không kéo dài được tới cuối dự án. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Conduct performance reviews with the team members.",
+        "text_vi": "Thực hiện đánh giá hiệu suất với các thành viên team.",
+        "why": "Sai: Kết quả đang tốt, không có cơ sở đánh giá cá nhân; mối lo nằm ở dự án chứ không ở từng người."
+      },
+      {
+        "key": "B",
+        "text": "Update the risk register.",
+        "text_vi": "Cập nhật risk register.",
+        "why": "Đúng: CPI và SPI đang lớn hơn 1 nên chưa có vấn đề (không phải issue); điều PM lo là hiệu suất có thể giảm trong phần việc còn lại, tức là sự kiện chưa xảy ra có thể ảnh hưởng mục tiêu, là rủi ro (threat) cần ghi vào risk register."
+      },
+      {
+        "key": "C",
+        "text": "Notify the stakeholders.",
+        "text_vi": "Thông báo cho các stakeholder.",
+        "why": "Sai: Chưa phân tích đã báo một nghi ngờ thì dễ gây lo lắng không cần thiết; rủi ro đã phân tích sẽ được truyền đạt qua risk report theo communications management plan."
+      },
+      {
+        "key": "D",
+        "text": "Review the project management plan.",
+        "text_vi": "Xem lại project management plan.",
+        "why": "Sai: Quá chung chung, không xử lý cụ thể mối lo; plan vẫn đang được thực hiện tốt, chưa có lý do sửa."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Quy trình chuẩn PMI: Monitor Risks dùng work performance data/EVM để phát hiện rủi ro mới; PM ghi rủi ro vào risk register, phân tích xác suất, tác động và lập phản ứng, chỉ định risk owner. Về dự báo, nếu coi chênh lệch tốt hiện nay là bất thường (atypical) thì EAC = AC + (BAC - EV) thay vì BAC/CPI để không quá lạc quan. Bài học: số liệu tốt nhưng nghi ngờ tương lai là rủi ro, ghi risk register; issue là cái đã xảy ra, risk là cái có thể xảy ra. Phạm vi: Risk - Monitor Risks, Identify Risks; Cost - EVM/forecasting.",
+    "source": "LMS Extra 2026-10-29"
+  },
+  {
+    "id": "risk-0006",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A manufacturing project is in the implementation phase. During a status meeting, a team member tells the project manager that a solution has been found for a persistent failure on equipment used in the implementation; however, this solution is temporary, and the equipment could fail again in the future. Which document should the project manager update?",
+    "question_vi": "Dự án sản xuất đang ở giai đoạn triển khai. Trong buổi họp tình trạng, một thành viên báo đã có giải pháp cho lỗi lặp đi lặp lại của thiết bị; tuy nhiên giải pháp chỉ là tạm thời, thiết bị có thể hỏng lại. PM cần cập nhật tài liệu nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Issue log",
+        "text_vi": "Issue log",
+        "why": "Đúng: Lỗi thiết bị đã xảy ra nhiều lần nên là issue; giải pháp mới chỉ là workaround, nguyên nhân gốc chưa xử lý nên issue vẫn mở. Issue log ghi hành động đã làm, trạng thái, người phụ trách, hạn xử lý triệt để."
+      },
+      {
+        "key": "B",
+        "text": "Risk management plan",
+        "text_vi": "Risk management plan",
+        "why": "Sai: Plan mô tả cách quản lý rủi ro (phương pháp, vai trò, thang đo), không phải nơi ghi một sự kiện cụ thể."
+      },
+      {
+        "key": "C",
+        "text": "Assumption log",
+        "text_vi": "Assumption log",
+        "why": "Sai: Assumption log ghi điều được coi là đúng nhưng chưa kiểm chứng và các ràng buộc; ở đây team biết rõ lỗi đã xảy ra và giải pháp chỉ tạm thời, ghi vào đây thì issue mở không ai theo dõi xử lý."
+      },
+      {
+        "key": "D",
+        "text": "Stakeholder register",
+        "text_vi": "Stakeholder register",
+        "why": "Sai: Ghi thông tin bên liên quan, không liên quan tới lỗi thiết bị."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Quy trình chuẩn PMI: PM cập nhật issue log (đã áp dụng workaround, cần giải pháp lâu dài), giao owner làm root cause analysis và theo dõi tới khi đóng; khả năng hỏng lại có thể đưa thêm vào risk register nhưng risk register không có trong các đáp án. Lưu ý: có học viên cho rằng nên chọn C vì chưa xảy ra; thực ra lỗi đã xảy ra (persistent failure), phần có thể hỏng lại là rủi ro chứ không phải giả định, nên key A hợp lý. Bài học: lỗi đã xảy ra cộng giải pháp tạm thời là issue chưa đóng, cập nhật issue log. Phạm vi: Integration - Direct and Manage Project Work, Monitor and Control Project Work.",
+    "source": "LMS Extra 2026-10-29"
+  },
+  {
+    "id": "risk-0007",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A project manager identifies new risks that might affect the completion of critical tasks. The project manager needs to present these new risks to project stakeholders in the monthly status report. In addition to the risk report, which document should the project manager reference when preparing the status report?",
+    "question_vi": "PM nhận diện các rủi ro mới có thể ảnh hưởng tới việc hoàn thành các công việc quan trọng. PM cần trình bày các rủi ro này trong báo cáo tình trạng hằng tháng. Ngoài risk report, PM nên tham chiếu tài liệu nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Risk register",
+        "text_vi": "Risk register (sổ đăng ký rủi ro)",
+        "why": "Đúng: Stakeholder cần biết từng rủi ro mới là gì, xác suất, tác động, risk owner, cách ứng phó; tất cả chi tiết đó nằm trong risk register. Identify Risks tạo ra risk register (chi tiết từng rủi ro riêng lẻ) và risk report (tổng quan rủi ro toàn dự án), hai tài liệu bổ sung cho nhau."
+      },
+      {
+        "key": "B",
+        "text": "Assumption log",
+        "text_vi": "Assumption log",
+        "why": "Sai: Ghi giả định và ràng buộc; một giả định sai có thể sinh rủi ro nhưng chi tiết rủi ro mới không nằm ở đây."
+      },
+      {
+        "key": "C",
+        "text": "Risk management plan",
+        "text_vi": "Risk management plan",
+        "why": "Sai: Mô tả cách quản lý rủi ro (phương pháp, vai trò, ngân sách, thang đo, định nghĩa xác suất và tác động), không chứa danh sách rủi ro cụ thể."
+      },
+      {
+        "key": "D",
+        "text": "Probability and impact matrix",
+        "text_vi": "Probability and impact matrix (ma trận xác suất và tác động)",
+        "why": "Sai: Là công cụ xếp hạng rủi ro trong phân tích định tính, được định nghĩa trong risk management plan; kết quả xếp hạng được ghi vào register, ma trận tự nó không phải tài liệu báo cáo."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Quy trình chuẩn PMI: PM tổng hợp từ risk register, risk owner cung cấp thông tin cập nhật. Bài học: chi tiết từng rủi ro thì risk register; tổng quan rủi ro dự án thì risk report; cách làm thì risk management plan. Phạm vi: Risk Management - Identify Risks; Communications - Manage Communications (work performance reports).",
+    "source": "LMS Extra 2026-10-29"
+  },
+  {
+    "id": "risk-0008",
+    "domain": "risk",
+    "tags": [
+      "business-environment",
+      "risk"
+    ],
+    "question": "A project is nearing completion when the project manager learns that a change in market regulations may impact the project. What should the project manager do?",
+    "question_vi": "Dự án sắp kết thúc thì PM biết quy định thị trường thay đổi và có thể ảnh hưởng tới dự án. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Check the stakeholder register.",
+        "text_vi": "Kiểm tra stakeholder register.",
+        "why": "Sai: Có thể cần biết ai chịu ảnh hưởng về sau nhưng register không giúp đánh giá hay xử lý tác động của quy định mới."
+      },
+      {
+        "key": "B",
+        "text": "Update the cost baseline.",
+        "text_vi": "Cập nhật cost baseline.",
+        "why": "Sai: Chưa biết tác động thật; baseline chỉ thay đổi qua change request được duyệt, cập nhật ngay là bỏ qua phân tích và change control."
+      },
+      {
+        "key": "C",
+        "text": "Review the risk management plan.",
+        "text_vi": "Xem lại risk management plan.",
+        "why": "Đúng: May impact nghĩa là tác động chưa xảy ra và chưa đo được, đây là rủi ro mới từ môi trường bên ngoài, không phải issue. Risk management plan quy định ai đánh giá, dùng thang đo nào, ngưỡng nào phải báo lên, quy trình leo thang."
+      },
+      {
+        "key": "D",
+        "text": "Perform a cost-benefit analysis.",
+        "text_vi": "Thực hiện phân tích chi phí-lợi ích (cost-benefit analysis).",
+        "why": "Sai: Dùng khi so sánh các phương án ứng phó hay đánh giá change request; ở đây chưa có phương án nào để so sánh nên còn quá sớm."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Quy trình chuẩn PMI: xem lại risk management plan rồi mới nhận diện, phân tích, ghi vào risk register và lập ứng phó; nếu cần thay đổi phạm vi hay baseline thì đi qua integrated change control. Theo ECO, PM phải theo dõi thay đổi bên ngoài (quy định, công nghệ, thị trường) và đánh giá tác động. Bài học: thay đổi bên ngoài may impact là rủi ro, theo risk management plan; không đụng baseline khi chưa phân tích. Phạm vi: Risk Management - Plan Risk Management, Identify/Analyze Risks; Business Environment - external changes.",
+    "source": "LMS Extra 2026-10-29"
+  },
+  {
+    "id": "risk-0009",
+    "domain": "risk",
+    "tags": [
+      "business-environment",
+      "process",
+      "risk"
+    ],
+    "question": "A project manager recognizes that certain components must be imported to meet the project's requirements. However, due to the potential impact of an unfavorable exchange rate, the project manager decides that incurring a loss is not justifiable and chooses not to take any action to mitigate it.",
+    "question_vi": "PM nhận thấy một số linh kiện bắt buộc phải nhập khẩu. Tỷ giá bất lợi có thể gây lỗ. PM cho rằng chịu khoản lỗ là không hợp lý nhưng quyết định không làm gì để giảm thiểu rủi ro. (Đề trong file thiếu câu hỏi; ý đề là chiến lược ứng phó rủi ro nào đang được dùng.)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Transfer",
+        "text_vi": "Transfer (chuyển giao)",
+        "why": "Sai: Chuyển giao chuyển tác động tài chính cho bên thứ ba (hợp đồng giá cố định bằng nội tệ, bảo hiểm, hedging tỷ giá); đó là hành động, trái với no action."
+      },
+      {
+        "key": "B",
+        "text": "Avoid",
+        "text_vi": "Avoid (né tránh)",
+        "why": "Sai: Né tránh là loại bỏ hẳn rủi ro, ví dụ dùng linh kiện trong nước; nhưng linh kiện bắt buộc nhập khẩu nên không né được."
+      },
+      {
+        "key": "C",
+        "text": "Minimize",
+        "text_vi": "Minimize (giảm thiểu)",
+        "why": "Sai: PMI gọi là Mitigate, giảm xác suất hoặc tác động (mua trước, chia nhỏ đơn hàng); vẫn là hành động, trái với đề."
+      },
+      {
+        "key": "D",
+        "text": "Accept",
+        "text_vi": "Accept (chấp nhận)",
+        "why": "Đúng: PM thừa nhận rủi ro tỷ giá nhưng không hành động vì chi phí ứng phó không đáng so với tác động; đây là dấu hiệu rõ nhất của chấp nhận (passive acceptance)."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Quy trình chuẩn PMI: Plan Risk Responses có 5 chiến lược cho threat (Escalate, Avoid, Transfer, Mitigate, Accept). Accept dùng khi chi phí ứng phó không đáng so với tác động hoặc không có cách xử lý hiệu quả; passive acceptance là không làm gì, chỉ xem xét định kỳ; active acceptance là lập contingency reserve. Ở đây là passive acceptance và quyết định vẫn ghi vào risk register. Lưu ý: đề thiếu câu hỏi (ý đề là Which risk response strategy is the PM using?); cụm incurring a loss is not justifiable nên hiểu là bỏ chi phí ra ứng phó là không đáng so với khoản lỗ tiềm năng. Bài học: biết rủi ro nhưng no action thì Accept (passive). Phạm vi: Risk Management - Plan Risk Responses.",
+    "source": "LMS Extra 2026-10-29"
+  },
+  {
+    "id": "risk-0010",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "During iteration planning, a project manager discusses user stories with the team. While prioritizing the user stories, some with a higher value are also identified as having greater risks. What should the project manager do?",
+    "question_vi": "Trong buổi lập kế hoạch iteration, PM thảo luận các user story với team. Khi xếp ưu tiên, một số story có giá trị cao cũng có rủi ro lớn hơn. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Suggest that the stories with higher risk are included in the earlier sprints instead of the later ones.",
+        "text_vi": "Đề xuất đưa các story có rủi ro cao vào các sprint sớm thay vì các sprint sau.",
+        "why": "Đúng: Story vừa giá trị cao vừa rủi ro cao là nhóm cần làm trước; làm sớm thì biết sớm vấn đề, còn thời gian và chi phí để điều chỉnh (fail fast). PM/servant leader đề xuất, product owner quyết định thứ tự backlog."
+      },
+      {
+        "key": "B",
+        "text": "Suggest that the stories with lower risk are included in the earlier sprints to increase team motivation.",
+        "text_vi": "Đề xuất đưa các story có rủi ro thấp vào các sprint sớm để tăng động lực cho team.",
+        "why": "Sai: Dồn rủi ro về cuối, lúc ít thời gian và chi phí thay đổi cao nhất; nếu story rủi ro cao thất bại muộn, dự án có thể không kịp xoay xở."
+      },
+      {
+        "key": "C",
+        "text": "Work with the product stakeholders to schedule which user stories should be worked on in which sprints.",
+        "text_vi": "Làm việc với các product stakeholder để lên lịch user story nào được làm trong sprint nào.",
+        "why": "Sai: Stakeholder không phân bổ story cho từng sprint; product owner sắp backlog, team chọn khối lượng mỗi sprint. Đáp án này cũng không trả lời câu hỏi về rủi ro."
+      },
+      {
+        "key": "D",
+        "text": "Conduct a Monte Carlo analysis to identify which user stories should be completed first.",
+        "text_vi": "Thực hiện phân tích Monte Carlo để xác định user story nào nên hoàn thành trước.",
+        "why": "Sai: Monte Carlo mô phỏng rủi ro tổng thể về lịch hoặc chi phí dự án, không dùng để sắp thứ tự story."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Quy trình chuẩn PMI: Agile Practice Guide khuyến nghị risk-adjusted backlog, đưa hoạt động giảm rủi ro vào backlog và xếp ưu tiên theo cả giá trị lẫn rủi ro; nguyên tắc fail fast (thất bại sớm khi chi phí thay đổi còn thấp); có thể dùng spike để thăm dò phần bất định. Bài học: agile, giá trị cao cộng rủi ro cao thì làm sớm; không đẩy rủi ro về cuối. Phạm vi: Risk Management (agile) - risk-adjusted backlog; Schedule - iteration planning.",
+    "source": "LMS Extra 2026-10-29"
+  },
+  {
+    "id": "risk-0011",
+    "domain": "risk",
+    "tags": [
+      "business-environment",
+      "risk"
+    ],
+    "question": "A local government provides subsidies for healthcare activities. An organization plans to leverage this subsidy for a project to provide health testing services for at-risk populations. After the project has started, the government announces that this testing service might not qualify for the subsidy. What should the project manager do?",
+    "question_vi": "Chính quyền địa phương trợ cấp cho hoạt động y tế. Tổ chức định dùng khoản trợ cấp này cho dự án xét nghiệm sức khỏe cho nhóm dân cư có nguy cơ. Sau khi dự án bắt đầu, chính quyền thông báo dịch vụ này có thể không đủ điều kiện nhận trợ cấp. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Escalate the project risk to a higher level.",
+        "text_vi": "Escalate rủi ro của dự án lên cấp cao hơn.",
+        "why": "Đúng: 'might not' nên đây vẫn là rủi ro, chưa phải issue; nguồn tài trợ nằm trong business case của tổ chức, quyết định nằm ngoài thẩm quyền PM. Chiến lược Escalate (Plan Risk Responses) dùng khi rủi ro ngoài phạm vi dự án hoặc vượt thẩm quyền PM; người nhận phải chấp nhận làm owner, dự án vẫn ghi vào risk register."
+      },
+      {
+        "key": "B",
+        "text": "Meet with the project sponsor to redefine project benefits.",
+        "text_vi": "Gặp sponsor để định nghĩa lại lợi ích của dự án.",
+        "why": "Sai: lợi ích cho cộng đồng không đổi, cái có thể đổi là nguồn tiền; việc mất trợ cấp chưa chắc chắn nên định nghĩa lại lợi ích là quá sớm."
+      },
+      {
+        "key": "C",
+        "text": "Inform the stakeholders of the need to develop a contingency plan.",
+        "text_vi": "Thông báo cho stakeholder cần lập contingency plan.",
+        "why": "Sai: contingency plan dùng cho rủi ro trong phạm vi dự án mà PM xử lý được; nguồn tài trợ là quyết định của tổ chức, báo rộng khi chưa có hướng xử lý dễ gây lo lắng."
+      },
+      {
+        "key": "D",
+        "text": "Submit a change request to the change control board (CCB).",
+        "text_vi": "Nộp change request lên change control board (CCB).",
+        "why": "Sai: chưa có gì cần thay đổi trong baseline vì rủi ro chưa xảy ra; CCB cũng không quyết định nguồn tài trợ của tổ chức (quá sớm)."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Rủi ro liên quan nguồn tài trợ hay business case của tổ chức thì vượt thẩm quyền PM: Escalate, vẫn ghi vào risk register. Phạm vi: Business Environment (ECO BE 3), Plan Risk Responses.",
+    "source": "LMS ExtraMini 2026-10-27"
+  },
+  {
+    "id": "risk-0012",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A project is currently halfway through its timeline when one of the external resources becomes unexpectedly unavailable for the rest of the project. This unavailability puts the project's successful completion within budget and on time at risk. What should the project manager do as the initial step in addressing this?",
+    "question_vi": "Dự án đi được nửa chặng thì một nguồn lực thuê ngoài đột ngột không thể tham gia nữa. Việc này đe dọa khả năng hoàn thành đúng hạn và trong ngân sách. Bước đầu tiên PM nên làm là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the resource management plan and record the necessary skills in the issues log.",
+        "text_vi": "Cập nhật resource management plan và ghi các kỹ năng cần thiết vào issue log.",
+        "why": "Đúng: việc mất người đã xảy ra nên đây là issue, không còn là rủi ro ('at risk' chỉ nói về hệ quả). Ghi vào issue log (người phụ trách, hạn xử lý, kỹ năng cần thay thế) và cập nhật kế hoạch nguồn lực trước, sau đó mới Acquire Resources, phân tích tác động, rồi change request nếu baseline đổi."
+      },
+      {
+        "key": "B",
+        "text": "Engage with stakeholders to find a qualified replacement for the external resource.",
+        "text_vi": "Làm việc với stakeholder để tìm người thay thế đủ năng lực cho nguồn lực bên ngoài.",
+        "why": "Sai: đúng hướng nhưng là bước sau; chưa ghi nhận kỹ năng cần có thì tìm người dễ sai (Acquire Resources)."
+      },
+      {
+        "key": "C",
+        "text": "Initiate training for an internal resource on the required skills and assign the remaining tasks.",
+        "text_vi": "Bắt đầu đào tạo một nguồn lực nội bộ về các kỹ năng cần thiết và giao các việc còn lại.",
+        "why": "Sai: chọn giải pháp khi chưa đánh giá; đào tạo tốn thời gian, có thể làm trễ hơn (Develop Team)."
+      },
+      {
+        "key": "D",
+        "text": "Revise the project's schedule and budget estimates and submit a change request.",
+        "text_vi": "Sửa ước tính tiến độ và ngân sách của dự án và nộp change request.",
+        "why": "Sai: quá sớm; chưa biết có người thay nhanh hay không thì chưa biết baseline có phải đổi."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Sự việc đã xảy ra thì ghi issue log + cập nhật kế hoạch trước, rồi mới tìm giải pháp, cuối cùng mới change request nếu baseline bị ảnh hưởng. Lưu ý: một số người chọn B; B là bước hợp lý tiếp theo nhưng đề hỏi 'initial step'; nhu cầu kỹ năng cụ thể thường nằm ở resource requirements, đề dùng 'resource management plan' theo cách nói gộp. Phạm vi: Resource management; issue log.",
+    "source": "LMS ExtraMini 2026-10-27"
+  },
+  {
+    "id": "risk-0013",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A project manager is assigned to a new environmental project. When reviewing a vendor's proposal, the project manager identifies a technical risk that will have an impact on the project manager's company's operational cost. What should the project manager do first?",
+    "question_vi": "PM phụ trách dự án môi trường mới. Khi xem đề xuất của nhà cung cấp, PM phát hiện một rủi ro kỹ thuật sẽ ảnh hưởng tới chi phí vận hành của công ty. PM nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Consult with their functional manager.",
+        "text_vi": "Hỏi ý kiến functional manager của mình.",
+        "why": "Sai: functional manager không quản lý rủi ro của dự án; chưa ghi nhận, chưa phân tích mà đã đi hỏi là sai người, sai bước."
+      },
+      {
+        "key": "B",
+        "text": "Accept the risk and move on.",
+        "text_vi": "Chấp nhận rủi ro và bỏ qua.",
+        "why": "Sai: acceptance là một chiến lược ứng phó, chỉ chọn sau khi phân tích; bỏ qua rủi ro ảnh hưởng chi phí của công ty là thiếu trách nhiệm (quá sớm)."
+      },
+      {
+        "key": "C",
+        "text": "Update the project risk register.",
+        "text_vi": "Cập nhật project risk register.",
+        "why": "Đúng: rủi ro đã được nhận diện nhưng chưa được ghi nhận nên cần ghi lại để theo dõi chính thức. Output chính của Identify Risks là risk register; sau đó mới phân tích định tính/định lượng và Plan Risk Responses."
+      },
+      {
+        "key": "D",
+        "text": "Assess the risk in a workshop.",
+        "text_vi": "Đánh giá rủi ro trong một workshop.",
+        "why": "Gần đúng nhưng là bước sau: đây là bước phân tích, đến sau; chưa ghi vào risk register thì kết quả workshop không có chỗ lưu và theo dõi."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Vừa phát hiện rủi ro và câu hỏi 'first' thì ghi vào risk register trước, rồi phân tích, rồi lập ứng phó. Vì tác động nằm ở chi phí vận hành của công ty, sau phân tích PM có thể cần escalate lên sponsor, nhưng bước đầu vẫn là ghi nhận. Phạm vi: Process 3 - Identify Risks.",
+    "source": "LMS ExtraMini 2026-10-27"
+  },
+  {
+    "id": "risk-0014",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "issue",
+      "lessons-learned"
+    ],
+    "question": "A project manager was recently assigned to an information technology project. The project is in the initiation stage, and the team found a compatibility issue in the technical infrastructure used by the vendor and the organization. What initial step should the project manager take to address this issue effectively?",
+    "question_vi": "PM vừa nhận một dự án CNTT đang ở giai đoạn khởi tạo. Nhóm phát hiện hạ tầng kỹ thuật của vendor và của tổ chức không tương thích. Bước đầu tiên PM nên làm để xử lý hiệu quả là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Examine if there is an alternate solution.",
+        "text_vi": "Xem xét có giải pháp thay thế hay không.",
+        "why": "Gần đúng nhưng là bước sau: Tốt nhưng là bước sau; lessons learned có thể đã có sẵn giải pháp, tránh làm lại từ đầu."
+      },
+      {
+        "key": "B",
+        "text": "Escalate the issue to the technical infrastructure team.",
+        "text_vi": "Chuyển vấn đề cho đội hạ tầng kỹ thuật.",
+        "why": "Sai: Chưa phân tích đã chuyển việc; issue thuộc dự án, PM cần nắm trước (leo thang sớm)."
+      },
+      {
+        "key": "C",
+        "text": "Check the lessons learned database.",
+        "text_vi": "Kiểm tra cơ sở dữ liệu lessons learned.",
+        "why": "Đúng: Không tương thích hạ tầng vendor và tổ chức là vấn đề hay gặp, rất có thể đã xảy ra ở dự án trước; PM mới nhận dự án càng cần thông tin lịch sử. Lessons learned repository thuộc OPA, xem trước để biết nguyên nhân và cách đã xử lý, rồi mới tìm phương án và báo lên nếu vượt quyền. PM cùng đội kỹ thuật tra cứu, có thể hỏi PMO."
+      },
+      {
+        "key": "D",
+        "text": "Consult the project sponsor about the issue.",
+        "text_vi": "Hỏi ý kiến project sponsor về vấn đề.",
+        "why": "Sai: Sponsor không phải người giải quyết vấn đề kỹ thuật; chỉ báo khi vấn đề vượt quyền PM (leo thang sớm)."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Từ khóa 'initial step' và 'recently assigned' cho thấy PM tự tìm hiểu bằng tài sản sẵn có trước, chưa cần leo thang. Lessons learned repository (OPA) là đầu vào của hầu hết các process. Bài học: câu hỏi first/initial khi gặp vấn đề thì xem lessons learned / OPA trước khi leo thang. Phạm vi: Integration – OPA, lessons learned; Manage project issues.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "risk-0015",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk",
+      "business-value"
+    ],
+    "question": "A project manager is working on a deployment project to replace some equipment that will soon become obsolete. A review of the schedule and cost has revealed that a 5-month delay is likely. How should the project manager address risks from the delay?",
+    "question_vi": "Dự án triển khai thay thế một số thiết bị sắp lỗi thời. Rà soát tiến độ và chi phí cho thấy nhiều khả năng trễ 5 tháng. PM nên xử lý rủi ro do việc trễ này như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Analyze the business impact in order to reprioritize the deliverables.",
+        "text_vi": "Phân tích tác động kinh doanh để sắp xếp lại ưu tiên các deliverable.",
+        "why": "Đúng: Thiết bị cũ sắp lỗi thời nên trễ 5 tháng có thể buộc doanh nghiệp chạy trên thiết bị hết hỗ trợ; không phải thiết bị nào cũng quan trọng như nhau. Phân tích tác động rồi Plan Risk Responses, một response hợp lý là reprioritize deliverables (thay trước thiết bị quan trọng nhất, mitigate); thay đổi kế hoạch đi qua change control. PM làm cùng sponsor, business owner, bộ phận vận hành."
+      },
+      {
+        "key": "B",
+        "text": "Request to negotiate with the vendors for a longer support period.",
+        "text_vi": "Đề nghị đàm phán với vendor để kéo dài thời gian hỗ trợ.",
+        "why": "Sai: Có thể là một response nhưng chọn giải pháp khi chưa phân tích; tốn chi phí và chưa biết thiết bị nào cần."
+      },
+      {
+        "key": "C",
+        "text": "Ask to order new equipment immediately so there will be no support issues.",
+        "text_vi": "Yêu cầu đặt mua thiết bị mới ngay để không có vấn đề về hỗ trợ.",
+        "why": "Sai: Không giải quyết nguyên nhân trễ; tốn tiền, có thể mua sai, và chưa qua change control (hành động vội)."
+      },
+      {
+        "key": "D",
+        "text": "Acknowledge these constraints and take them into account when planning.",
+        "text_vi": "Ghi nhận các ràng buộc này và tính đến khi lập kế hoạch.",
+        "why": "Sai: Chấp nhận thụ động, bỏ qua rủi ro thiết bị cũ hết hỗ trợ; câu hỏi yêu cầu address risks."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Rủi ro trễ phải được phân tích theo tác động kinh doanh rồi chủ động điều chỉnh thứ tự ưu tiên. Từ khóa 'soon become obsolete' cho thấy trễ gây hậu quả vận hành thật. Bài học: trễ tiến độ kéo theo rủi ro kinh doanh thì phân tích tác động, ưu tiên lại deliverable; không chỉ ghi nhận. Phạm vi: Risk – Analyze, Plan Risk Responses; Business Environment – business value.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "risk-0016",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "Some of the project's materials have been ordered from overseas. The supplier notifies the project team that the materials will not reach the site on time due to a customs clearance delay that will affect the critical path. What should the project manager do first?",
+    "question_vi": "Một số vật tư của dự án được đặt từ nước ngoài. Nhà cung cấp báo vật tư sẽ không tới công trường đúng hạn do chậm thông quan, và việc này sẽ ảnh hưởng tới critical path. PM nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask the logistics team to arrange an expedited clearance.",
+        "text_vi": "Yêu cầu bộ phận logistics sắp xếp thông quan nhanh.",
+        "why": "Sai: có thể là một phản ứng, nhưng PM tự chọn cách xử lý khi chưa xem kế hoạch đã có; có thể tốn chi phí, không chắc khả thi và bỏ qua risk owner."
+      },
+      {
+        "key": "B",
+        "text": "Revisit the risk register and implement the respective risk response.",
+        "text_vi": "Xem lại risk register và thực hiện phản ứng rủi ro tương ứng.",
+        "why": "Đúng: đặt hàng nước ngoài thì chậm thông quan là rủi ro nhận diện được từ lúc lập kế hoạch; nhà cung cấp báo trước nghĩa là trigger đã xuất hiện. Implement Risk Responses: dùng risk register tìm phản ứng đã lập (nhà cung cấp dự phòng, contingency reserve, điều chỉnh trình tự) và giao risk owner thực hiện. PM điều phối, phối hợp procurement/logistics khi cần."
+      },
+      {
+        "key": "C",
+        "text": "Identify the root cause of the delay and add it to the bid documents.",
+        "text_vi": "Xác định nguyên nhân gốc của sự chậm trễ và đưa vào bid documents.",
+        "why": "Sai: root cause analysis hữu ích cho lessons learned nhưng không xử lý ngay tác động lên critical path; hợp đồng đã ký nên thêm vào bid documents không giúp dự án này (sai thời điểm)."
+      },
+      {
+        "key": "D",
+        "text": "Ensure the suppliers cover any additional costs due to the delay.",
+        "text_vi": "Đảm bảo nhà cung cấp chịu mọi chi phí phát sinh do chậm trễ.",
+        "why": "Sai: chậm hải quan chưa chắc là lỗi nhà cung cấp, phải xem điều khoản hợp đồng (Incoterms, force majeure). Đòi tiền không cứu được tiến độ."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Rủi ro đã lường trước nay xảy ra thì mở risk register và thực hiện phản ứng đã lập; nếu rủi ro không có trong register thì dùng workaround và ghi issue log. Phân tích nguyên nhân, cập nhật register và lessons learned làm sau. Phạm vi: Risk – Implement Risk Responses, Monitor Risks.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "risk-0017",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "issues"
+    ],
+    "question": "During the execution phase of a project, the project manager is reassigned to another project. A new project manager takes over and quickly realizes that the project is facing issues with the quality and scheduling of some deliverables. Which of the following should the new project manager do first?",
+    "question_vi": "Trong giai đoạn thực thi dự án, PM được điều sang dự án khác. Một PM mới tiếp quản và nhanh chóng nhận ra dự án đang gặp vấn đề về chất lượng và tiến độ của một số deliverable. PM mới nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the project plan to reflect the new schedule and quality requirements.",
+        "text_vi": "Cập nhật project plan để phản ánh lịch trình và yêu cầu chất lượng mới.",
+        "why": "Sai: chưa đánh giá đã sửa kế hoạch; đổi baseline cũng phải qua integrated change control (bước sau)."
+      },
+      {
+        "key": "B",
+        "text": "Review the project schedule and focus on delivering the project on time and within budget.",
+        "text_vi": "Xem lại project schedule và tập trung giao dự án đúng hạn và trong ngân sách.",
+        "why": "Sai: chỉ nhìn tiến độ, bỏ qua chất lượng; 'tập trung giao đúng hạn' không phải hành động cụ thể."
+      },
+      {
+        "key": "C",
+        "text": "Meet with the project team to assess the situation and develop a plan to address the issues.",
+        "text_vi": "Họp với team dự án để đánh giá tình hình và lập kế hoạch xử lý các vấn đề.",
+        "why": "Đúng: PM mới chưa biết vì sao có vấn đề (có thể do requirement, quy trình, phụ thuộc, nhà cung cấp, không chỉ kỹ năng). Assess, plan, act: xem issue log, quality reports, work performance data, rồi họp team (người hiểu tình hình nhất) để hiểu thực trạng và nguyên nhân gốc, sau đó lập kế hoạch xử lý; nếu cần đổi baseline thì qua change request."
+      },
+      {
+        "key": "D",
+        "text": "Evaluate the project team's skills and ask the project sponsor for additional resources.",
+        "text_vi": "Đánh giá kỹ năng của team và xin project sponsor thêm nguồn lực.",
+        "why": "Sai: giả định nguyên nhân là kỹ năng/thiếu người khi chưa có dữ liệu và escalate sớm; thêm người vào dự án đang trễ có thể làm trễ thêm."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Tiếp nhận dự án có vấn đề thì việc đầu tiên là cùng team đánh giá thực trạng và nguyên nhân, rồi mới lập kế hoạch. Phạm vi: Integration – Monitor and Control Project Work; Quality – Control Quality; Schedule – Control Schedule.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "risk-0018",
+    "domain": "risk",
+    "tags": [
+      "people",
+      "conflict",
+      "risk"
+    ],
+    "question": "A new project has a team divided between onsite and offshore locations. The project manager observed a rising conflict between the two parts of the team during project initiation. What should the project manager do first?",
+    "question_vi": "Một dự án mới có team chia thành hai phần onsite và offshore. Ngay trong giai đoạn khởi động dự án, PM quan sát thấy xung đột giữa hai phần team đang tăng lên. PM nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Communicate the project scope to all team members.",
+        "text_vi": "Truyền đạt project scope cho mọi thành viên.",
+        "why": "Sai: không nhắm vào nguyên nhân xung đột giữa hai nhóm; chỉ là thông tin, không xử lý xung đột."
+      },
+      {
+        "key": "B",
+        "text": "Organize a face-to-face meeting during project kick-off.",
+        "text_vi": "Tổ chức một buổi gặp trực tiếp trong lúc kick-off dự án.",
+        "why": "Sai: có thể là một risk response tốt nhưng là bước sau khi đã ghi nhận và phân tích; chi phí đi lại cũng cần cân nhắc."
+      },
+      {
+        "key": "C",
+        "text": "Identify this conflict in the risk register log.",
+        "text_vi": "Ghi nhận xung đột này vào risk register log.",
+        "why": "Đúng: ở initiation chưa có deliverable hay hoạt động nào bị cản trở; xung đột đang 'rising' là dấu hiệu sớm, tác động lên dự án (giao tiếp kém, chậm, chất lượng thấp) vẫn là sự kiện không chắc chắn trong tương lai. Identify Risks: ghi risk register (nguyên nhân: onsite/offshore, văn hóa, múi giờ), phân tích rồi Plan Risk Responses (team charter, kick-off chung, quy tắc giao tiếp, team building)."
+      },
+      {
+        "key": "D",
+        "text": "Record this conflict in the project issue log.",
+        "text_vi": "Ghi xung đột này vào project issue log.",
+        "why": "Sai: issue log (output của Direct and Manage Project Work) dành cho vấn đề đang cản trở công việc; ở initiation chưa có công việc nào bị ảnh hưởng."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Xung đột 'rising' ở initiation, chưa ảnh hưởng công việc thì coi là rủi ro: ghi risk register, phân tích, lên phương án. Lưu ý: key này gây tranh luận vì nhiều người coi xung đột đang diễn ra là issue; key chọn risk register vì xung đột chưa tác động tới mục tiêu dự án. Phạm vi: Risk – Identify Risks; Resource – conflict management.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "risk-0019",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "issue"
+    ],
+    "question": "A member of a development project team informs the project manager that the operating system is not going to be installed on time due to a late upgrade by the supplier. What should the project manager do first?",
+    "question_vi": "Một thành viên dự án phát triển báo với PM rằng hệ điều hành sẽ không được cài đúng hạn vì nhà cung cấp nâng cấp trễ. PM nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Determine the impact of the situation.",
+        "text_vi": "Xác định tác động của tình huống.",
+        "why": "Đúng: Việc trễ gần như chắc chắn nên đây là issue, nhưng chưa biết hậu quả (có trên critical path không, còn bao nhiêu float, ảnh hưởng chi phí, chất lượng, hợp đồng). Cần đánh giá tác động trước khi chọn hành động."
+      },
+      {
+        "key": "B",
+        "text": "Modify the schedule to reflect the situation.",
+        "text_vi": "Sửa lịch để phản ánh tình huống.",
+        "why": "Sai: Sửa khi chưa biết tác động; nếu trễ nằm trong float thì không cần sửa, và nếu ảnh hưởng baseline thì phải qua change request."
+      },
+      {
+        "key": "C",
+        "text": "Inform the stakeholders about the problem.",
+        "text_vi": "Thông báo cho các stakeholder về vấn đề.",
+        "why": "Sai: Báo khi chưa có mức ảnh hưởng và phương án sẽ gây lo lắng không cần thiết; báo sau khi phân tích."
+      },
+      {
+        "key": "D",
+        "text": "Have the project team brainstorm a solution.",
+        "text_vi": "Cho team brainstorm giải pháp.",
+        "why": "Sai: Giải pháp đi sau phân tích; chưa biết vấn đề lớn tới đâu."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Mẫu \"assess impact first\": ghi vào issue log, phân tích tác động (schedule network, float), rồi chọn hành động (dùng float, fast-tracking, workaround, làm việc với supplier theo hợp đồng). Bài học: có tin xấu thì đánh giá tác động trước; sửa lịch, báo stakeholder, tìm giải pháp đi sau. Phạm vi: Integration – issue log; Schedule – Control Schedule; Procurement – Control Procurements.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "risk-0020",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "issue"
+    ],
+    "question": "Project team members inform their project manager of a challenge they are facing. This challenge will likely impact project timelines. What should the project manager do next?",
+    "question_vi": "Các thành viên project team thông báo cho PM về một thách thức họ đang gặp. Thách thức này nhiều khả năng sẽ ảnh hưởng đến tiến độ dự án. PM nên làm gì tiếp theo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Determine if the team's challenges impact the critical path.",
+        "text_vi": "Xác định xem các thách thức của team có ảnh hưởng đến critical path hay không.",
+        "why": "Sai: đúng nhưng hẹp, chỉ là một phần của việc đánh giá tác động tổng thể (một mặt)."
+      },
+      {
+        "key": "B",
+        "text": "Initiate a change request to extend the project timeline.",
+        "text_vi": "Khởi tạo change request để kéo dài tiến độ dự án.",
+        "why": "Sai: chưa đánh giá, có thể xử lý được trong float hoặc bằng cách khác (nhảy bước)."
+      },
+      {
+        "key": "C",
+        "text": "Work with the team to assess the impact on the overall project.",
+        "text_vi": "Cùng team đánh giá tác động đến toàn bộ dự án.",
+        "why": "Đúng: thách thức có thể ảnh hưởng nhiều mặt và chính team nắm rõ chi tiết. ECO Process 15 (Manage project issues): ghi issue log, phân tích tác động tích hợp (schedule gồm critical path và float, cost, scope, quality, risk), rồi mới quyết định xử lý trong team, workaround hay change request."
+      },
+      {
+        "key": "D",
+        "text": "Escalate to the project sponsor for proper resolution.",
+        "text_vi": "Escalate lên project sponsor để được giải quyết thích hợp.",
+        "why": "Sai: chưa phân tích đã escalate (escalate sớm)."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Team báo vấn đề thì bước 'next' là cùng team đánh giá tác động tổng thể rồi mới chọn hành động (ECO Process 15). Phạm vi: Integration - Monitor and Control Project Work; issue management.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "risk-0021",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk",
+      "agile"
+    ],
+    "question": "While reviewing progress in the middle of an iteration, the scrum master points out a major risk due to a user story dependency. What should the project manager do next?",
+    "question_vi": "Giữa iteration, khi xem xét tiến độ, scrum master chỉ ra một rủi ro lớn do sự phụ thuộc giữa các user story. PM nên làm gì tiếp theo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the product backlog.",
+        "text_vi": "Cập nhật product backlog.",
+        "why": "Sai: có thể cần sau khi phân tích và việc sắp xếp backlog thuộc PO; làm ngay là nhảy sang giải pháp."
+      },
+      {
+        "key": "B",
+        "text": "Update the project charter.",
+        "text_vi": "Cập nhật project charter.",
+        "why": "Sai: charter là tài liệu cấp cao, không dùng để ghi rủi ro cụ thể trong iteration."
+      },
+      {
+        "key": "C",
+        "text": "Update the risk register.",
+        "text_vi": "Cập nhật risk register.",
+        "why": "Đúng: đây là rủi ro, chưa phải vấn đề đã xảy ra nên bước tiếp theo là ghi nhận để phân tích và lập kế hoạch ứng phó. Identify Risks tạo risk register (mô tả, nguyên nhân, risk owner), tiếp theo là Perform Qualitative Analysis rồi Plan Risk Responses; PM ghi nhận cùng scrum master và team, chỉ định risk owner."
+      },
+      {
+        "key": "D",
+        "text": "Update the issue log.",
+        "text_vi": "Cập nhật issue log.",
+        "why": "Sai: issue log dành cho vấn đề đã xảy ra; đây mới là rủi ro (nhầm risk với issue)."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Phạm vi: Risk - Identify Risks. Bài học: 'risk' chưa xảy ra thì vào risk register; 'issue' đã xảy ra thì vào issue log.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "risk-0022",
+    "domain": "risk",
+    "tags": [
+      "business-environment",
+      "compliance",
+      "risk"
+    ],
+    "question": "A project manager has just received news that a new regulation has been adopted and the expectation is that the project will be delivered compliant with this new regulation. This was previously documented as a risk item with a low probability and a moderate impact. What should the project manager do first?",
+    "question_vi": "PM vừa biết một quy định mới đã được thông qua và dự án phải tuân thủ nó. Việc này trước đó đã được ghi là rủi ro có xác suất thấp, tác động trung bình. PM nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Revisit the risk register and update the rating and response.",
+        "text_vi": "Xem lại risk register và cập nhật mức đánh giá cùng phương án ứng phó.",
+        "why": "Đúng: xác suất đã thay đổi hoàn toàn (quy định đã thông qua), mức đánh giá cũ và phương án cũ có thể không còn phù hợp; cần biết rõ tác động thật trước khi đổi plan hay nộp change request. Monitor Risks đánh giá lại rủi ro và cập nhật risk register, sau đó Implement Risk Responses; chỉ khi ứng phó cần đổi scope/baseline mới tới change request."
+      },
+      {
+        "key": "B",
+        "text": "Update the issue log and apply corrective action.",
+        "text_vi": "Cập nhật issue log và áp dụng corrective action.",
+        "why": "Sai: nhảy thẳng vào hành động khi chưa đánh giá lại tác động và ứng phó; corrective action cũng chưa rõ là gì (bỏ qua bước đánh giá)."
+      },
+      {
+        "key": "C",
+        "text": "Revise the project management plan.",
+        "text_vi": "Điều chỉnh project management plan.",
+        "why": "Sai: chưa biết cần sửa gì; sửa plan cũng phải qua change control (sai thứ tự)."
+      },
+      {
+        "key": "D",
+        "text": "Initiate a change request for the updated regulation.",
+        "text_vi": "Khởi tạo change request cho quy định mới được cập nhật.",
+        "why": "Sai: có thể là bước sau khi đã đánh giá xong và biết cần thay đổi gì; làm ngay là quá sớm."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Phạm vi: Risk - Monitor Risks / Implement Risk Responses. Quy trình: đánh giá, ứng phó, change request nếu cần. Lưu ý: có thể lập luận rằng rủi ro đã xảy ra nên thành issue (B); đáp án A vẫn hợp lý vì ứng phó đã lập cho rủi ro 'xác suất thấp' có thể không còn đủ nên cần đánh giá lại trước khi hành động. Bài học: rủi ro đã ghi nhận đổi trạng thái thì quay lại risk register đánh giá lại trước, change request sau.",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "risk-0023",
+    "domain": "risk",
+    "tags": [
+      "process"
+    ],
+    "question": "The project manager of a software development project for a financial institution realizes that team members are unusually delayed on their assigned tasks. The project manager has not experienced this before on previous, similar projects. After further investigation, the project manager determined that the delays were linked to the recent resignation of an experienced team member. What should the project manager have done to avoid this situation?",
+    "question_vi": "PM của một dự án phát triển phần mềm cho một tổ chức tài chính nhận ra các thành viên chậm công việc được giao một cách bất thường, điều PM chưa gặp ở các dự án tương tự trước đây. Sau khi điều tra thêm, PM xác định các chậm trễ liên quan đến việc một thành viên giàu kinh nghiệm vừa nghỉ việc. Lẽ ra PM nên làm gì để tránh tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ensured there was a well-defined path to promotion.",
+        "text_vi": "Đảm bảo có lộ trình thăng tiến được xác định rõ.",
+        "why": "Sai: có thể giúp giữ người nhưng không chắc chắn và thường thuộc quyền tổ chức/HR; người vẫn có thể nghỉ vì lý do khác và team vẫn phụ thuộc."
+      },
+      {
+        "key": "B",
+        "text": "Provided continuous guidance to project team members.",
+        "text_vi": "Cung cấp hướng dẫn liên tục cho các thành viên team dự án.",
+        "why": "Sai: chung chung, không nhắm vào rủi ro mất người chủ chốt."
+      },
+      {
+        "key": "C",
+        "text": "Identified competency risks and developed a mitigation plan.",
+        "text_vi": "Nhận diện các rủi ro về năng lực và lập kế hoạch giảm thiểu (mitigation plan).",
+        "why": "Đúng: cả team chậm khi một người đi nghĩa là kiến thức tập trung vào người đó, đây là rủi ro có thể thấy trước. Identify Risks (phụ thuộc người chủ chốt), Plan Risk Responses (mitigate: cross-training, pair work, tài liệu hóa, người backup), ghi vào risk register có risk owner."
+      },
+      {
+        "key": "D",
+        "text": "Scheduled periodic training for all project team members.",
+        "text_vi": "Lên lịch đào tạo định kỳ cho tất cả thành viên team dự án.",
+        "why": "Sai: có ích nhưng không gắn với khoảng trống cụ thể; đáp án C nhận diện rồi mới chọn biện pháp phù hợp."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Identify Risks, Perform Qualitative Risk Analysis, Plan Risk Responses, theo dõi trong Monitor Risks. Phạm vi: Risk Management - Identify Risks, Plan Risk Responses; Resource - Develop Team. Bài học: phụ thuộc vào một người chủ chốt là rủi ro, nhận diện competency risk và lập mitigation plan (cross-training, backup, tài liệu hóa).",
+    "source": "LMS Hall1 2026-10-31"
+  },
+  {
+    "id": "risk-0024",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "During a project team meeting, team members have identified a list of risks that may occur during the project. The project sponsor would like to meet with the project manager to evaluate the importance of each risk. What type of analysis should the project manager perform in preparation for a meeting with the sponsor?",
+    "question_vi": "Team đã nhận diện một danh sách rủi ro. Sponsor muốn họp với PM để đánh giá mức độ quan trọng của từng rủi ro. PM nên làm loại phân tích nào để chuẩn bị?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Qualitative risk analysis",
+        "text_vi": "Phân tích rủi ro định tính",
+        "why": "Đúng: Danh sách rủi ro vừa có. Việc tiếp theo là đánh giá xác suất và tác động của từng rủi ro để xếp hạng, đúng với yêu cầu “importance of each risk” của sponsor. Perform Qualitative Risk Analysis dùng probability and impact matrix, đánh giá urgency, proximity…; kết quả cập nhật risk register (mức ưu tiên, risk owner). Nhanh, chi phí thấp, làm cho mọi rủi ro. PM cùng team và chuyên gia đánh giá; sponsor xem kết quả để quyết định trọng tâm."
+      },
+      {
+        "key": "B",
+        "text": "Quantitative risk analysis",
+        "text_vi": "Phân tích rủi ro định lượng",
+        "why": "Sai: phân tích bằng số ảnh hưởng tổng hợp của rủi ro lên mục tiêu dự án (tiền, thời gian), thường chỉ cho các rủi ro ưu tiên cao **sau** bước định tính. Làm ngay thì tốn công và sai thứ tự."
+      },
+      {
+        "key": "C",
+        "text": "Monte Carlo risk analysis",
+        "text_vi": "Phân tích rủi ro Monte Carlo",
+        "why": "Sai: là một kỹ thuật mô phỏng trong phân tích định lượng, không phải loại phân tích đánh giá từng rủi ro."
+      },
+      {
+        "key": "D",
+        "text": "Expert judgment analysis",
+        "text_vi": "Phân tích expert judgment",
+        "why": "Sai: expert judgment là công cụ dùng trong nhiều process, không phải một loại phân tích rủi ro."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Quy trình chuẩn PMI: Perform Qualitative Risk Analysis dùng probability and impact matrix, đánh giá urgency, proximity…; kết quả cập nhật risk register (mức ưu tiên, risk owner). Nhanh, chi phí thấp, làm cho mọi rủi ro. Phạm vi: Risk Management – Perform Qualitative Risk Analysis. Bài học: “Đánh giá mức quan trọng / xếp ưu tiên từng rủi ro” → qualitative. “Tác động bằng số lên toàn dự án” → quantitative.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "risk-0025",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "procurement"
+    ],
+    "question": "Production of a specific machine in a factory was contracted through a foreign supplier. Prior to delivery of the final two components, the supplier informs the project manager that they need to renegotiate prices or the components will not be delivered. What should the project manager do first?",
+    "question_vi": "Việc sản xuất một máy được thuê một nhà cung cấp nước ngoài. Trước khi giao hai bộ phận cuối, nhà cung cấp báo phải thương lượng lại giá, nếu không sẽ không giao. PM nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Raise a legal case with the company for breaching the contract.",
+        "text_vi": "Khởi kiện công ty (nhà cung cấp) vì vi phạm hợp đồng.",
+        "why": "Sai: biện pháp cuối cùng, tốn thời gian, hàng vẫn chưa về; ADR/thương lượng được ưu tiên trước."
+      },
+      {
+        "key": "B",
+        "text": "Approach alternative suppliers for the remaining two components.",
+        "text_vi": "Tiếp cận các nhà cung cấp khác cho hai bộ phận còn lại.",
+        "why": "Sai: có thể là một phần của kế hoạch ứng phó, nhưng làm ngay mà chưa theo kế hoạch thì vội."
+      },
+      {
+        "key": "C",
+        "text": "Work with the supplier to agree on new prices to minimize cost impact.",
+        "text_vi": "Làm việc với nhà cung cấp để thống nhất giá mới nhằm giảm thiểu tác động chi phí.",
+        "why": "Sai: chấp nhận sức ép trước khi xem kế hoạch và hợp đồng; có thể làm tăng chi phí không cần thiết."
+      },
+      {
+        "key": "D",
+        "text": "Initiate the response plan for this risk entry based upon the trigger.",
+        "text_vi": "Kích hoạt kế hoạch ứng phó cho mục rủi ro này dựa trên trigger.",
+        "why": "Đúng: Lời đe dọa của nhà cung cấp là dấu hiệu (trigger) cho thấy rủi ro sắp xảy ra. Nếu rủi ro này đã có trong risk register, phương án ứng phó và người phụ trách đã có sẵn. Implement Risk Responses – risk owner thực hiện kế hoạch khi trigger xảy ra. Kế hoạch có thể gồm nhà cung cấp dự phòng, thương lượng trong ngưỡng, hoặc dùng contingency reserve. Risk owner và PM thực hiện; procurement/legal hỗ trợ nếu kế hoạch cần."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Quy trình chuẩn PMI: Implement Risk Responses – risk owner thực hiện kế hoạch khi trigger xảy ra. Kế hoạch có thể gồm nhà cung cấp dự phòng, thương lượng trong ngưỡng, hoặc dùng contingency reserve. Phạm vi: Risk Management – Implement Risk Responses; Procurement – Control Procurements. Bài học: Trigger của một rủi ro đã nhận diện xuất hiện → kích hoạt risk response plan đã chuẩn bị, không tự ứng biến. Lưu ý: đáp án D giả định rủi ro đã có trong risk register (“this risk entry”). Nếu chưa được nhận diện, đây là issue và PM sẽ dùng workaround, xem lại hợp đồng trước khi thương lượng.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "risk-0026",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "schedule"
+    ],
+    "question": "A project manager has been informed that the first of several major deliveries from another country will be delayed. These deliveries are on the critical path, and the delay will result in a missed milestone. What should the project manager do first?",
+    "question_vi": "PM được báo lô hàng đầu tiên trong nhiều lô lớn từ nước ngoài sẽ bị trễ. Các lô này nằm trên critical path, và việc trễ sẽ làm lỡ một milestone. PM nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the project's lessons learned register and project management plan.",
+        "text_vi": "Cập nhật lessons learned register và project management plan của dự án.",
+        "why": "Sai: chưa xử lý vấn đề; sửa plan cần change request."
+      },
+      {
+        "key": "B",
+        "text": "Revise the project schedule and notify the stakeholders of the delay.",
+        "text_vi": "Điều chỉnh schedule dự án và thông báo cho stakeholders về việc chậm trễ.",
+        "why": "Sai: sửa schedule baseline cần qua change control; báo tin xấu mà chưa có phương án là bị động."
+      },
+      {
+        "key": "C",
+        "text": "Register the delay in the issue log and develop an immediate action plan.",
+        "text_vi": "Ghi việc chậm trễ vào issue log và lập kế hoạch hành động ngay.",
+        "why": "Đúng: Việc trễ đã được xác nhận, không còn là rủi ro. Trên critical path nên không có float; cần hành động ngay (ví dụ đổi thứ tự công việc, fast-track, crash, đổi phương thức vận chuyển). Các lô sau cũng có thể bị ảnh hưởng. ECO Process 15 – manage project issues. Issue log ghi vấn đề, người phụ trách, hạn xử lý. Nếu phương án làm thay đổi baseline thì mới đi qua change request. PM cùng team và bộ phận procurement/logistics; sau đó thông báo stakeholders kèm phương án."
+      },
+      {
+        "key": "D",
+        "text": "Identify the parties responsible for the delay to issue back charges for their portion.",
+        "text_vi": "Xác định các bên chịu trách nhiệm cho việc chậm trễ để đòi bồi hoàn phần của họ.",
+        "why": "Sai: đổ lỗi, không giúp dự án kịp tiến độ; claim theo hợp đồng là việc sau."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Quy trình chuẩn PMI: ECO Process 15 – manage project issues. Issue log ghi vấn đề, người phụ trách, hạn xử lý. Nếu phương án làm thay đổi baseline thì mới đi qua change request. Phạm vi: Integration – Direct and Manage Project Work (issue log); Schedule – Control Schedule. Bài học: Sự cố đã xảy ra trên critical path → issue log + action plan ngay; đổi baseline thì qua change request.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "risk-0027",
+    "domain": "risk",
+    "tags": [
+      "people",
+      "team"
+    ],
+    "question": "Project team A is launching a complex program in collaboration with project teams B, C, and D. What should be the priority for project team A's project manager during the early stages of the project?",
+    "question_vi": "Team dự án A triển khai một program phức tạp cùng các team dự án B, C và D. Ở giai đoạn đầu, ưu tiên của PM team A là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Host a team-building event with members from project teams A, B, C, and D.",
+        "text_vi": "Tổ chức sự kiện team-building với thành viên của các team A, B, C và D.",
+        "why": "Sai: có ích cho quan hệ nhưng không phải ưu tiên đầu và không làm lộ ra các phụ thuộc (Resource - Develop Team)."
+      },
+      {
+        "key": "B",
+        "text": "Include a metrics dashboard for project teams B, C, and D.",
+        "text_vi": "Đưa metrics dashboard cho các team B, C và D.",
+        "why": "Sai: PM team A không quản lý các team khác; dashboard chỉ có ý nghĩa sau khi đã thống nhất milestones và chỉ số (quá sớm)."
+      },
+      {
+        "key": "C",
+        "text": "Establish the same priorities as those of project teams B, C, and D.",
+        "text_vi": "Thiết lập cùng các ưu tiên với team B, C và D.",
+        "why": "Sai: mỗi team có mục tiêu riêng; cần thống nhất ở các điểm giao, không phải đồng nhất mọi ưu tiên."
+      },
+      {
+        "key": "D",
+        "text": "Ask project teams A, B, C, and D to identify critical dependencies, risks, and major milestones.",
+        "text_vi": "Yêu cầu các team A, B, C và D xác định các phụ thuộc quan trọng, rủi ro và milestone chính.",
+        "why": "Đúng: nhiều team cùng làm thì rủi ro lớn nhất là phụ thuộc chéo và lệch tiến độ; phải thấy các điểm giao nhau ngay từ đầu. Cả bốn team cùng tham gia, PM team A khởi xướng và điều phối."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Program management chú trọng interdependencies giữa các dự án và một roadmap chung; trong scaled agile (SAFe PI Planning) các team cùng lập program board với dependencies, risks (ROAM) và milestones; kết quả đưa vào schedule, risk register và kế hoạch truyền thông. Phạm vi: Integration (Develop Project Management Plan); Schedule (dependencies); Risk (Identify Risks); Stakeholder (collaboration). Bài học: nhiều team cùng một program, giai đoạn đầu thì cùng xác định dependencies, risks, milestones.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "risk-0028",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "An agile team created a risk register for a project. All initial risks were identified using stakeholder interviews, workshops, and information from the project charter. What should the project manager do to manage the risk register and the associated risks for the remaining project duration?",
+    "question_vi": "Một team agile đã tạo risk register cho dự án. Tất cả rủi ro ban đầu được nhận diện bằng phỏng vấn stakeholder, workshop và thông tin từ project charter. PM nên làm gì để quản lý risk register và các rủi ro liên quan trong suốt thời gian còn lại của dự án?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Assess and prioritize the risks during each sprint retrospective meeting.",
+        "text_vi": "Đánh giá và ưu tiên rủi ro trong mỗi sprint retrospective.",
+        "why": "Sai: retrospective tập trung vào cải tiến quy trình và cách làm việc của team, không phải nơi chính để quản lý rủi ro dự án; gắn cứng vào một buổi là quá hẹp."
+      },
+      {
+        "key": "B",
+        "text": "Include the risks as an agenda topic in daily scrum meetings.",
+        "text_vi": "Đưa rủi ro vào agenda của các buổi daily scrum.",
+        "why": "Sai: daily scrum 15 phút chỉ để đồng bộ tiến độ và nêu impediment, không phải để phân tích rủi ro."
+      },
+      {
+        "key": "C",
+        "text": "Update the risk register and review risks with the team on a regular basis.",
+        "text_vi": "Cập nhật risk register và review rủi ro với team thường xuyên.",
+        "why": "Đúng: rủi ro thay đổi theo thời gian (rủi ro mới xuất hiện, rủi ro cũ đóng lại) nên risk register là tài liệu sống, phải cập nhật. PM cùng team và risk owner review định kỳ, cả team cùng nhận diện rủi ro mới."
+      },
+      {
+        "key": "D",
+        "text": "Eliminate all project risks using iterative risk management.",
+        "text_vi": "Loại bỏ mọi rủi ro dự án bằng iterative risk management.",
+        "why": "Sai: không thể loại bỏ mọi rủi ro; một số được chấp nhận hoặc chuyển giao, mục tiêu là quản lý trong mức risk threshold."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Monitor Risks: theo dõi rủi ro đã nhận diện, nhận diện rủi ro mới, đánh giá hiệu quả risk response, cập nhật risk register; trong agile rủi ro được xem xét ở các nhịp thường xuyên (iteration planning, review, retrospective, backlog refinement), có thể dùng risk-adjusted backlog và risk burndown chart. Phạm vi: Risk (Monitor Risks, Identify Risks lặp lại). Bài học: risk register là tài liệu sống, cập nhật và review với team đều đặn suốt dự án.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "risk-0029",
+    "domain": "risk",
+    "tags": [
+      "agile",
+      "process"
+    ],
+    "question": "During a retrospective meeting, project team members complain that open issues that were not fixed during the iteration are impacting their velocity. What should the project manager do to improve productivity?",
+    "question_vi": "Trong buổi retrospective, các thành viên team phàn nàn rằng các vấn đề còn mở, chưa được xử lý trong iteration, đang ảnh hưởng tới velocity của họ. Project manager nên làm gì để cải thiện năng suất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ensure team members attend daily standup meetings to discuss the impediments.",
+        "text_vi": "Bảo đảm các thành viên team tham dự daily standup để thảo luận các impediment.",
+        "why": "Đúng: issue không được xử lý nghĩa là chưa được nêu kịp thời hoặc nêu mà không ai gỡ; daily standup là nơi mỗi người nói điều gì đang cản trở. Servant leader gỡ ngay sau buổi họp, không đợi cuối iteration. Cả team nêu impediment hằng ngày, PM/scrum master chịu trách nhiệm gỡ hoặc tìm người gỡ."
+      },
+      {
+        "key": "B",
+        "text": "Document the issues in the issue log and wait to solve them at another time.",
+        "text_vi": "Ghi các vấn đề vào issue log và chờ giải quyết vào lúc khác.",
+        "why": "Sai: ghi lại là đúng nhưng 'chờ giải quyết sau' chính là nguyên nhân velocity giảm."
+      },
+      {
+        "key": "C",
+        "text": "Extend the daily standup meetings to discuss the issues in more detail.",
+        "text_vi": "Kéo dài các buổi daily standup để thảo luận chi tiết hơn về các vấn đề.",
+        "why": "Sai: standup là timebox 15 phút; bàn chi tiết làm ở buổi riêng với đúng người, kéo dài làm mất thời gian của cả team."
+      },
+      {
+        "key": "D",
+        "text": "Escalate the issues to the project sponsor to get them solved immediately.",
+        "text_vi": "Escalate các vấn đề lên project sponsor để giải quyết ngay.",
+        "why": "Sai: nhảy cấp khi team và PM chưa tự xử lý; sponsor chỉ tham gia khi vượt quyền của PM."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "ECO Process 15 – quản lý issue của dự án; People 7 – gỡ impediment; Agile – daily standup, impediment removal. Bài học: impediment tồn đọng thì nêu mỗi ngày ở standup, servant leader gỡ ngay; standup không kéo dài.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "risk-0030",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A project manager is planning for a project team that will soon start work on a critical subsystem. There are two technical alternatives identified for the subsystem, but it is not clear if either alternative will perform satisfactorily. The project will be compromised if the performance of the critical subsystem falls short. What should the project manager do first?",
+    "question_vi": "Một project manager đang lập kế hoạch cho một project team sắp bắt đầu làm một hệ thống con quan trọng. Có hai phương án kỹ thuật được xác định cho hệ thống con, nhưng chưa rõ phương án nào sẽ vận hành thỏa đáng. Dự án sẽ bị ảnh hưởng nếu hiệu năng của hệ thống con quan trọng không đạt. Project manager nên làm gì trước tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Direct the team to assess and evaluate the alternatives for the subsystem.",
+        "text_vi": "Chỉ đạo team đánh giá và thẩm định các phương án cho hệ thống con.",
+        "why": "Đúng: đây là rủi ro (chưa xảy ra) có tác động lớn; chưa biết phương án nào khả thi nên cần dữ liệu trước: thử nghiệm, prototype, spike, phân tích kỹ thuật (alternatives analysis; Perform Risk Analysis, Plan Risk Responses). Team kỹ thuật và SME đánh giá, PM dùng kết quả cập nhật risk register và kế hoạch."
+      },
+      {
+        "key": "B",
+        "text": "Add subsystem performance to the issue log and assign an owner for that issue.",
+        "text_vi": "Thêm hiệu năng hệ thống con vào issue log và giao một owner cho issue đó.",
+        "why": "Sai: vấn đề chưa xảy ra nên là rủi ro, thuộc risk register, không phải issue log."
+      },
+      {
+        "key": "C",
+        "text": "Schedule work for the most promising alternative and add management reserve for the other alternative.",
+        "text_vi": "Lên lịch cho phương án hứa hẹn nhất và thêm management reserve cho phương án còn lại.",
+        "why": "Sai: chưa đánh giá thì chưa biết cái nào hứa hẹn; rủi ro đã nhận diện dùng contingency reserve, còn management reserve dành cho unknown-unknowns và PM không tự dùng."
+      },
+      {
+        "key": "D",
+        "text": "Advise stakeholders of the major risk to the project posed by the subsystem's performance.",
+        "text_vi": "Báo cho các stakeholder về rủi ro lớn đối với dự án do hiệu năng của hệ thống con.",
+        "why": "Sai: báo khi chưa phân tích, chưa có phương án, gây lo lắng mà không giảm rủi ro."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Risk – Analyze, Plan Risk Responses; Scope – alternatives analysis. Bài học: phương án kỹ thuật chưa chắc chắn thì đánh giá phương án trước (alternatives analysis, prototype), rồi mới quyết định và báo cáo.",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "risk-0031",
+    "domain": "risk",
+    "tags": [
+      "communication",
+      "process"
+    ],
+    "question": "A project manager is managing an upgrade from an older system to a new version. Halfway through the upgrade, the older system failed to upgrade and could not be restored. What should the project manager do to manage this situation?",
+    "question_vi": "PM đang quản lý việc nâng cấp từ hệ thống cũ lên phiên bản mới. Giữa chừng, hệ thống cũ nâng cấp thất bại và không thể khôi phục. PM nên xử lý thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Abandon the old system and tell the team to speed up work on other deliverables.",
+        "text_vi": "Bỏ hệ thống cũ và bảo nhóm đẩy nhanh các deliverable khác.",
+        "why": "Sai: bỏ qua vấn đề mà không đánh giá tác động (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Ask for more time to restore the old system while continuing with the project.",
+        "text_vi": "Xin thêm thời gian khôi phục hệ thống cũ trong khi tiếp tục dự án.",
+        "why": "Sai: xin thêm thời gian khi chưa biết tác động là vội vàng (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Assess the impacts of the failure and communicate them with relevant stakeholders.",
+        "text_vi": "Đánh giá tác động của sự cố và truyền đạt cho các stakeholder liên quan.",
+        "why": "Đúng: vấn đề đã xảy ra là issue; cần đánh giá tác động rồi thông báo stakeholder để cùng quyết định (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Tell the team to continue working as they are not responsible for the old system.",
+        "text_vi": "Bảo nhóm cứ tiếp tục vì họ không chịu trách nhiệm về hệ thống cũ.",
+        "why": "Sai: phớt lờ vấn đề ảnh hưởng đến dự án (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi issue xảy ra: đánh giá tác động, truyền thông với stakeholder liên quan, rồi quyết định hướng xử lý. (giải thích bổ sung)",
+    "source": "LMS Hall175 2026-10-24"
+  },
+  {
+    "id": "risk-0032",
+    "domain": "risk",
+    "tags": [
+      "business-environment",
+      "risk"
+    ],
+    "question": "A project manager is leading Project A, which is a project to update a customer’s database. The project manager is monitoring international business news and reads of pending legislation that would require companies to maintain a strict level of protection regarding customer personal data. This new level of protection is stricter than what Project A currently achieves. What should the project manager do in this scenario?",
+    "question_vi": "PM đang dẫn dắt Project A cập nhật cơ sở dữ liệu khách hàng. PM theo dõi tin tức kinh doanh quốc tế và đọc được rằng có một đạo luật đang chờ thông qua yêu cầu các công ty bảo vệ dữ liệu cá nhân khách hàng ở mức nghiêm ngặt hơn mức Project A hiện đạt. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meet with the customer to immediately update the level of customer data protection in the project contract.",
+        "text_vi": "Họp với khách hàng để cập nhật ngay mức bảo vệ dữ liệu khách hàng trong hợp đồng dự án.",
+        "why": "Sai: Luật mới chỉ đang chờ thông qua (chưa chắc xảy ra) nên chưa thể sửa hợp đồng ngay; thay đổi hợp đồng cũng phải qua quy trình kiểm soát thay đổi. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Bring this information to your organization’s legal department requesting that they renegotiate the customer’s contract.",
+        "text_vi": "Chuyển thông tin cho bộ phận pháp chế của tổ chức và yêu cầu họ thương lượng lại hợp đồng với khách hàng.",
+        "why": "Sai: Đề nghị đàm phán lại hợp đồng là quá sớm khi sự kiện chưa chắc chắn; trước hết PM phải ghi nhận và phân tích như một rủi ro. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Note this information in the project risk register and work with the customer and the sponsor to develop a mitigation plan.",
+        "text_vi": "Ghi nhận thông tin này vào risk register của dự án và làm việc với khách hàng và sponsor để xây dựng kế hoạch giảm thiểu.",
+        "why": "Đúng: Luật chưa được thông qua là sự kiện bất định, tức là rủi ro. PM ghi vào risk register và cùng khách hàng, sponsor lập phương án ứng phó. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Work with the organization’s legal department to update the contract to include protections against the pending legislation.",
+        "text_vi": "Làm việc với bộ phận pháp chế để cập nhật hợp đồng bao gồm các biện pháp bảo vệ theo đạo luật đang chờ thông qua.",
+        "why": "Sai: Cập nhật hợp đồng cho một đạo luật chưa có hiệu lực là phản ứng quá mức, bỏ qua bước quản lý rủi ro. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Quy tắc PMI: chưa xảy ra là rủi ro, đã xảy ra là issue. Thay đổi pháp lý đang chờ thông qua là một rủi ro bên ngoài (Business Environment: tuân thủ), nên ghi vào risk register và lập kế hoạch ứng phó cùng các bên liên quan chính, thay vì sửa hợp đồng ngay. Nếu luật được thông qua thì mới chuyển sang đánh giá tác động và change request. (giải thích bổ sung; file Chua_de cung cấp không chứa phần chữa cho bài này)",
+    "source": "LMS Test 2026-10-20"
+  },
+  {
+    "id": "risk-0033",
+    "domain": "risk",
+    "tags": [
+      "communication",
+      "process",
+      "risk"
+    ],
+    "question": "Midway through a project, a project manager learns that the project management planning application is failing to record updates to the project. What should the project manager do in this situation?",
+    "question_vi": "Giữa dự án, PM biết rằng ứng dụng lập kế hoạch dự án không ghi lại được các cập nhật của dự án. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Task a project team member to manually update the project plan from now on.",
+        "text_vi": "Giao một thành viên team cập nhật kế hoạch dự án thủ công từ nay về sau.",
+        "why": "Sai: Làm việc thủ công chiếm nguồn lực team và không khắc phục nguyên nhân; PM nên tự cập nhật kế hoạch ngay. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Inform the project management office (PMO) and have them resolve this issue.",
+        "text_vi": "Báo cho PMO và để họ giải quyết vấn đề.",
+        "why": "Sai: Đẩy trách nhiệm cho PMO khi chưa tự xử lý; kế hoạch dự án thuộc trách nhiệm PM. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Update the project plan to allow the project team to focus on the project deliverables.",
+        "text_vi": "Cập nhật kế hoạch dự án để team tập trung vào các deliverable của dự án.",
+        "why": "Đúng: PM tự cập nhật kế hoạch (trách nhiệm của mình) để team không bị phân tâm và công việc tiếp tục. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Record this issue in the issue register and work with the sponsor to implement a new project management application.",
+        "text_vi": "Ghi vấn đề vào issue register và làm việc với sponsor để triển khai ứng dụng quản lý dự án mới.",
+        "why": "Sai: Đổi cả ứng dụng là quá mức cần thiết cho một sự cố công cụ. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "PM chịu trách nhiệm duy trì kế hoạch dự án. Lỗi công cụ không được làm gián đoạn công việc của team, nên PM trực tiếp cập nhật kế hoạch để team tập trung vào deliverable; các bước như báo PMO hay đổi công cụ là hành động lớn hơn mức cần thiết. (Ghi chú: các đáp án mang tính quản trị khác có thể hợp lý về sau nhưng không phải việc phải làm ngay.) (giải thích bổ sung; file Chua_de cung cấp không chứa phần chữa cho bài này)",
+    "source": "LMS Test 2026-10-20"
+  },
+  {
+    "id": "risk-0034",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A complex project is in the planning phase. The sponsor assigns a newly certified project manager to the project. Upon review of the project charter, the project manager uncovers several factors that could impact the project in unpredictable ways. What should the project manager do?",
+    "question_vi": "Một dự án phức tạp đang ở giai đoạn lập kế hoạch. Sponsor giao dự án cho một PM mới được cấp chứng chỉ. Khi xem project charter, PM phát hiện nhiều yếu tố có thể tác động đến dự án theo cách khó đoán. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the project plan with details about schedule and budget forecasts.",
+        "text_vi": "Cập nhật kế hoạch dự án với chi tiết dự báo tiến độ và ngân sách.",
+        "why": "Sai: Dự báo không xử lý các yếu tố bất định. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Inform the project sponsor about the possible impacts these factors may have on the project.",
+        "text_vi": "Thông báo cho sponsor về các tác động có thể có.",
+        "why": "Sai: Chỉ thông báo, chưa có hành động quản lý rủi ro; PM cần tự lập kế hoạch. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Develop a risk management plan with details about the various factors.",
+        "text_vi": "Xây dựng risk management plan với chi tiết về các yếu tố.",
+        "why": "Đúng: Yếu tố bất định ở giai đoạn lập kế hoạch là rủi ro, nên lập risk management plan. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Extend the issue log to include a what-if scenario analysis.",
+        "text_vi": "Mở rộng issue log để thêm phân tích what-if.",
+        "why": "Sai: Issue log dành cho vấn đề đã xảy ra, không phải yếu tố chưa xảy ra. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Quy tắc PMI: chưa xảy ra là rủi ro; ở giai đoạn planning thì lập risk management plan. Issue log chỉ cho vấn đề đã xảy ra. (giải thích bổ sung; file Chua_de cung cấp không chứa phần chữa cho bài này)",
+    "source": "LMS Test 2026-10-20"
+  },
+  {
+    "id": "risk-0035",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A project manager identifies a risk during the implementation phase of a project which was not anticipated during planning. How would facilitating a brainstorming session allow the project manager to mitigate the risk while keeping the project on schedule?",
+    "question_vi": "PM xác định một rủi ro trong giai đoạn triển khai mà lúc lập kế hoạch chưa dự đoán được. Việc điều phối một buổi brainstorming giúp PM giảm thiểu rủi ro mà vẫn giữ đúng tiến độ như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Brainstorming would enable the project manager to apply qualitative data analysis techniques.",
+        "text_vi": "Brainstorming cho phép PM áp dụng kỹ thuật phân tích dữ liệu định tính.",
+        "why": "Sai: Brainstorming là kỹ thuật thu thập ý tưởng, không phải phân tích định tính. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Brainstorming with the project team can identify multiple ideas in a short amount of time.",
+        "text_vi": "Brainstorming với team có thể đưa ra nhiều ý tưởng trong thời gian ngắn.",
+        "why": "Đúng: Ưu điểm của brainstorming là nhiều ý tưởng nhanh, phù hợp khi cần giữ tiến độ. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Brainstorming with project stakeholders can result in new assumptions regarding risk tolerance.",
+        "text_vi": "Brainstorming với stakeholder có thể tạo giả định mới về mức chịu rủi ro.",
+        "why": "Sai: Không liên quan đến mục tiêu giảm thiểu rủi ro nhanh. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Brainstorming ways to add funding can help mitigate the risk and compress the schedule.",
+        "text_vi": "Brainstorming cách bổ sung kinh phí giúp giảm rủi ro và nén tiến độ.",
+        "why": "Sai: Thêm kinh phí không phải chức năng của brainstorming. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Brainstorming với team là cách nhanh để tạo nhiều ý tưởng ứng phó rủi ro trong thời gian ngắn, phù hợp để giữ tiến độ (Process 3: Plan Risk Responses). (giải thích bổ sung; file Chua_de cung cấp không chứa phần chữa cho bài này)",
+    "source": "LMS Test 2026-10-20"
+  },
+  {
+    "id": "risk-0036",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "quality"
+    ],
+    "question": "After completing a project, the team meets to conduct a lessons learned session. During this meeting, the team sees that all deliverables were completed to the defined parameters. However, during the testing, there were a large number of errors identified. What should the project manager have done in this situation?",
+    "question_vi": "Trong buổi lessons learned cuối dự án, team thấy mọi deliverable đều đạt thông số, nhưng lúc kiểm thử phát hiện rất nhiều lỗi. Lẽ ra PM đã phải làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Set up a meeting with the testing team to get more information about the testing methods to be used.",
+        "text_vi": "Họp với team kiểm thử để biết thêm về các phương pháp kiểm thử sẽ dùng.",
+        "why": "Sai: hỏi phương pháp kiểm thử không giúp dự báo hay giảm số lỗi (thuộc Control Quality)."
+      },
+      {
+        "key": "B",
+        "text": "Evaluated when the mitigation strategy will be implemented to prepare for future projects.",
+        "text_vi": "Đánh giá khi nào chiến lược giảm thiểu sẽ được thực hiện để chuẩn bị cho các dự án sau.",
+        "why": "Sai: chuẩn bị cho dự án sau không trả lời việc dự án này lẽ ra phải làm; cũng chưa có chiến lược nào để đánh giá (thuộc Plan Risk Responses)."
+      },
+      {
+        "key": "C",
+        "text": "Conducted a Monte Carlo analysis which will determine potential outcomes and responses.",
+        "text_vi": "Thực hiện phân tích Monte Carlo để xác định các kết quả và phương án ứng phó có thể có.",
+        "why": "Đúng: số lỗi lớn là kết quả không được dự báo; Monte Carlo là kỹ thuật của Perform Quantitative Risk Analysis, mô phỏng nhiều kịch bản để biết dải kết quả và chuẩn bị ứng phó. Đề hỏi việc lẽ ra làm trong planning."
+      },
+      {
+        "key": "D",
+        "text": "Planned for these errors in the risk register as something to look for in future projects.",
+        "text_vi": "Lên kế hoạch cho các lỗi này trong risk register như điều cần để ý ở các dự án sau.",
+        "why": "Sai: hướng về dự án sau, và risk register của dự án này không dùng cho dự án khác (đó là việc của lessons learned repository)."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Quy trình PMI: Monte Carlo thuộc Perform Quantitative Risk Analysis (simulation), giúp thấy trước các kết quả có thể xảy ra và chuẩn bị ứng phó. Bài học: câu 'should have done' thì chọn việc phân tích, phòng ngừa trong chính dự án đó; đáp án 'cho dự án sau' thường sai. Lưu ý: đáp án này gây tranh cãi vì Monte Carlo thường dùng cho tiến độ và chi phí hơn là số lỗi, nhưng C là đáp án duy nhất nói đến phân tích trước và chuẩn bị ứng phó. Phạm vi: ECO Process 3, PMBOK 6 Perform Quantitative Risk Analysis.",
+    "source": "LMS Test 2026-10-22 (De_goc + Chua_de)"
+  },
+  {
+    "id": "risk-0037",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "During a high-risk project, several risks have been materialized and responses have been implemented, However, the project still appears to be in trouble. The project manager is concerned that the risk management rules are not being carried out as specified. What should the project manager do to identify the weaknesses of the risk management process?",
+    "question_vi": "Nhiều rủi ro đã xảy ra và đã ứng phó, nhưng dự án vẫn gặp khó. PM nghi quy tắc quản lý rủi ro không được làm đúng. Làm gì để tìm điểm yếu của quy trình quản lý rủi ro?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Transfer the risks.",
+        "text_vi": "Chuyển giao các rủi ro.",
+        "why": "Sai: là chiến lược ứng phó cho từng rủi ro, không đánh giá được quy trình."
+      },
+      {
+        "key": "B",
+        "text": "Update the risk register.",
+        "text_vi": "Cập nhật risk register.",
+        "why": "Sai: cập nhật sổ không tìm ra quy tắc nào đang bị làm sai."
+      },
+      {
+        "key": "C",
+        "text": "Request a risk audit.",
+        "text_vi": "Yêu cầu một cuộc risk audit.",
+        "why": "Đúng: vấn đề nằm ở cả quy trình; risk audit (Monitor Risks) đánh giá hiệu quả quy trình quản lý rủi ro và việc tuân thủ risk management plan; thường do bên độc lập (PMO, bộ phận rủi ro) thực hiện nên PM yêu cầu audit."
+      },
+      {
+        "key": "D",
+        "text": "Analyze the risks.",
+        "text_vi": "Phân tích các rủi ro.",
+        "why": "Sai: phân tích từng rủi ro (định tính, định lượng), không phải kiểm tra quy trình."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Quy trình PMI: kiểm tra quy trình quản lý rủi ro và mức tuân thủ risk management plan thì dùng risk audit (Monitor Risks). Bài học: kiểm tra quy trình rủi ro thì risk audit; kiểm tra quy trình chất lượng thì quality audit. Phạm vi: ECO Process 3, PMBOK 6 Monitor Risks.",
+    "source": "LMS Test 2026-10-22 (De_goc + Chua_de)"
+  },
+  {
+    "id": "risk-0038",
+    "domain": "risk",
+    "tags": [
+      "agile",
+      "people",
+      "process"
+    ],
+    "question": "A project manager is part of a project that has a scrum team. The team members are unfamiliar with the distinction between risks and issues and prefer to use the concept of impediments. For which of the following would the team be unable to apply the concept of impediments?",
+    "question_vi": "Team scrum không phân biệt rủi ro và issue, chỉ dùng khái niệm impediment. Tình huống nào team không thể coi là impediment?",
+    "options": [
+      {
+        "key": "A",
+        "text": "One of the junior members of the team cannot work at full capacity for a week.",
+        "text_vi": "Một thành viên junior của team không thể làm việc hết công suất trong một tuần.",
+        "why": "Sai: đây LÀ impediment; thiếu năng lực làm việc, cản trực tiếp tiến độ sprint."
+      },
+      {
+        "key": "B",
+        "text": "One of the competitors announced the imminent release of a new version of their product.",
+        "text_vi": "Một đối thủ cạnh tranh thông báo sắp phát hành phiên bản mới của sản phẩm.",
+        "why": "Đúng: đối thủ ra sản phẩm mới không cản team làm việc; đây là rủi ro thị trường (Business Environment), xử lý như rủi ro cùng product owner."
+      },
+      {
+        "key": "C",
+        "text": "The administration of the building announced that for the next couple of weeks there will be maintenance work on the air conditioning system.",
+        "text_vi": "Ban quản lý tòa nhà thông báo vài tuần tới sẽ bảo trì hệ thống điều hòa.",
+        "why": "Sai: đây LÀ impediment; môi trường làm việc bị ảnh hưởng, Scrum Master có thể xử lý (đổi phòng, làm từ xa)."
+      },
+      {
+        "key": "D",
+        "text": "The project manager is on leave and scrum master has to take a lead for distinguishing risk from issues.",
+        "text_vi": "PM nghỉ phép và scrum master phải dẫn dắt việc phân biệt rủi ro và issue.",
+        "why": "Sai: đây LÀ impediment; vai trò bị trống ảnh hưởng việc của team."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Impediment là trở ngại cụ thể đang hoặc sắp cản team làm việc; sự kiện thị trường, đối thủ là rủi ro. Câu có 'unable/NOT/EXCEPT' thì tìm đáp án khác loại với ba đáp án còn lại. Câu 21 trong đề trùng hoàn toàn câu này nên chỉ chuyển một lần. Phạm vi: ECO People 7, Process 3, Agile Practice Guide.",
+    "source": "LMS Test 2026-10-22 (De_goc + Chua_de)"
+  },
+  {
+    "id": "risk-0039",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A project manager is struggling to keep a technical system implementation on track after the loss of a key team member two months ago. The project has missed multiple milestones and is now in critical status. What should the project manager have done to prevent this situation?",
+    "question_vi": "PM đang chật vật giữ tiến độ dự án triển khai hệ thống kỹ thuật sau khi mất một thành viên chủ chốt từ hai tháng trước. Dự án đã trễ nhiều milestone và đang ở tình trạng nghiêm trọng. Lẽ ra PM phải làm gì để ngăn tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Replaced the key member with a more experienced one.",
+        "text_vi": "Thay thành viên chủ chốt bằng một người nhiều kinh nghiệm hơn.",
+        "why": "Sai: đây là phản ứng sau khi đã mất người, không phải phòng ngừa; tìm người phù hợp cũng mất thời gian."
+      },
+      {
+        "key": "B",
+        "text": "Reassigned the key member's tasks to other team members.",
+        "text_vi": "Giao lại các việc của thành viên chủ chốt cho các thành viên khác.",
+        "why": "Sai: cũng là xử lý sau sự cố; nếu chưa cross-train thì người khác chưa đủ kiến thức để nhận việc ngay."
+      },
+      {
+        "key": "C",
+        "text": "Motivated the team to meet all milestones and deadlines.",
+        "text_vi": "Động viên team đạt mọi milestone và deadline.",
+        "why": "Sai: động viên không bù được kiến thức và năng lực đã mất, không chạm tới nguyên nhân."
+      },
+      {
+        "key": "D",
+        "text": "Identified the risks early and developed a mitigation plan.",
+        "text_vi": "Nhận diện rủi ro sớm và lập kế hoạch giảm thiểu.",
+        "why": "Đúng: mất người chủ chốt là rủi ro có thể lường trước (key person risk); dự án khủng hoảng vì không có phương án dự phòng. Đề hỏi về phòng ngừa nên đáp án phải là việc làm trước khi sự cố xảy ra: Identify Risks, Perform Qualitative Risk Analysis, Plan Risk Responses (mitigate: cross-train, knowledge transfer, tài liệu hóa, chỉ định người backup)."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Câu should have done to prevent thì chọn hành động lập kế hoạch trước (nhận diện rủi ro, lập kế hoạch ứng phó), không chọn hành động khắc phục sau sự cố. Rủi ro được ghi vào risk register kèm risk owner và trigger. Phạm vi: Risk Management - Identify Risks, Plan Risk Responses (mitigate).",
+    "source": "LMS Quiz 2026-11-03"
+  },
+  {
+    "id": "risk-0040",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A project team implements a change that was approved by the change control board (CCB). The change was intended to minimize a risk but it had the opposite effect. What should the project manager have done to avoid this outcome?",
+    "question_vi": "Team triển khai một thay đổi đã được CCB duyệt. Thay đổi này nhằm giảm một rủi ro nhưng lại cho kết quả ngược lại. Lẽ ra PM nên làm gì để tránh kết quả này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Confirmed the effectiveness of the risk response and monitored progress.",
+        "text_vi": "Xác nhận hiệu quả của risk response và theo dõi tiến triển.",
+        "why": "Đúng: rủi ro đã có response, change đã được duyệt và làm; chỗ hỏng là sau khi làm không ai kiểm tra response có tác dụng hay không nên tác dụng ngược chỉ lộ ra khi đã muộn. Monitor Risks: theo dõi việc thực hiện risk response, đánh giá hiệu quả, theo dõi residual và secondary risk, điều chỉnh sớm hoặc dùng fallback plan."
+      },
+      {
+        "key": "B",
+        "text": "Updated the assumption log with details concerning the risk.",
+        "text_vi": "Cập nhật assumption log với chi tiết liên quan đến rủi ro.",
+        "why": "Sai: assumption log ghi giả định và ràng buộc; cập nhật nó không giúp phát hiện response đang gây tác dụng ngược."
+      },
+      {
+        "key": "C",
+        "text": "Performed a risk analysis to quantify project risk exposure.",
+        "text_vi": "Thực hiện phân tích rủi ro để định lượng mức độ phơi nhiễm rủi ro của dự án.",
+        "why": "Sai: Perform Quantitative Risk Analysis thuộc giai đoạn phân tích, trước khi lập response; rủi ro này đã có response, vấn đề là không theo dõi sau khi triển khai."
+      },
+      {
+        "key": "D",
+        "text": "Developed a probability and impact matrix to determine the risk's priority level.",
+        "text_vi": "Lập probability and impact matrix để xác định mức độ ưu tiên của rủi ro.",
+        "why": "Sai: là công cụ của Perform Qualitative Risk Analysis để xếp hạng rủi ro; xếp hạng đúng vẫn không ngăn được response gây tác dụng ngược."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Bài học: response đã triển khai thì phải theo dõi hiệu quả (Monitor Risks); câu should have done sau bước thực thi thì tìm bước kiểm tra, đừng quay lại bước phân tích. Phạm vi: Risk Management - Implement Risk Responses, Monitor Risks.",
+    "source": "LMS Quiz 2026-11-03"
+  },
+  {
+    "id": "risk-0041",
+    "domain": "risk",
+    "tags": [
+      "people",
+      "process",
+      "stakeholders"
+    ],
+    "question": "During project initiation, the project manager learns that a key stakeholder will leave the project for a month to consult on another strategic project. What should the project manager do first?",
+    "question_vi": "Đang khởi tạo dự án, PM biết một stakeholder chủ chốt sẽ rời dự án một tháng để tư vấn cho dự án chiến lược khác. Việc đầu tiên là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the issue log and notify the other stakeholders.",
+        "text_vi": "Cập nhật issue log và thông báo cho các stakeholder khác.",
+        "why": "Đúng: việc vắng mặt đã được xác nhận (\"will leave\"), không còn bất định nên đây là issue. Issue → ghi vào issue log để theo dõi và gán người xử lý, đồng thời báo các stakeholder bị ảnh hưởng; sau đó mới tìm cách xử lý."
+      },
+      {
+        "key": "B",
+        "text": "Ask the functional manager to provide a replacement while the stakeholder is unavailable.",
+        "text_vi": "Yêu cầu functional manager cung cấp người thay thế trong thời gian stakeholder vắng mặt.",
+        "why": "Sai: có thể là bước sau; chưa ghi nhận và đánh giá issue đã xin người. Stakeholder cũng chưa chắc thuộc functional manager (Acquire Resources)."
+      },
+      {
+        "key": "C",
+        "text": "Interview the stakeholder to gather relevant information and expert judgment.",
+        "text_vi": "Phỏng vấn stakeholder để thu thập thông tin liên quan và expert judgment.",
+        "why": "Sai: hợp lý nhưng là một cách xử lý, chưa phải bước đầu (Data gathering)."
+      },
+      {
+        "key": "D",
+        "text": "Update the risk management plan to include the impact of the stakeholder's absence.",
+        "text_vi": "Cập nhật risk management plan để đưa vào tác động của việc stakeholder vắng mặt.",
+        "why": "Sai: hai lỗi: đây là issue chứ không phải rủi ro, và risk management plan mô tả cách quản lý rủi ro, không ghi từng rủi ro (Plan Risk Management)."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Phân biệt rủi ro và issue: \"will / has\" là đã chắc → issue log; \"might / could\" là rủi ro → risk register. Phạm vi: ECO Process 15, Process 3; PMBOK 6: issue log, Manage Communications. Bài học: sự việc đã chắc chắn là issue, ghi issue log trước.",
+    "source": "LMS QuizPMA 2026-10-23"
+  },
+  {
+    "id": "risk-0042",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A project manager is leading a complex system improvement project. During the integration phase, an upgrade to one component causes an outage on an existing critical component that is currently in use by all departments to access inventory data. What should the project manager do first?",
+    "question_vi": "Nâng cấp một thành phần làm sập một thành phần quan trọng mà mọi phòng ban đang dùng để truy cập dữ liệu kho. Việc đầu tiên là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Consult the operations plan to determine the best way to resolve the issue.",
+        "text_vi": "Tham khảo kế hoạch vận hành để xác định cách tốt nhất giải quyết sự cố.",
+        "why": "Sai: kế hoạch vận hành thuộc phòng vận hành, không phải công cụ của dự án để xử lý rủi ro tích hợp (Operations)."
+      },
+      {
+        "key": "B",
+        "text": "Follow the communications management plan to notify the stakeholders of the issue.",
+        "text_vi": "Làm theo communications management plan để thông báo cho stakeholder về sự cố.",
+        "why": "Sai: cần thông báo nhưng đề hỏi \"first\" để xử lý; chỉ báo tin thì hệ thống vẫn sập (Manage Communications)."
+      },
+      {
+        "key": "C",
+        "text": "Update the issue log with details about a final solution for the issue.",
+        "text_vi": "Cập nhật issue log với chi tiết về giải pháp cuối cùng cho sự cố.",
+        "why": "Sai: chưa có giải pháp cuối để ghi (Issue log)."
+      },
+      {
+        "key": "D",
+        "text": "Review the strategy documented in the risk management plan to manage the issue.",
+        "text_vi": "Xem lại chiến lược được ghi trong risk management plan để xử lý sự cố.",
+        "why": "Đúng: sự cố tích hợp là rủi ro đã biết của dự án nâng cấp hệ thống, giờ đã xảy ra; thực hiện chiến lược đã ghi (contingency plan, rollback) trước khi làm việc khác."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Rủi ro đã lên kế hoạch xảy ra → dùng chiến lược ứng phó đã lập. Đáp án gây tranh cãi: đúng thuật ngữ thì chiến lược ứng phó cụ thể nằm ở risk register, còn risk management plan mô tả cách quản lý; đề vẫn chọn D vì là đáp án duy nhất nói \"xem chiến lược đã lập trước\". Phạm vi: ECO Process 15, Process 3; PMBOK 6: Implement Risk Responses. Bài học: sự cố đã lường trước xảy ra → dùng chiến lược ứng phó đã lập (contingency / rollback) trước.",
+    "source": "LMS QuizPMA 2026-10-23"
+  },
+  {
+    "id": "risk-0043",
+    "domain": "risk",
+    "tags": [
+      "business-environment",
+      "process",
+      "risk"
+    ],
+    "question": "A new project is initiated to develop several new financial products and services for a company with offices in several countries. The project manager has researched the regulations for each of the countries. Based on the research, the project manager is concerned that some new products and services do not offer enough protection for the consumer. What should the project manager do first?",
+    "question_vi": "Sau khi nghiên cứu quy định các nước, PM lo một số sản phẩm tài chính mới chưa đủ bảo vệ người tiêu dùng. Việc đầu tiên là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Identify all of the project risks.",
+        "text_vi": "Nhận diện tất cả các rủi ro của dự án.",
+        "why": "Đúng: thứ tự PMI: Identify Risks → Qualitative → Quantitative → Plan Responses → Implement → Monitor. Dự án mới và mới có mối lo (\"concerned\") nên bắt đầu từ nhận diện."
+      },
+      {
+        "key": "B",
+        "text": "Quantify the project risks in the risk register.",
+        "text_vi": "Định lượng các rủi ro dự án trong risk register.",
+        "why": "Sai: phân tích định lượng là bước sau nhận diện (Quantitative Risk Analysis)."
+      },
+      {
+        "key": "C",
+        "text": "Develop a risk response strategy.",
+        "text_vi": "Xây dựng chiến lược ứng phó rủi ro.",
+        "why": "Sai: chưa nhận diện, chưa phân tích đã ứng phó (Plan Risk Responses)."
+      },
+      {
+        "key": "D",
+        "text": "Perform scheduled risk audits.",
+        "text_vi": "Thực hiện các cuộc risk audit theo lịch.",
+        "why": "Sai: audit thuộc giám sát, bước cuối (Monitor Risks)."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Các đáp án là các bước của quy trình rủi ro + \"first\" → chọn bước đầu tiên chưa làm: Identify Risks. Phạm vi: ECO Business Environment 1, Process 3; PMBOK 6: Identify Risks. Lưu ý nguồn: câu hỏi trong file bị lặp hai lần câu cuối \"What should the project manager do first?\", đã bỏ một lần.",
+    "source": "LMS QuizPMA 2026-10-23"
+  },
+  {
+    "id": "risk-0044",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A project manager is assigned to a project that has completed the planning phase. The project sponsor is confident that the project management plan has allowed for sufficient budget and scheduled time. The project manager believes that unforeseen events could affect the ability to complete the project successfully. What should the project manager do?",
+    "question_vi": "Dự án đã lập kế hoạch xong. Sponsor tin ngân sách và thời gian đủ. PM cho rằng các sự kiện bất ngờ có thể ảnh hưởng tới thành công. PM nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Identify and evaluate potential risks and develop a risk action plan.",
+        "text_vi": "Nhận diện và đánh giá các rủi ro tiềm ẩn và lập kế hoạch hành động rủi ro.",
+        "why": "Đúng: \"could affect\" là sự kiện chưa xảy ra nên là rủi ro; niềm tin của sponsor không thay cho phân tích. Quy trình: Identify Risks → Qualitative/Quantitative Analysis → Plan Risk Responses, ghi vào risk register; rủi ro được xem xét suốt dự án."
+      },
+      {
+        "key": "B",
+        "text": "Meet with the project sponsor to request additional funding to mitigate potential risks.",
+        "text_vi": "Họp với sponsor để xin thêm vốn nhằm giảm thiểu các rủi ro tiềm ẩn.",
+        "why": "Sai: chưa phân tích thì chưa biết rủi ro nào, mức độ ra sao, cần bao nhiêu; xin tiền khi chưa có căn cứ sẽ thiếu thuyết phục (contingency reserve chỉ tính được sau phân tích)."
+      },
+      {
+        "key": "C",
+        "text": "Discuss the risk potential with the functional manager and identify resources that could ensure project success.",
+        "text_vi": "Thảo luận khả năng rủi ro với functional manager và xác định các nguồn lực có thể đảm bảo thành công.",
+        "why": "Sai: nhảy sang giải pháp nguồn lực trước khi biết rủi ro là gì; functional manager cũng không quyết định cách quản lý rủi ro dự án (sai bước, sai người)."
+      },
+      {
+        "key": "D",
+        "text": "Document potential constraints and limitations in the risk management plan.",
+        "text_vi": "Ghi lại các ràng buộc và giới hạn tiềm ẩn trong risk management plan.",
+        "why": "Sai: risk management plan mô tả cách quản lý rủi ro (phương pháp, vai trò, ngân sách, thang đo), không liệt kê rủi ro; ràng buộc ghi ở assumption log."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "\"Could affect\" = rủi ro chưa xảy ra → Identify → Analyze → Plan responses. Không xin tiền khi chưa phân tích. Phạm vi: Risk Management - Identify Risks, Analyze, Plan Risk Responses (ECO Process 3).",
+    "source": "LMS QuizPMA 2026-10-23"
+  },
+  {
+    "id": "risk-0045",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A project manager and the project team identified risks, performed a qualitative risk analysis, and prepared a risk response plan. However, delays in the response to risk events are affecting the project schedule. How would assigning risk owners to the risk responses help avoid these delays?",
+    "question_vi": "Đã nhận diện, phân tích định tính và lập kế hoạch ứng phó, nhưng khi rủi ro xảy ra thì phản ứng chậm, làm trễ lịch. Giao risk owner giúp tránh chậm trễ thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Risk owners work with the project sponsor to ensure the risk response plan will be effective.",
+        "text_vi": "Risk owner làm việc với sponsor để đảm bảo kế hoạch ứng phó rủi ro hiệu quả.",
+        "why": "Sai: không giải quyết việc phản ứng chậm; đánh giá hiệu quả ứng phó thuộc Monitor Risks và risk audit (Monitor Risks)."
+      },
+      {
+        "key": "B",
+        "text": "Risk owners identify likely constraints and assumptions before the risk events occur.",
+        "text_vi": "Risk owner nhận diện các ràng buộc và giả định có khả năng xảy ra trước khi sự kiện rủi ro xảy ra.",
+        "why": "Sai: đó là việc của bước Identify Risks (phân tích giả định); rủi ro đã nhận diện xong, vấn đề nằm ở khâu thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Risk owners are responsible for implementing the appropriate risk response strategy.",
+        "text_vi": "Risk owner chịu trách nhiệm thực hiện chiến lược ứng phó rủi ro phù hợp.",
+        "why": "Đúng: kế hoạch đã có nhưng không ai được giao hành động nên mọi người chờ nhau. Trong Plan Risk Responses mỗi rủi ro được giao một risk owner, theo dõi trigger và thực hiện ứng phó ngay khi rủi ro xảy ra (Implement Risk Responses)."
+      },
+      {
+        "key": "D",
+        "text": "The risk report assigns management of delays in the project schedule to the appropriate risk owner.",
+        "text_vi": "Risk report giao việc quản lý các chậm trễ của tiến độ dự án cho risk owner phù hợp.",
+        "why": "Sai: risk report là báo cáo tổng hợp, không dùng để giao việc; risk owner được giao theo từng rủi ro, ghi trong risk register."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Risk owner = người thực hiện ứng phó cho từng rủi ro, tên ghi trong risk register. Phạm vi: Risk Management - Plan Risk Responses, Implement Risk Responses (ECO Process 3). Bài học: có một người chịu trách nhiệm rõ ràng thì không ai phải chờ.",
+    "source": "LMS QuizPMA 2026-10-23"
+  },
+  {
+    "id": "risk-0046",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "In the planning stage of an upgrade project, a project manager benchmarked other recent projects that use the same technology. The project manager discovered that longer-than-planned outages occurred in most cases due to frequent maintenance activities. What will be the project manager's next step?",
+    "question_vi": "Trong giai đoạn lập kế hoạch của một dự án nâng cấp, project manager đã benchmark các dự án gần đây dùng cùng công nghệ. Project manager phát hiện thời gian ngừng hoạt động dài hơn kế hoạch xảy ra ở hầu hết các trường hợp do các hoạt động bảo trì thường xuyên. Bước tiếp theo của project manager sẽ là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Benchmark projects using other technologies to establish a more objective baseline.",
+        "text_vi": "Benchmark các dự án dùng công nghệ khác để thiết lập baseline khách quan hơn.",
+        "why": "Sai: Benchmark thêm là tiếp tục thu thập dữ liệu trong khi đã có thông tin đủ để hành động. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Compare other similar technologies and recommend the implementation of another technology.",
+        "text_vi": "So sánh các công nghệ tương tự khác và đề xuất triển khai công nghệ khác.",
+        "why": "Sai: Đề xuất đổi công nghệ là bước nhảy quá xa, chưa đánh giá rủi ro. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Create a risk item in the risk register and incorporate the thresholds according to the benchmarks.",
+        "text_vi": "Tạo một mục rủi ro trong risk register và đưa các ngưỡng (threshold) theo benchmark vào.",
+        "why": "Đúng: Phát hiện từ benchmark là thông tin về rủi ro; ghi vào risk register với ngưỡng theo benchmark để quản lý chủ động. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Discuss the probable downtime with the sponsor and obtain approval for outages.",
+        "text_vi": "Thảo luận thời gian ngừng hoạt động có thể xảy ra với sponsor và xin phê duyệt cho việc ngừng hoạt động.",
+        "why": "Sai: Xin sponsor chấp thuận ngừng hoạt động khi chưa phân tích và ghi nhận rủi ro là sớm. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Thông tin từ benchmark/lessons learned chỉ ra khả năng xảy ra sự kiện bất lợi thì ghi nhận thành rủi ro trong risk register (Identify Risks) rồi mới lên kế hoạch ứng phó và báo cáo. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "risk-0047",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk",
+      "agile"
+    ],
+    "question": "A risk was identified at the beginning of an agile project and a mitigation plan was established. The risk event occurs but the impact is much higher than anticipated and the originally planned response will be ineffective. The project team developed a more effective response, but it is drastically different from the original mitigation plan and must be implemented as soon as possible. What should the project manager do?",
+    "question_vi": "Một rủi ro được xác định ở đầu một dự án agile và một kế hoạch giảm thiểu đã được thiết lập. Sự kiện rủi ro xảy ra nhưng tác động cao hơn nhiều so với dự kiến và phản ứng ban đầu sẽ không hiệu quả. Project team đã phát triển một phản ứng hiệu quả hơn, nhưng khác hẳn kế hoạch giảm thiểu ban đầu và phải được thực hiện càng sớm càng tốt. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Implement only the initial response as outlined in the risk management plan.",
+        "text_vi": "Chỉ thực hiện phản ứng ban đầu như trong risk management plan.",
+        "why": "Sai: Phản ứng ban đầu đã được xác định là không hiệu quả nên không nên làm. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Update the risk management plan and implement the newly created response.",
+        "text_vi": "Cập nhật risk management plan và thực hiện phản ứng mới được tạo ra.",
+        "why": "Đúng: Cập nhật kế hoạch để phản ánh phản ứng mới rồi thực hiện ngay, vừa minh bạch vừa kịp thời. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Defer risk response until the next progress meeting to inform stakeholders.",
+        "text_vi": "Hoãn phản ứng rủi ro đến cuộc họp tiến độ tiếp theo để thông báo cho stakeholder.",
+        "why": "Sai: Trì hoãn trong khi cần thực hiện càng sớm càng tốt làm tăng thiệt hại. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Implement a contingency response and inform the stakeholders afterward.",
+        "text_vi": "Thực hiện contingency response và thông báo cho stakeholder sau.",
+        "why": "Sai: Contingency response đã lên kế hoạch có thể cũng không hiệu quả, và làm trước thông báo sau thiếu quản trị. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi phản ứng rủi ro thay đổi, ghi nhận bằng cách cập nhật kế hoạch/tài liệu rủi ro rồi triển khai ngay (Implement Risk Responses); agile cho phép thích ứng nhanh nhưng vẫn phải minh bạch. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "risk-0048",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "During the execution phase of a project, a project team identifies a previously unforeseen risk that could delay the project for several months. What should the project manager do first?",
+    "question_vi": "Trong giai đoạn thực hiện của một dự án, project team xác định một rủi ro chưa lường trước có thể làm trễ dự án vài tháng. Project manager nên làm gì đầu tiên?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the risk register.",
+        "text_vi": "Cập nhật risk register.",
+        "why": "Đúng: Rủi ro mới xác định phải được ghi nhận trước tiên vào risk register, làm đầu vào cho các bước phân tích tiếp theo. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Perform qualitative risk analysis.",
+        "text_vi": "Thực hiện phân tích rủi ro định tính.",
+        "why": "Sai: Phân tích định tính cần rủi ro đã được ghi nhận, nên là bước sau. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Update the project sponsors.",
+        "text_vi": "Cập nhật cho các project sponsor.",
+        "why": "Sai: Báo sponsor khi chưa ghi nhận và phân tích là quá sớm. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Plan for additional budget.",
+        "text_vi": "Lập kế hoạch cho ngân sách bổ sung.",
+        "why": "Sai: Chưa phân tích nên chưa biết cần ngân sách bổ sung hay không. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Quy trình rủi ro: Identify Risks (ghi vào risk register) rồi Perform Qualitative Risk Analysis, sau đó lập response và báo cáo. Rủi ro mới được ghi nhận trước. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "risk-0049",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk",
+      "stakeholders"
+    ],
+    "question": "A project manager calls a meeting to identify risks for a complicated project. Several subject matter experts are invited to this meeting along with the project team. Why has the project manager invited the subject matter experts?",
+    "question_vi": "Một project manager triệu tập cuộc họp để xác định rủi ro cho một dự án phức tạp. Một số subject matter expert (SME) được mời đến cuộc họp cùng với project team. Vì sao project manager mời các SME?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Subject matter experts have specialized expertise and can help identify and address high-risk issues.",
+        "text_vi": "SME có chuyên môn sâu và có thể giúp xác định và xử lý các vấn đề rủi ro cao.",
+        "why": "Đúng: Đúng mục đích: SME mang chuyên môn đặc thù giúp nhận diện rủi ro mà team có thể bỏ sót, nhất là trong dự án phức tạp. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Identifying risks in a meeting with subject matter experts makes getting better project resources easier.",
+        "text_vi": "Xác định rủi ro trong cuộc họp với SME giúp dễ có nguồn lực dự án tốt hơn.",
+        "why": "Sai: Không phải mục đích của việc mời SME; họ tham gia vì chuyên môn chứ không để lấy thêm nguồn lực. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Risks will be easier to accept if the subject matter experts who attended the meeting work together.",
+        "text_vi": "Rủi ro sẽ dễ được chấp nhận hơn nếu các SME tham dự cuộc họp cùng làm việc.",
+        "why": "Sai: Chấp nhận rủi ro là một chiến lược ứng phó, không phải lý do mời SME. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "The project manager can leverage subject matter experts' resources to follow up on the identified risks.",
+        "text_vi": "Project manager có thể tận dụng nguồn lực của các SME để theo dõi các rủi ro đã xác định.",
+        "why": "Sai: Việc theo dõi rủi ro thuộc trách nhiệm của risk owner/team, không phải mục đích mời SME. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Identify Risks: kỹ thuật họp/brainstorming dùng chuyên gia (expert judgment) để nhận diện rủi ro đầy đủ hơn; SME bổ sung chuyên môn mà team không có. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "risk-0050",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk",
+      "documentation"
+    ],
+    "question": "The opening of a new overseas office faces potential delays as the required permit has not yet been issued by the local government. The project team met to evaluate the appropriate course of action as outlined in the risk register. After a thorough assessment, the team decided to postpone the opening to another date. Which document should the project manager use to update the project management plan?",
+    "question_vi": "Việc mở một văn phòng mới ở nước ngoài có nguy cơ bị trễ do giấy phép cần thiết chưa được chính quyền địa phương cấp. Project team đã họp để đánh giá hướng xử lý phù hợp như đã nêu trong risk register. Sau khi đánh giá kỹ, team quyết định hoãn việc mở sang ngày khác. Project manager nên dùng tài liệu nào để cập nhật project management plan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Risk management plan",
+        "text_vi": "Risk management plan",
+        "why": "Sai: Mô tả cách tiếp cận chung, không ghi rủi ro cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Risk report",
+        "text_vi": "Risk report",
+        "why": "Sai: Tổng hợp tình trạng rủi ro để báo cáo, không phải nơi ghi phản ứng."
+      },
+      {
+        "key": "C",
+        "text": "Risk register",
+        "text_vi": "Risk register",
+        "why": "Đúng: Rủi ro đã xác định, phản ứng (hoãn) đã quyết, cần ghi lại. Risk register ghi rủi ro, phản ứng và người chịu trách nhiệm; kết quả đi vào cập nhật plan."
+      },
+      {
+        "key": "D",
+        "text": "Lessons learned register",
+        "text_vi": "Lessons learned register",
+        "why": "Sai: Ghi bài học, không dùng để cập nhật plan lúc này."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Rủi ro cụ thể và phản ứng đã chọn thì ghi vào risk register; risk management plan chỉ là cách làm chung. Lưu ý: câu hỏi hơi mơ hồ; key chọn risk register vì đây là nơi ghi rủi ro cụ thể và phản ứng đã quyết định, từ đó cập nhật các phần liên quan của plan.",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "risk-0051",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk"
+    ],
+    "question": "A company is about to start a project in a remote place known for extreme weather. It was agreed to implement the project using a predicted, multiphase approach. Each phase is composed of several iterations. What should the project manager do in the event of extreme weather?",
+    "question_vi": "Một công ty sắp bắt đầu dự án ở nơi xa xôi nổi tiếng thời tiết khắc nghiệt. Đã thống nhất dùng cách tiếp cận predictive, nhiều phase, mỗi phase gồm nhiều iteration. PM nên làm gì khi xảy ra thời tiết cực đoan?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pause work until a specialized team arrives to assess the damage that was done to the site.",
+        "text_vi": "Tạm dừng công việc cho đến khi đội chuyên môn tới đánh giá thiệt hại tại công trường.",
+        "why": "Sai: dừng chờ đợi bị động, trong khi đã có kế hoạch ứng phó; nên dùng kế hoạch đã chuẩn bị. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Consult the initial plans in case of an emergency, then update and follow the corrective procedures.",
+        "text_vi": "Tham khảo kế hoạch ban đầu cho tình huống khẩn cấp, rồi cập nhật và thực hiện các thủ tục khắc phục.",
+        "why": "Đúng: rủi ro thời tiết khắc nghiệt là rủi ro đã biết từ đầu, nên đã có risk response/kế hoạch khẩn cấp. PM tra cứu kế hoạch, thực hiện thủ tục khắc phục và cập nhật kế hoạch. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Advise management to reconsider such an investment and the continuity of the project.",
+        "text_vi": "Khuyên ban quản lý xem xét lại khoản đầu tư và việc tiếp tục dự án.",
+        "why": "Sai: rủi ro này đã được chấp nhận khi phê duyệt dự án; đề nghị xem xét lại đầu tư là phản ứng thái quá. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Stop the iteration, run a retrospective, and move to the next phase of the project.",
+        "text_vi": "Dừng iteration, chạy retrospective và chuyển sang phase tiếp theo.",
+        "why": "Sai: retrospective và chuyển phase không giải quyết sự cố thời tiết, bỏ qua việc khắc phục. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Rủi ro đã nhận diện thì phải có response plan; khi rủi ro xảy ra, PM thực thi kế hoạch ứng phó (Implement Risk Responses), rồi cập nhật tài liệu. Không dừng bị động hay leo thang khi chưa dùng công cụ sẵn có. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "risk-0052",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "risk",
+      "lessons-learned"
+    ],
+    "question": "An events company is planning a new event for a client that holds biannual conferences. The project is being managed by a new project manager who has reviewed the lessons learned log from the last event and is concerned that a past issue may reoccur. How should the project manager proceed?",
+    "question_vi": "Một công ty sự kiện đang lên kế hoạch cho một sự kiện mới của khách hàng tổ chức hội nghị hai năm một lần. Dự án do một project manager mới quản lý; người này đã xem lessons learned log của sự kiện trước và lo ngại một vấn đề trong quá khứ có thể tái diễn. Project manager nên tiến hành thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Identify the root cause and consult with stakeholders.",
+        "text_vi": "Xác định nguyên nhân gốc (root cause) và tham vấn các stakeholder.",
+        "why": "Đúng: mới chỉ là lo ngại, chưa có bằng chứng phải đổi lịch. Lessons learned dùng để phòng ngừa: hiểu nguyên nhân gốc rồi cùng stakeholder lập biện pháp; PM và các stakeholder liên quan tham gia."
+      },
+      {
+        "key": "B",
+        "text": "Handle the issue if it arises during the event planning.",
+        "text_vi": "Xử lý vấn đề nếu nó phát sinh trong quá trình lập kế hoạch sự kiện.",
+        "why": "Sai: bị động, ngược tinh thần dùng lessons learned."
+      },
+      {
+        "key": "C",
+        "text": "Recommend rescheduling the upcoming conference.",
+        "text_vi": "Đề xuất dời lịch hội nghị sắp tới.",
+        "why": "Sai: phản ứng quá mức, chưa biết nguyên nhân đã đổi lịch."
+      },
+      {
+        "key": "D",
+        "text": "Implement the same strategies used in the last event.",
+        "text_vi": "Áp dụng lại các chiến lược đã dùng ở sự kiện trước.",
+        "why": "Sai: vấn đề đã xảy ra dù có cách cũ."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Thấy vấn đề cũ có thể tái diễn thì tìm nguyên nhân gốc và tham vấn stakeholder, không chờ xảy ra và không đổi kế hoạch lớn.",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "risk-0053",
+    "domain": "risk",
+    "tags": [
+      "hybrid",
+      "process",
+      "risk",
+      "agile"
+    ],
+    "question": "A project manager is leading a hybrid project. The organization uses an agile approach and a risk register, but the development team prefers a Scrum approach and views risk management as a predictive process. What should the project manager prioritize?",
+    "question_vi": "Project manager đang dẫn dắt một dự án hybrid. Tổ chức dùng cách tiếp cận agile và risk register, nhưng development team thích Scrum và xem quản lý rủi ro là quy trình predictive. Project manager nên ưu tiên điều gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Personally manage and own the risk register because this is an organizational requirement.",
+        "text_vi": "Tự mình quản lý và sở hữu risk register vì đây là yêu cầu của tổ chức.",
+        "why": "Sai: tự làm hết bỏ qua sự tham gia của team và không giải quyết khác biệt về cách làm. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Delegate the responsibility of updating the risk register to the development team lead.",
+        "text_vi": "Giao trách nhiệm cập nhật risk register cho trưởng nhóm phát triển.",
+        "why": "Sai: chỉ giao việc cho một người không tích hợp được hai cách tiếp cận và đẩy gánh nặng sang team lead. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Ask the developers to use the risk register because this is an organizational requirement.",
+        "text_vi": "Yêu cầu các developer dùng risk register vì đây là yêu cầu của tổ chức.",
+        "why": "Sai: áp đặt vì là yêu cầu tổ chức gây kháng cự, đi ngược tinh thần tự quản của team agile. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Consider a hybrid approach and integrate elements from the risk register and Scrum processes.",
+        "text_vi": "Cân nhắc cách tiếp cận hybrid và tích hợp các yếu tố của risk register và quy trình Scrum.",
+        "why": "Đúng: hybrid nghĩa là kết hợp điểm mạnh của cả hai; tích hợp risk register vào nhịp Scrum (ví dụ rà soát rủi ro ở planning/retro) đáp ứng yêu cầu tổ chức mà vẫn tôn trọng cách làm của team. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Tailoring: PM điều chỉnh phương pháp cho phù hợp bối cảnh. Khi yêu cầu tổ chức và văn hóa team khác nhau, giải pháp là hybrid có tích hợp, không áp đặt một phía. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "risk-0054",
+    "domain": "risk",
+    "tags": [
+      "business-environment",
+      "risk"
+    ],
+    "question": "At the end of the first phase of a stadium expansion project, the project manager realizes they will be running behind schedule for the next project phase. The delay is due to new safety requirements that must be adhered to. Stakeholders are frustrated that they were not aware of the potential safety requirement changes. What should you have done to avoid this situation and ensure that stakeholders are aware of potential disruptions?",
+    "question_vi": "Vào cuối giai đoạn đầu của dự án mở rộng sân vận động, PM nhận ra dự án sẽ chậm tiến độ ở giai đoạn sau do các yêu cầu an toàn mới phải tuân thủ. Các stakeholder bực bội vì không được biết trước về khả năng thay đổi yêu cầu an toàn. Bạn lẽ ra nên làm gì để tránh tình huống này và bảo đảm stakeholder nhận biết các gián đoạn tiềm ẩn?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increase the project's contingency reserve to accommodate unforeseen safety-related issues.",
+        "text_vi": "Tăng contingency reserve của dự án để đáp ứng các vấn đề an toàn bất ngờ.",
+        "why": "Sai: dự phòng ngân sách không giúp stakeholder biết trước và không xử lý nguyên nhân là thiếu nhận diện rủi ro. (giải thích bổ sung)"
+      },
+      {
+        "key": "B",
+        "text": "Hold regular communication meetings with the site supervisor to stay updated on safety requirements.",
+        "text_vi": "Tổ chức họp trao đổi định kỳ với giám sát công trường để cập nhật các yêu cầu an toàn.",
+        "why": "Sai: chỉ làm việc với một người, mang tính phản ứng, không phải quy trình nhận diện rủi ro có hệ thống. (giải thích bổ sung)"
+      },
+      {
+        "key": "C",
+        "text": "Implement a proactive risk assessment process during project initiation to identify potential safety-related delays.",
+        "text_vi": "Triển khai quy trình đánh giá rủi ro chủ động ngay khi khởi động dự án để nhận diện các chậm trễ liên quan đến an toàn.",
+        "why": "Đúng: nhận diện rủi ro chủ động từ đầu giúp phát hiện sớm thay đổi quy định và thông báo cho stakeholder trước. (giải thích bổ sung)"
+      },
+      {
+        "key": "D",
+        "text": "Request additional resources and personnel to address safety concerns as they arise.",
+        "text_vi": "Yêu cầu thêm nguồn lực và nhân sự để xử lý các mối lo an toàn khi chúng phát sinh.",
+        "why": "Sai: cách phản ứng sau khi vấn đề xảy ra, không phòng ngừa. (giải thích bổ sung)"
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "PMI: quản lý rủi ro chủ động; nhận diện rủi ro sớm trong khởi động/lập kế hoạch và truyền thông cho stakeholder để tránh bất ngờ. (giải thích bổ sung)",
+    "source": "LMS Hall3 2026-11-14"
   }
 ]
