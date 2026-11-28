@@ -2,3 +2,4 @@
 scratch/*
 !scratch/.gitkeep
 .DS_Store
+dist/

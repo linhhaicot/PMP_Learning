@@ -27,3 +27,16 @@ In Chrome DevTools use Application → Service Workers → "Unregister" and "Cle
 - [ ] Private/blocked-storage window: warning "Progress will not be saved" shown, quiz still works.
 - [ ] Break a data file (invalid JSON): app still loads other domains and Settings lists the skipped file.
 - [ ] Fresh browser profile with no network: friendly "connect once" message.
+
+## Vocabulary
+- [ ] Vocab tab shows the word count, the four level chips (default: everything except Mastered) and the level bar.
+- [ ] Flashcards: tap flips the card; the meaning appears only after flipping; Know / Still learning change the level (check the bar on Vocab); the speaker button reads the term (hidden if the browser cannot speak); the summary offers "Study the unknown ones".
+- [ ] Learn: four meanings per term; the answer locks after one tap; a missed word comes back at the end of the round; the round summary shows first-try correct; "Next round" starts a new round.
+- [ ] Offline: with the network off the Vocab tab, Flashcards and Learn still work after one online visit.
+- [ ] Export, delete all progress, import: vocabulary levels come back. An export file from before the vocabulary feature still imports.
+- [ ] Home: only the 10 most common tags are shown with "Show more (N)"; a selected tag stays visible after "Show fewer".
+
+## CI/CD
+- [ ] A push to a feature branch runs the "test" job (green) and does not deploy.
+- [ ] A push to main runs "test" then "deploy"; the live site shows the change a minute later.
+- [ ] Break a test on a branch: the run fails and nothing is deployed.

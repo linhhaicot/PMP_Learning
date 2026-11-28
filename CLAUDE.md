@@ -3,11 +3,13 @@
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Purpose
-Personal PWA for offline daily PMP practice. Spec: `docs/superpowers/specs/2026-11-22-pmp-practice-pwa-design.md`; plan: `docs/superpowers/plans/2026-11-22-pmp-practice-pwa.md`.
+Personal PWA for offline daily PMP practice. Specs: `docs/superpowers/specs/2026-11-22-pmp-practice-pwa-design.md` (practice app) and `2026-11-28-vocab-tags-cicd-design.md` (vocabulary study, tag list, CI/CD); plan: `docs/superpowers/plans/2026-11-22-pmp-practice-pwa.md`.
 
 ## Commands
 - `npm test` – all tests (`node --test tests/*.test.js`); single file: `node --test tests/selector.test.js`
-- `npm run validate` – validate the question bank in `data/`
+- `npm run validate` – validate the question bank and `data/vocab.json`
+- `npm run build` – assemble `dist/` (only runtime files); this is what CI publishes
+- `node scripts/import-vocab.mjs <quizlet-export.txt> [--dry]` – import vocabulary, keeping only term and meaning and the ids of known terms
 - `npm run serve` – local server on :8080 (service worker needs localhost/HTTPS)
 - `npm run build:sw` – **must be re-run after changing any shell file** (`js/`, `css/`, `icons/`, `index.html`, `manifest.webmanifest`); it regenerates `sw-manifest.js`, whose hash makes browsers pick up the new service worker. `tests/precache.test.js` fails when stale.
 
@@ -16,9 +18,12 @@ Personal PWA for offline daily PMP practice. Spec: `docs/superpowers/specs/2026-
 - `js/logic/*` is pure (no DOM) and fully unit-tested; `js/ui/*` are thin screens (verified manually via `docs/manual-checklist.md`). Keep new logic in `js/logic/` with tests.
 - Storage is an async interface (`js/storage/`): IndexedDB in the browser, in-memory for tests and as a fallback. `finalizeAttempt` (`js/logic/progress.js`) is the single place that persists a finished session.
 - Sessions are serializable objects saved after every action, so a half-done session can be resumed.
+- Vocabulary study lives in `js/vocab/` (pure: levels, deck/Learn-round building, round state machine, validation) and `js/ui/{vocab,flashcards,learn,speak}.js`. Progress per word is `{level 0-3, correct, wrong, lastSeen}` in the IndexedDB `vocab` store (DB v2); export files are version 2 (version 1 still imports). `loadVocab` never throws; vocabulary problems are warnings.
+- CI/CD: `.github/workflows/ci-cd.yml` runs tests, data validation, the `sw-manifest.js` freshness check and `npm run build` on every push/PR, and deploys `dist/` to GitHub Pages only from `main` after tests pass. `tests/ci.test.js` keeps the workflow aligned with `package.json`.
 - Service worker: shell is cache-first (list/version from `sw-manifest.js`); `data/` (the app's question-bank folder only; `js/data/loader.js` stays cache-first) is network-first with cache fallback, so data-only updates need no service worker change.
 
 ## Rules that are easy to break
 - App UI and question text are English only; Vietnamese (translation, `why`, `pmi_reasoning`) is shown only after answering (practice) or submitting (mock exam).
 - Question `id`s must stay stable (history and "wrong answers" reference them). v1 supports one correct answer (`answer` is a string).
 - Render content via text nodes only, never `innerHTML`.
+- Vocabulary data holds only `id`, `term` and `meaning` (no phonetics, part of speech or examples). Word `id`s must stay stable because progress references them.

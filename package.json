@@ -7,6 +7,7 @@
     "validate": "node scripts/validate-data.mjs",
     "build:sw": "node scripts/build-precache.mjs",
     "icons": "node scripts/make-icons.mjs",
-    "serve": "python3 -m http.server 8080"
+    "serve": "python3 -m http.server 8080",
+    "build": "node scripts/build-dist.mjs"
   }
 }
