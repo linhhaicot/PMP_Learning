@@ -10,8 +10,6 @@ export const DOMAIN_LABELS = {
   risk: 'Risk',
 };
 
-export const TAGS = ['agile', 'predictive', 'hybrid', 'ethics'];
-
 export const MEDIUM_MIN = 30;
 export const MEDIUM_MAX = 90;
 

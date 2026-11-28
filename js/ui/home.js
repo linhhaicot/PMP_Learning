@@ -1,7 +1,8 @@
 import { h, mount } from './dom.js';
 import { go } from './router.js';
 import { launch } from './launch.js';
-import { DOMAINS, DOMAIN_LABELS, TAGS, SESSION_TYPES, MEDIUM_MIN, MEDIUM_MAX } from '../config.js';
+import { DOMAINS, DOMAIN_LABELS, SESSION_TYPES, MEDIUM_MIN, MEDIUM_MAX } from '../config.js';
+import { countTags, visibleTags } from '../logic/tags.js';
 import { computeStreak, dayKey } from '../logic/stats.js';
 import { needsReview } from '../logic/mastery.js';
 import { progress } from '../logic/session.js';
@@ -21,8 +22,8 @@ export async function homeScreen(ctx) {
   const today = attempts.filter((a) => dayKey(a.finishedAt) === dayKey(now)).length;
   const reviewCount = ctx.questions.filter((q) => needsReview(stats[q.id])).length;
 
-  const present = new Set(ctx.questions.flatMap((q) => q.tags ?? []));
-  const allTags = [...TAGS, ...[...present].filter((t) => !TAGS.includes(t)).sort()];
+  const tagCounts = countTags(ctx.questions);
+  state.tagsExpanded = false;
 
   const confirmDiscard = () => !active || confirm('Discard your unfinished session and start a new one?');
 
@@ -56,6 +57,7 @@ export async function homeScreen(ctx) {
 
   function draw() {
     const total = ctx.questions.length;
+    const tagView = visibleTags(tagCounts, { expanded: state.tagsExpanded, selected: state.tags });
     mount(root,
       ctx.persistent ? null : h('div', { class: 'warn' }, 'Progress will not be saved on this device (storage unavailable).'),
       active ? h('div', { class: 'card' },
@@ -80,7 +82,12 @@ export async function homeScreen(ctx) {
       h('div', { class: 'card' },
         h('h2', {}, `Topics (${state.domains.size + state.tags.size === 0 ? 'all' : 'selected'})`),
         h('div', { class: 'row' }, DOMAINS.map((d) => chip(DOMAIN_LABELS[d], ctx.questions.filter((q) => q.domain === d).length, state.domains, d))),
-        h('div', { class: 'row' }, allTags.map((t) => chip(t, ctx.questions.filter((q) => q.tags?.includes(t)).length, state.tags, t))),
+        h('div', { class: 'row' },
+          tagView.tags.map((t) => chip(t, tagCounts[t], state.tags, t)),
+          tagView.canToggle ? h('button', {
+            class: 'link',
+            onClick: () => { state.tagsExpanded = !state.tagsExpanded; draw(); },
+          }, state.tagsExpanded ? 'Show fewer' : `Show more (${tagView.moreCount})`) : null),
         h('span', { class: 'muted' }, `${total} questions in the bank`)),
       h('button', { class: 'primary', onClick: start }, 'Start'),
       h('button', { disabled: reviewCount === 0, onClick: startReview }, `Review wrong answers (${reviewCount})`),

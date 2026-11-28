@@ -1,5 +1,6 @@
 export const EXPORT_APP = 'pmp-practice';
-export const EXPORT_VERSION = 1;
+export const EXPORT_VERSION = 2;
+const SUPPORTED_VERSIONS = [1, 2];
 
 export async function buildExport(storage, now) {
   const data = await storage.exportAll();
@@ -14,7 +15,7 @@ export function parseImport(text) {
     return { ok: false, error: 'File is not valid JSON.' };
   }
   if (!obj || obj.app !== EXPORT_APP) return { ok: false, error: 'This file was not exported by this app.' };
-  if (obj.version !== EXPORT_VERSION) return { ok: false, error: `Unsupported export version ${obj.version}.` };
+  if (!SUPPORTED_VERSIONS.includes(obj.version)) return { ok: false, error: `Unsupported export version ${obj.version}.` };
   const statsOk = obj.stats && typeof obj.stats === 'object' && !Array.isArray(obj.stats);
   if (!Array.isArray(obj.attempts) || !Array.isArray(obj.answers) || !statsOk) {
     return { ok: false, error: 'Export file is missing progress data.' };
@@ -38,5 +39,17 @@ export function parseImport(text) {
       return { ok: false, error: 'Export file has malformed statistics.' };
     }
   }
-  return { ok: true, data: { attempts: obj.attempts, answers: obj.answers, stats: obj.stats } };
+  // Version 1 files have no vocabulary progress; version 2 files must carry a valid vocab object.
+  let vocab = {};
+  if (obj.version >= 2) {
+    if (!isObj(obj.vocab)) return { ok: false, error: 'Export file is missing vocabulary progress.' };
+    for (const p of Object.values(obj.vocab)) {
+      if (!isObj(p) || !Number.isInteger(p.level) || p.level < 0 || p.level > 3
+        || !nums(p, ['correct', 'wrong', 'lastSeen'])) {
+        return { ok: false, error: 'Export file has malformed vocabulary progress.' };
+      }
+    }
+    vocab = obj.vocab;
+  }
+  return { ok: true, data: { attempts: obj.attempts, answers: obj.answers, stats: obj.stats, vocab } };
 }

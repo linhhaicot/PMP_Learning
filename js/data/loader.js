@@ -1,4 +1,5 @@
 import { validateQuestion } from '../logic/validate.js';
+import { validateWord, normalizeText } from '../vocab/validate.js';
 
 async function getJson(fetchFn, url) {
   const res = await fetchFn(url);
@@ -44,4 +45,40 @@ export async function loadBank(fetchFn = (...a) => fetch(...a), base = 'data/') 
     }
   }
   return { questions, warnings, dataVersion: manifest.dataVersion };
+}
+
+// Vocabulary is optional and never blocks the app: problems become warnings and an empty list.
+export async function loadVocab(fetchFn = (...a) => fetch(...a), base = 'data/') {
+  let manifest;
+  try {
+    manifest = await getJson(fetchFn, base + 'manifest.json');
+  } catch (e) {
+    return { words: [], warnings: [`Vocabulary unavailable: ${e.message}`], dataVersion: null };
+  }
+  const file = manifest.vocab;
+  if (!file) return { words: [], warnings: [], dataVersion: null };
+
+  let doc;
+  try {
+    doc = await getJson(fetchFn, base + file);
+    if (!doc || !Array.isArray(doc.words)) throw new Error('words is not an array');
+  } catch (e) {
+    return { words: [], warnings: [`Skipped ${file}: ${e.message}`], dataVersion: null };
+  }
+
+  const words = [];
+  const warnings = [];
+  const ids = new Set();
+  const terms = new Set();
+  for (const w of doc.words) {
+    const errs = validateWord(w);
+    if (errs.length) { warnings.push(`Skipped a word in ${file}: ${errs[0]}`); continue; }
+    if (ids.has(w.id)) { warnings.push(`Skipped duplicate id ${w.id} in ${file}`); continue; }
+    const key = normalizeText(w.term);
+    if (terms.has(key)) { warnings.push(`Skipped duplicate term "${w.term}" in ${file}`); continue; }
+    ids.add(w.id);
+    terms.add(key);
+    words.push({ id: w.id, term: w.term, meaning: w.meaning });
+  }
+  return { words, warnings, dataVersion: doc.dataVersion ?? null };
 }

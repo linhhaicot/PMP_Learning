@@ -51,6 +51,7 @@ test('parseImport rejects malformed elements', () => {
     attempts: [attempt],
     answers: [{ attemptId: 'x', questionId: 'q1', correct: true, chosen: null }],
     stats: { q1: { correct: 1, wrong: 0, streak: 1, lastSeen: 5 } },
+    vocab: {},
   };
   assert.equal(parseImport(JSON.stringify(good)).ok, true);
   const bad = (patch) => parseImport(JSON.stringify({ ...good, ...patch }));

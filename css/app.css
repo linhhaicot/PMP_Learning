@@ -57,3 +57,16 @@ details.item summary { cursor: pointer; }
 .toast, .update { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom));
   background: var(--fg); color: var(--bg); padding: 10px 16px; border-radius: 10px; z-index: 20; max-width: 90vw; }
 .update { bottom: calc(72px + env(safe-area-inset-bottom)); display: flex; gap: 10px; align-items: center; }
+
+.flash-card { display: grid; place-items: center; align-content: center; gap: 12px; min-height: 220px; padding: 24px;
+  text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; cursor: pointer; user-select: none; }
+.flash-card.flipped { border-color: var(--brand); }
+.flash-term { font-size: 1.6rem; font-weight: 700; overflow-wrap: anywhere; }
+.flash-term.small { font-size: 1rem; font-weight: 600; color: var(--muted); }
+.flash-meaning { font-size: 1.25rem; overflow-wrap: anywhere; }
+.speaker { padding: 6px 12px; border-radius: 999px; font-size: 1.1rem; line-height: 1; }
+.vbar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; background: var(--line); }
+.vseg.level-0 { background: #9aa7b4; }
+.vseg.level-1 { background: #e0b341; }
+.vseg.level-2 { background: #6fb1ea; }
+.vseg.level-3 { background: #5fd08a; }

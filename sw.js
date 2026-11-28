@@ -10,7 +10,8 @@ self.addEventListener('install', (event) => {
     await addFresh(cache, files);
     const res = await fetch('data/manifest.json', { cache: 'reload' });
     const manifest = await res.json();
-    await addFresh(cache, ['data/manifest.json', ...manifest.files.map((f) => 'data/' + f)]);
+    const dataFiles = [...manifest.files, ...(manifest.vocab ? [manifest.vocab] : [])];
+    await addFresh(cache, ['data/manifest.json', ...dataFiles.map((f) => 'data/' + f)]);
   })());
 });
 

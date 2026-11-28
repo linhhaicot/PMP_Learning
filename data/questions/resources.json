@@ -1505,7 +1505,7 @@
     "domain": "resources",
     "tags": [
       "people",
-      "virtual-teams",
+      "virtual-team",
       "communication"
     ],
     "question": "A project manager is leading a new implementation project with a global project team. As team members are in different geographical locations and time zones, the project manager has to decide on the most effective team engagement strategy. What is the first action the project manager should take?",
@@ -1781,7 +1781,7 @@
     "domain": "resources",
     "tags": [
       "people",
-      "virtual-teams"
+      "virtual-team"
     ],
     "question": "A project manager is working on a global project with team members in several different countries. To manage communications, the project manager plans to hold virtual meetings and on-site visits once a month. What should the project manager do next while working with this team?",
     "question_vi": "PM làm dự án toàn cầu, team ở nhiều nước. Để quản lý giao tiếp, PM dự định họp online và đi thăm site mỗi tháng một lần. PM nên làm gì tiếp theo khi làm việc với team này?",
@@ -1938,7 +1938,7 @@
     "tags": [
       "people",
       "agile",
-      "change"
+      "change-management"
     ],
     "question": "Team members are transferred from a predictive project to a newly formed agile team. The new team members are expressing dissatisfaction about the additional training they are required to complete in the internal project team chat channel. How should the project manager address this situation?",
     "question_vi": "Các thành viên được chuyển từ một dự án predictive sang một team agile mới lập. Họ bày tỏ bất mãn trong kênh chat nội bộ của team về việc phải học thêm. PM nên xử lý tình huống này thế nào?",
@@ -8126,7 +8126,7 @@
     "domain": "resources",
     "tags": [
       "people",
-      "virtual-teams",
+      "virtual-team",
       "communication"
     ],
     "question": "A global, cross-functional team has been assembled to deliver a multinational initiative. What should the project manager do to ensure that there is full team participation throughout the project?",
@@ -8167,7 +8167,7 @@
     "tags": [
       "people",
       "agile",
-      "virtual-teams"
+      "virtual-team"
     ],
     "question": "A project manager is managing a project for a successful startup. The startup has shown exponential growth with multiple benefits to the team members, including flexible work hours and a work-from-home policy. During the last retrospective, one of the team members noted that the team velocity improved when the team was physically gathered in the project room. What should the project manager do?",
     "question_vi": "Một project manager quản lý dự án cho một startup thành công. Startup tăng trưởng nhanh với nhiều phúc lợi cho thành viên, gồm giờ làm linh hoạt và chính sách làm việc tại nhà. Ở retrospective gần nhất, một thành viên nhận xét velocity của team cải thiện khi team tập trung tại phòng dự án. Project manager nên làm gì?",
@@ -8555,7 +8555,7 @@
     "domain": "resources",
     "tags": [
       "people",
-      "virtual-teams"
+      "virtual-team"
     ],
     "question": "A project manager is working with remote team members who are acting independently. What should the project manager do to promote collaboration among team members?",
     "question_vi": "PM đang làm việc với các thành viên team từ xa vốn hành động độc lập. PM nên làm gì để thúc đẩy sự cộng tác giữa các thành viên?",
@@ -8868,7 +8868,7 @@
     "domain": "resources",
     "tags": [
       "people",
-      "virtual-teams"
+      "virtual-team"
     ],
     "question": "Due to a lack of locally skilled resources, a company employs an internationally dispersed project team that will work virtually. The project manager has never worked with a virtual team and is concerned about engagement. What should the project manager do to ensure this virtual team remains engaged?",
     "question_vi": "Do thiếu nguồn lực có kỹ năng tại địa phương, một công ty dùng team dự án phân tán quốc tế làm việc ảo. PM chưa từng làm việc với team ảo và lo về mức độ gắn kết. PM nên làm gì để team ảo luôn gắn kết?",
@@ -9180,7 +9180,7 @@
     "domain": "resources",
     "tags": [
       "people",
-      "virtual-teams"
+      "virtual-team"
     ],
     "question": "A project is underway with team members from two different countries and there are complaints from both sides. The team members from Country A believe that team members from Country B are too slow to respond and often have scheduled days off. The team members from Country B believe in a good work/life balance and think more consideration is needed before making decisions. What should the project manager do?",
     "question_vi": "Một dự án đang chạy với các thành viên đến từ hai quốc gia và có phàn nàn từ cả hai phía. Thành viên nước A cho rằng thành viên nước B phản hồi quá chậm và thường nghỉ theo lịch. Thành viên nước B tin vào cân bằng công việc - cuộc sống và cho rằng cần cân nhắc kỹ hơn trước khi ra quyết định. PM nên làm gì?",

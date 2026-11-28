@@ -82,7 +82,7 @@ export async function settingsScreen(ctx) {
       inst === 'ios' ? h('div', { class: 'card muted' }, 'To install: tap Share, then "Add to Home Screen".') : null,
       h('div', { class: 'card' },
         h('h2', {}, 'About'),
-        h('span', { class: 'muted' }, `Question bank: ${ctx.questions.length} questions · data version ${ctx.dataVersion}`),
+        h('span', { class: 'muted' }, `Question bank: ${ctx.questions.length} questions · ${ctx.vocab.length} vocabulary words · data version ${ctx.dataVersion}`),
         ...ctx.warnings.map((w) => h('span', { class: 'warn' }, w))));
   }
 

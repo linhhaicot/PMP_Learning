@@ -1,5 +1,5 @@
 import { createStorage } from './storage/index.js';
-import { loadBank } from './data/loader.js';
+import { loadBank, loadVocab } from './data/loader.js';
 import { h, mount } from './ui/dom.js';
 import { startRouter } from './ui/router.js';
 import { homeScreen } from './ui/home.js';
@@ -8,6 +8,7 @@ import { examScreen } from './ui/exam.js';
 import { resultScreen } from './ui/result.js';
 import { statsScreen } from './ui/stats.js';
 import { settingsScreen } from './ui/settings.js';
+import { vocabRoute } from './ui/vocab.js';
 import { setupPwa } from './pwa.js';
 
 function toast(msg) {
@@ -22,6 +23,7 @@ function showUpdate(apply) {
 
 const routes = {
   home: homeScreen,
+  vocab: vocabRoute,
   quiz: quizScreen,
   exam: examScreen,
   result: resultScreen,
@@ -43,15 +45,18 @@ async function boot() {
     return;
   }
 
+  const vocab = await loadVocab(); // never throws: problems come back as warnings
+
   const ctx = {
     storage, persistent, toast, showUpdate,
     questions: bank.questions,
     byId: Object.fromEntries(bank.questions.map((q) => [q.id, q])),
-    warnings: bank.warnings,
+    vocab: vocab.words,
+    warnings: [...bank.warnings, ...vocab.warnings],
     dataVersion: bank.dataVersion,
     cleanups: [],
   };
-  if (bank.warnings.length) toast('Some question files failed to load (see Settings).');
+  if (ctx.warnings.length) toast('Some data files failed to load (see Settings).');
   await startRouter(ctx, routes, root);
 }
 
