@@ -5120,5 +5120,244 @@
     "answer": "C",
     "pmi_reasoning": "Khi stakeholder muốn bỏ một thực hành agile, hãy coach về giá trị của thực hành đó (phản hồi thường xuyên), không chiều theo và không né tránh. Phạm vi: ECO People - Engage stakeholders; PMBOK 6: Manage Stakeholder Engagement; PMBOK 7: Stakeholders, Development approach.",
     "source": "LMS QuizPMA De4 2026-11-22"
+  },
+  {
+    "id": "stakeholders-0131",
+    "domain": "stakeholders",
+    "tags": [
+      "agile",
+      "stakeholders",
+      "change-management"
+    ],
+    "question": "A complex technology project is in the execution phase. New technologies are being added to the backlog in response to evolving customer requirements. These changes will have a significant impact on the project’s deliverables, potentially affecting timelines, scope, and resource allocation. The project manager faces the challenge of balancing the new customer needs with the existing project constraints, including scope, budget, and available resources. What should the project manager do?",
+    "question_vi": "Một dự án công nghệ phức tạp đang ở giai đoạn thực hiện. Các công nghệ mới đang được thêm vào backlog theo yêu cầu thay đổi của khách hàng. Những thay đổi này sẽ tác động đáng kể đến các deliverable của dự án, có thể ảnh hưởng đến tiến độ, phạm vi và phân bổ nguồn lực. Project manager đối mặt với thách thức cân bằng giữa nhu cầu mới của khách hàng và các ràng buộc hiện có của dự án, gồm phạm vi, ngân sách và nguồn lực sẵn có. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Replan the sprints and releases to meet customer expectations, adjusting timelines and resources as needed.",
+        "text_vi": "Lập lại kế hoạch các sprint và release để đáp ứng kỳ vọng của khách hàng, điều chỉnh tiến độ và nguồn lực khi cần.",
+        "why": "Sai: chấp nhận thay đổi trước khi cân nhắc ràng buộc, nghe như đi theo mọi yêu cầu."
+      },
+      {
+        "key": "B",
+        "text": "Manage customer expectations based on business needs, considering budget, timeline, and resource constraints.",
+        "text_vi": "Quản lý kỳ vọng của khách hàng dựa trên nhu cầu kinh doanh, cân nhắc các ràng buộc về ngân sách, tiến độ và nguồn lực.",
+        "why": "Đúng: quản lý kỳ vọng dựa trên nhu cầu kinh doanh và các ràng buộc thực tế trước khi lập lại kế hoạch."
+      },
+      {
+        "key": "C",
+        "text": "Accept the new requirements and plan a new release schedule without considering resource or timeline limits.",
+        "text_vi": "Chấp nhận các yêu cầu mới và lập lịch phát hành mới mà không xét giới hạn về nguồn lực hay thời gian.",
+        "why": "Sai: phớt lờ các ràng buộc của dự án."
+      },
+      {
+        "key": "D",
+        "text": "Push the project team to accept the new challenge, aiming to meet evolving customer expectations.",
+        "text_vi": "Thúc ép nhóm dự án chấp nhận thử thách mới nhằm đáp ứng kỳ vọng đang thay đổi của khách hàng.",
+        "why": "Sai: gây áp lực lên nhóm không bền vững."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi yêu cầu liên tục thay đổi, PM quản lý kỳ vọng của khách hàng theo giá trị kinh doanh và các ràng buộc thực tế, thay vì chấp nhận hết rồi lập lại kế hoạch.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "stakeholders-0132",
+    "domain": "stakeholders",
+    "tags": [
+      "stakeholders",
+      "change-control",
+      "schedule"
+    ],
+    "question": "The project sponsor meets with the client to showcase a prototype. During the demonstration, the project sponsor promises to deliver two months earlier than the baseline. Upon being informed of this promise, the engineering team advises this commitment is unrealistic. The project management office stresses that formal governance must approve any change in schedule. What should the project manager do?",
+    "question_vi": "Sponsor dự án gặp khách hàng để trình diễn một nguyên mẫu. Trong buổi trình diễn, sponsor hứa giao sớm hơn baseline hai tháng. Khi biết lời hứa này, nhóm kỹ thuật cho rằng cam kết này không thực tế. Văn phòng quản lý dự án nhấn mạnh mọi thay đổi về tiến độ phải được governance chính thức phê duyệt. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Commit to the sponsor’s promise and work with the engineering team to compress the schedule.",
+        "text_vi": "Cam kết theo lời hứa của sponsor và cùng nhóm kỹ thuật rút ngắn lịch.",
+        "why": "Sai: cam kết theo sponsor khi chưa phân tích và chưa được phê duyệt."
+      },
+      {
+        "key": "B",
+        "text": "Request additional budget to hire additional qualified resources and pay the worker's overtime.",
+        "text_vi": "Xin thêm ngân sách để thuê thêm nguồn lực đủ năng lực và trả lương làm thêm giờ cho nhân viên.",
+        "why": "Sai: xin ngân sách và làm thêm giờ trước khi phân tích tác động."
+      },
+      {
+        "key": "C",
+        "text": "Meet with the client to address the unrealistic nature of compressing the timeline to two months.",
+        "text_vi": "Họp với khách hàng để trao đổi về tính không thực tế của việc nén lịch xuống hai tháng.",
+        "why": "Sai: chỉ nói với khách hàng và bỏ qua sponsor, vẫn chưa đưa vào quy trình."
+      },
+      {
+        "key": "D",
+        "text": "Explain to the sponsor and client that acceleration requires an impact analysis and change request approval.",
+        "text_vi": "Giải thích với sponsor và khách hàng rằng việc tăng tốc cần phân tích tác động và change request được phê duyệt.",
+        "why": "Đúng: đưa lời hứa trở lại quy trình: phân tích tác động và change request được phê duyệt."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi sponsor hứa vượt ngoài baseline, PM giải thích cho sponsor và khách hàng rằng thay đổi cần impact analysis và change request được duyệt theo governance.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "stakeholders-0133",
+    "domain": "stakeholders",
+    "tags": [
+      "communication",
+      "artifacts",
+      "process"
+    ],
+    "question": "When the leadership team asked for an ad-hoc status update on a project’s current iteration, the project manager directed them to the project’s shared folder. After their review, the leadership team noted that key information was missing, undermining their ability to understand the project’s real-time status. What should the project manager have done to prevent this situation?",
+    "question_vi": "Khi ban lãnh đạo yêu cầu cập nhật trạng thái đột xuất về iteration hiện tại của dự án, project manager hướng họ đến thư mục chia sẻ của dự án. Sau khi xem xét, ban lãnh đạo nhận xét rằng thiếu thông tin quan trọng, làm suy yếu khả năng hiểu trạng thái thời gian thực của dự án. Project manager lẽ ra đã phải làm gì để ngăn tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Instructed the project team to review and update the folder contents before granting leadership access.",
+        "text_vi": "Chỉ đạo nhóm dự án rà soát và cập nhật nội dung thư mục trước khi cấp quyền truy cập cho lãnh đạo.",
+        "why": "Sai: chỉ là rà soát riêng cho lần này, không phòng ngừa lâu dài."
+      },
+      {
+        "key": "B",
+        "text": "Held a meeting with the leadership team and the project team to discuss and clarify the information gaps.",
+        "text_vi": "Tổ chức cuộc họp với ban lãnh đạo và nhóm dự án để thảo luận và làm rõ các khoảng trống thông tin.",
+        "why": "Sai: họp làm rõ khoảng trống sau khi sự cố đã xảy ra, không phải phòng ngừa."
+      },
+      {
+        "key": "C",
+        "text": "Conducted a thorough review of the project folder before sharing it to ensure that all information was captured.",
+        "text_vi": "Rà soát kỹ thư mục dự án trước khi chia sẻ để bảo đảm mọi thông tin đã được ghi lại.",
+        "why": "Sai: rà soát riêng cho lần này, không bền vững."
+      },
+      {
+        "key": "D",
+        "text": "Implemented a process to regularly update the project folder, ensuring artifacts are accurate and current.",
+        "text_vi": "Triển khai một quy trình cập nhật thư mục dự án thường xuyên, bảo đảm các artifact chính xác và cập nhật.",
+        "why": "Đúng: phòng ngừa bằng quy trình cập nhật định kỳ, giữ artifact chính xác và cập nhật."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Với câu hỏi 'lẽ ra phải làm gì để ngăn', PM chọn biện pháp bền vững là quy trình cập nhật định kỳ các artifact, không chỉ sửa từng lần.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "stakeholders-0134",
+    "domain": "stakeholders",
+    "tags": [
+      "communication",
+      "agile",
+      "stakeholders"
+    ],
+    "question": "Despite receiving updates on sprint progress and outcomes via email from the project manager, the customer commonly escalates complaints about project performance to the project sponsor. What should the project manager do?",
+    "question_vi": "Dù nhận được các cập nhật về tiến độ và kết quả sprint qua email từ project manager, khách hàng vẫn thường leo thang các phàn nàn về hiệu suất dự án lên sponsor. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Involve the customer in the sprint planning and review sessions to agree on release dates.",
+        "text_vi": "Mời khách hàng tham gia các buổi sprint planning và review để thống nhất ngày phát hành.",
+        "why": "Sai: quá rộng so với vấn đề giao tiếp một chiều và không giải quyết việc hiểu báo cáo."
+      },
+      {
+        "key": "B",
+        "text": "Schedule regular review sessions with the customer to explain the reports and address feedback.",
+        "text_vi": "Lên lịch các buổi review định kỳ với khách hàng để giải thích các báo cáo và xử lý phản hồi.",
+        "why": "Đúng: giao tiếp hai chiều thay cho email một chiều, giúp khách hàng hiểu báo cáo và đưa phản hồi."
+      },
+      {
+        "key": "C",
+        "text": "Send the customer a document detailing the team, their capacity, and role assignments.",
+        "text_vi": "Gửi khách hàng một tài liệu nêu chi tiết nhóm, năng lực của họ và phân công vai trò.",
+        "why": "Sai: gửi thêm tài liệu một chiều nữa, không giải quyết vấn đề."
+      },
+      {
+        "key": "D",
+        "text": "Request that the technical leader contact the customer directly to explain any technical issues.",
+        "text_vi": "Đề nghị trưởng nhóm kỹ thuật liên hệ trực tiếp với khách hàng để giải thích các vấn đề kỹ thuật.",
+        "why": "Sai: chuyển trách nhiệm giao tiếp cho người khác và chỉ tập trung vấn đề kỹ thuật."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi báo cáo một chiều qua email không hiệu quả, PM lên lịch các buổi review định kỳ với khách hàng để giải thích báo cáo và nhận phản hồi.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "stakeholders-0135",
+    "domain": "stakeholders",
+    "tags": [
+      "communication",
+      "process"
+    ],
+    "question": "A project manager is alerted by a leading indicator to a potential problem. The speed with which the team is meeting milestones in one workflow has slowed. The cause is not yet clear, and the project manager does not know whether this situation will continue or be resolved quickly enough to avoid affecting the deliverables. What should the project manager do?",
+    "question_vi": "Một project manager được một chỉ báo dẫn đầu (leading indicator) cảnh báo về vấn đề tiềm ẩn. Tốc độ nhóm đạt các milestone trong một luồng công việc đã chậm lại. Nguyên nhân chưa rõ, và project manager không biết tình huống này sẽ tiếp diễn hay được giải quyết đủ nhanh để tránh ảnh hưởng đến các deliverable. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Research the problem and offer solutions to the team members responsible for that part of the project.",
+        "text_vi": "Nghiên cứu vấn đề và đưa ra giải pháp cho các thành viên nhóm phụ trách phần đó của dự án.",
+        "why": "Sai: chạy trước khi biết ai cần được thông báo; PM tự xử lý thay vì theo kế hoạch giao tiếp."
+      },
+      {
+        "key": "B",
+        "text": "Alert all stakeholders to the potential problem so they can turn their attention to solving it quickly.",
+        "text_vi": "Cảnh báo mọi stakeholder về vấn đề tiềm ẩn để họ tập trung giải quyết nhanh chóng.",
+        "why": "Sai: phổ biến rộng khi chưa rõ nguyên nhân."
+      },
+      {
+        "key": "C",
+        "text": "Consult the communications management plan for guidance on who should be notified and when.",
+        "text_vi": "Tham khảo kế hoạch quản lý giao tiếp để biết ai cần được thông báo và khi nào.",
+        "why": "Đúng: truyền thông cảnh báo sớm theo kế hoạch đã duyệt, xác định ai cần biết và khi nào."
+      },
+      {
+        "key": "D",
+        "text": "Avoid flagging the potential problem until there is enough evidence to warrant an intervention.",
+        "text_vi": "Tránh nêu vấn đề tiềm ẩn cho đến khi có đủ bằng chứng để biện minh cho một can thiệp.",
+        "why": "Sai: chậm, cảnh báo sớm cần được truyền đạt đúng người đúng lúc."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi có tín hiệu cảnh báo sớm mà chưa rõ nguyên nhân, PM theo kế hoạch quản lý giao tiếp để báo đúng người và đúng lúc, không tự xử lý hay báo tràn lan hay giấu.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "stakeholders-0136",
+    "domain": "stakeholders",
+    "tags": [
+      "business-case",
+      "communication",
+      "stakeholders"
+    ],
+    "question": "A new product development project has been launched. The project sponsor is confident that the project will be successful. However, key investors are less confident and require more information about the project before making an investment. What should the project manager do?",
+    "question_vi": "Một dự án phát triển sản phẩm mới đã được khởi động. Sponsor dự án tự tin rằng dự án sẽ thành công. Tuy nhiên, các nhà đầu tư chủ chốt kém tự tin hơn và cần thêm thông tin về dự án trước khi đầu tư. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Present detailed market analysis, business plan, and risk management strategies to investors.",
+        "text_vi": "Trình bày cho các nhà đầu tư phân tích thị trường chi tiết, kế hoạch kinh doanh và các chiến lược quản lý rủi ro.",
+        "why": "Đúng: đáp ứng đầy đủ nhu cầu thông tin của nhà đầu tư gồm thị trường, kế hoạch kinh doanh và rủi ro."
+      },
+      {
+        "key": "B",
+        "text": "Develop and present a comprehensive cost-benefit analysis with financial projections to investors.",
+        "text_vi": "Xây dựng và trình bày cho các nhà đầu tư phân tích chi phí-lợi ích toàn diện kèm các dự báo tài chính.",
+        "why": "Sai: chỉ cost-benefit, không bao quát nhu cầu thông tin của nhà đầu tư."
+      },
+      {
+        "key": "C",
+        "text": "Assess and describe all identified risks associated with product development to investors.",
+        "text_vi": "Đánh giá và mô tả cho các nhà đầu tư mọi rủi ro đã xác định liên quan đến việc phát triển sản phẩm.",
+        "why": "Sai: chỉ nêu rủi ro, thiếu thông tin về thị trường và kế hoạch kinh doanh."
+      },
+      {
+        "key": "D",
+        "text": "Plan stakeholder engagement activities to involve investors in various project development phases.",
+        "text_vi": "Lập kế hoạch các hoạt động gắn kết stakeholder để đưa nhà đầu tư tham gia vào các giai đoạn phát triển dự án khác nhau.",
+        "why": "Sai: lập kế hoạch tương tác nhưng chưa cung cấp thông tin họ cần trước khi đầu tư."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi nhà đầu tư cần thêm thông tin trước khi đầu tư, PM cung cấp thông tin đầy đủ: phân tích thị trường, business plan và các chiến lược quản lý rủi ro.",
+    "source": "LMS PMA Process-80 2026-11-29"
   }
 ]

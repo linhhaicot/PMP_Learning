@@ -9840,5 +9840,245 @@
     "answer": "C",
     "pmi_reasoning": "Mất nhân sự chủ chốt đã biết trước thì chủ động tìm và đào tạo người thay cùng resource manager, tận dụng thời gian báo trước. Phạm vi: ECO People - Build a team / Manage project knowledge; PMBOK 6: Acquire Resources, Develop Team; PMBOK 7: Team.",
     "source": "LMS QuizPMA De4 2026-11-22"
+  },
+  {
+    "id": "resources-0251",
+    "domain": "resources",
+    "tags": [
+      "procurement",
+      "closing",
+      "compliance"
+    ],
+    "question": "A vendor submits a final invoice at project closure. The client refuses to pay the invoice, citing unresolved defects. The sponsor insists on immediate payment to close accounts, but the procurement team warns that compliance requires the verification of all deliverables. The vendor threatens arbitration if payment is delayed any further. What should the project manager do?",
+    "question_vi": "Một vendor gửi hóa đơn cuối cùng khi dự án đóng. Khách hàng từ chối thanh toán hóa đơn, viện dẫn các lỗi chưa được giải quyết. Sponsor khăng khăng phải thanh toán ngay để đóng sổ, nhưng nhóm mua sắm cảnh báo rằng việc tuân thủ đòi hỏi phải xác minh mọi deliverable. Vendor đe dọa đưa ra trọng tài nếu việc thanh toán bị trì hoãn thêm. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Withhold payment until deliverables are formally verified against all contractual obligations.",
+        "text_vi": "Giữ lại khoản thanh toán cho đến khi các deliverable được xác minh chính thức theo mọi nghĩa vụ hợp đồng.",
+        "why": "Đúng: chỉ thanh toán khi deliverable được nghiệm thu chính thức theo hợp đồng; giữ lại thanh toán bảo vệ dự án và tuân thủ quy định mua sắm."
+      },
+      {
+        "key": "B",
+        "text": "Approve the invoice to maintain sponsor support and plan to inspect for potential defects later.",
+        "text_vi": "Duyệt hóa đơn để giữ sự ủng hộ của sponsor và lên kế hoạch kiểm tra các lỗi tiềm ẩn sau.",
+        "why": "Sai: mất đòn bẩy và có thể phải trả tiền cho hàng lỗi."
+      },
+      {
+        "key": "C",
+        "text": "Negotiate directly with the client to accept the current deliverables as sufficient for closure.",
+        "text_vi": "Thương lượng trực tiếp với khách hàng để họ chấp nhận các deliverable hiện tại là đủ để đóng dự án.",
+        "why": "Sai: bỏ qua các lỗi chưa giải quyết."
+      },
+      {
+        "key": "D",
+        "text": "Meet with the client and the vendor to examine the deliverables for defects before agreeing to payment.",
+        "text_vi": "Họp với khách hàng và vendor để kiểm tra lỗi của các deliverable trước khi đồng ý thanh toán.",
+        "why": "Sai: đúng hướng nhưng chỉ là cuộc họp, chưa phải xác minh chính thức theo hợp đồng."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi vendor đòi thanh toán trong lúc còn lỗi, PM chưa thanh toán cho đến khi deliverable được xác minh chính thức theo nghĩa vụ hợp đồng; không đổi tuân thủ lấy việc đóng sổ nhanh.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "resources-0252",
+    "domain": "resources",
+    "tags": [
+      "procurement",
+      "quality",
+      "compliance"
+    ],
+    "question": "During a site inspection, the project manager discovers the subcontractor has replaced specified steel beams with less expensive alternatives. The vendor claims the material meets industry standards, but the QA lead warns it violates design tolerances. The sponsor pressures the project manager to accept the change to avoid costly rework, but the procurement manager stresses this is a breach of contract. What should the project manager do?",
+    "question_vi": "Trong một lần kiểm tra hiện trường, project manager phát hiện nhà thầu phụ đã thay các dầm thép được chỉ định bằng loại rẻ hơn. Vendor cho rằng vật liệu đáp ứng tiêu chuẩn ngành, nhưng trưởng nhóm QA cảnh báo nó vi phạm dung sai thiết kế. Sponsor gây áp lực để project manager chấp nhận thay đổi nhằm tránh làm lại tốn kém, nhưng quản lý mua sắm nhấn mạnh đây là vi phạm hợp đồng. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Accept the substitution and work with the QA lead to accommodate leeway in design tolerances.",
+        "text_vi": "Chấp nhận việc thay thế và cùng trưởng nhóm QA nới lỏng dung sai thiết kế.",
+        "why": "Sai: chấp nhận thay đổi vi phạm dung sai thiết kế và hợp đồng."
+      },
+      {
+        "key": "B",
+        "text": "Enforce the contract terms and require the vendor to replace the correct materials at their own cost.",
+        "text_vi": "Thực thi các điều khoản hợp đồng và yêu cầu vendor thay đúng vật liệu bằng chi phí của họ.",
+        "why": "Đúng: vendor vi phạm hợp đồng và chất lượng nên phải thay đúng vật liệu bằng chi phí của họ."
+      },
+      {
+        "key": "C",
+        "text": "Negotiate informally with the subcontractor to approve the change as an acceptable deviation.",
+        "text_vi": "Thương lượng không chính thức với nhà thầu phụ để chấp thuận thay đổi như một sai lệch có thể chấp nhận.",
+        "why": "Sai: thương lượng không chính thức để chấp nhận thay đổi vi phạm."
+      },
+      {
+        "key": "D",
+        "text": "Reject the inferior steel beams, refuse payment obligations, and find a replacement from another vendor.",
+        "text_vi": "Từ chối các dầm thép kém chất lượng, từ chối nghĩa vụ thanh toán và tìm bên thay thế từ vendor khác.",
+        "why": "Sai: quá mức; từ chối thanh toán và đổi vendor trong khi hợp đồng cho phép yêu cầu vendor sửa."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi vendor vi phạm hợp đồng và chất lượng, PM thực thi điều khoản hợp đồng và yêu cầu vendor tự chịu chi phí sửa; không chấp nhận thay đổi vi phạm để tránh làm lại.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "resources-0253",
+    "domain": "resources",
+    "tags": [
+      "procurement",
+      "compliance",
+      "process"
+    ],
+    "question": "During a project review meeting, the project manager discovers that a supplier lacks the required updated certification. The procurement manager warns that the supplier is in violation of contract terms. In order to avoid delays, the project sponsor urges the supplier to continue work. The client insists certified suppliers are mandatory for this project. What should the project manager do to ensure compliance?",
+    "question_vi": "Trong một buổi họp review dự án, project manager phát hiện một nhà cung cấp thiếu chứng nhận cập nhật theo yêu cầu. Quản lý mua sắm cảnh báo nhà cung cấp đang vi phạm các điều khoản hợp đồng. Để tránh chậm trễ, sponsor dự án thúc giục nhà cung cấp tiếp tục làm việc. Khách hàng khăng khăng rằng các nhà cung cấp có chứng nhận là bắt buộc đối với dự án này. Project manager nên làm gì để bảo đảm tuân thủ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Accept the supplier's work to protect the schedule, although the missing certification creates compliance and audit exposure.",
+        "text_vi": "Chấp nhận công việc của nhà cung cấp để bảo vệ tiến độ, dù việc thiếu chứng nhận tạo ra rủi ro tuân thủ và audit.",
+        "why": "Sai: đổi tuân thủ lấy tiến độ, chấp nhận rủi ro tuân thủ và audit, trái với mục tiêu bảo đảm tuân thủ."
+      },
+      {
+        "key": "B",
+        "text": "Research and engage new suppliers to lessen reliance on the current supplier.",
+        "text_vi": "Tìm hiểu và làm việc với các nhà cung cấp mới để giảm sự phụ thuộc vào nhà cung cấp hiện tại.",
+        "why": "Sai: phản ứng quá mức khi vấn đề có thể xác minh và khắc phục."
+      },
+      {
+        "key": "C",
+        "text": "Pause work until updated certification documentation is verified, thereby enforcing contract terms.",
+        "text_vi": "Tạm dừng công việc cho đến khi tài liệu chứng nhận cập nhật được xác minh, qua đó thực thi các điều khoản hợp đồng.",
+        "why": "Đúng: chứng nhận là điều kiện bắt buộc của hợp đồng và khách hàng; tạm dừng đến khi xác minh bảo vệ tuân thủ."
+      },
+      {
+        "key": "D",
+        "text": "Allow the supplier to apply for the required certification while continuing their work.",
+        "text_vi": "Cho phép nhà cung cấp nộp đơn xin chứng nhận cần thiết trong khi tiếp tục công việc.",
+        "why": "Sai: vẫn vi phạm yêu cầu bắt buộc trong thời gian nhà cung cấp tiếp tục làm việc."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi yêu cầu tuân thủ bắt buộc bị vi phạm, PM tạm dừng đến khi tài liệu được xác minh để thực thi hợp đồng; không đánh đổi tuân thủ lấy tiến độ.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "resources-0254",
+    "domain": "resources",
+    "tags": [
+      "procurement",
+      "compliance",
+      "process"
+    ],
+    "question": "Halfway through a project, a vendor reassigns key engineers to another project, leaving gaps in delivery capacity. The client is concerned about potential delays. The sponsor argues it is the vendor’s internal matter, but the procurement officer reminds the project manager that the contract requires the vendor to maintain named resources. The project team cannot continue work without the missing expertise. What should the project manager do?",
+    "question_vi": "Giữa dự án, một vendor điều chuyển các kỹ sư chủ chốt sang dự án khác, để lại khoảng trống trong năng lực giao hàng. Khách hàng lo ngại về các chậm trễ tiềm ẩn. Sponsor lập luận rằng đó là việc nội bộ của vendor, nhưng nhân viên mua sắm nhắc project manager rằng hợp đồng yêu cầu vendor duy trì các nhân sự được nêu tên (named resources). Nhóm dự án không thể tiếp tục công việc khi thiếu chuyên môn đó. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Accept the vendor’s decision and revise the risk management plan accordingly to maintain goodwill.",
+        "text_vi": "Chấp nhận quyết định của vendor và sửa kế hoạch quản lý rủi ro tương ứng để giữ thiện chí.",
+        "why": "Sai: chấp nhận để giữ thiện chí bỏ qua điều khoản hợp đồng."
+      },
+      {
+        "key": "B",
+        "text": "Enforce the contract clause requiring named resources and demand immediate corrective staffing action.",
+        "text_vi": "Thực thi điều khoản hợp đồng yêu cầu named resources và đòi hành động bố trí nhân sự khắc phục ngay lập tức.",
+        "why": "Đúng: hợp đồng ràng buộc vendor duy trì nhân sự đã nêu tên nên phải thực thi điều khoản này."
+      },
+      {
+        "key": "C",
+        "text": "Assign internal resources temporarily to fill the gap and require the vendor to provide training for the new workers.",
+        "text_vi": "Tạm thời phân công nguồn lực nội bộ để lấp khoảng trống và yêu cầu vendor đào tạo cho những người mới.",
+        "why": "Sai: dùng nhân sự nội bộ thay thế làm vendor thoát nghĩa vụ hợp đồng."
+      },
+      {
+        "key": "D",
+        "text": "Negotiate with the vendor to minimize the duration of the experienced resource's absence from the project.",
+        "text_vi": "Thương lượng với vendor để giảm thời gian vắng mặt của nguồn lực có kinh nghiệm khỏi dự án.",
+        "why": "Sai: thương lượng giảm thời gian vắng là bỏ qua điều khoản đã ký."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi hợp đồng có điều khoản về nhân sự, PM thực thi điều khoản và yêu cầu vendor khắc phục ngay, thay vì chấp nhận hay bù từ nội bộ.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "resources-0255",
+    "domain": "resources",
+    "tags": [
+      "procurement",
+      "ethics",
+      "governance"
+    ],
+    "question": "A project sponsor wants to hire a contractor the company has used on past projects and has asked the project manager for an evaluation. Procurement governance requires an objective and auditable assessment of vendors to ensure fairness and compliance. The project manager needs to provide a judgment that avoids sponsor influence, personal bias, or subjective opinion. What should the project manager do?",
+    "question_vi": "Sponsor dự án muốn thuê một nhà thầu mà công ty đã dùng trong các dự án trước và đã yêu cầu project manager đánh giá. Governance mua sắm đòi hỏi việc đánh giá vendor phải khách quan và có thể kiểm toán để bảo đảm công bằng và tuân thủ. Project manager cần đưa ra nhận định tránh sự ảnh hưởng của sponsor, thiên vị cá nhân hoặc ý kiến chủ quan. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Apply key performance indicators (KPIs) from prior contracts as objective measures of vendor performance.",
+        "text_vi": "Áp dụng các chỉ số hiệu suất chính (KPI) từ các hợp đồng trước làm thước đo khách quan về hiệu suất của vendor.",
+        "why": "Sai: KPI hợp đồng cũ chỉ là một nguồn dữ liệu, không phải đánh giá có cấu trúc."
+      },
+      {
+        "key": "B",
+        "text": "Provide a recommendation based on past successful collaboration and familiarity with the preferred contractor.",
+        "text_vi": "Đưa ra đề xuất dựa trên sự hợp tác thành công trong quá khứ và sự quen thuộc với nhà thầu được ưa thích.",
+        "why": "Sai: dựa vào sự quen thuộc là thiên vị."
+      },
+      {
+        "key": "C",
+        "text": "Conduct a structured procurement evaluation using predefined selection criteria aligned with procurement policy.",
+        "text_vi": "Tiến hành đánh giá mua sắm có cấu trúc bằng các tiêu chí lựa chọn xác định trước, phù hợp với chính sách mua sắm.",
+        "why": "Đúng: tiêu chí xác định trước và đánh giá có cấu trúc, khách quan và kiểm toán được."
+      },
+      {
+        "key": "D",
+        "text": "Ask functional managers for informal feedback about the contractor’s responsiveness and technical reliability.",
+        "text_vi": "Hỏi các functional manager về phản hồi không chính thức về mức độ đáp ứng và độ tin cậy kỹ thuật của nhà thầu.",
+        "why": "Sai: ý kiến không chính thức mang tính chủ quan, không kiểm toán được."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi đánh giá nhà thầu cần khách quan và kiểm toán được, PM dùng đánh giá có cấu trúc với tiêu chí lựa chọn xác định trước theo chính sách mua sắm.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "resources-0256",
+    "domain": "resources",
+    "tags": [
+      "agile",
+      "team",
+      "retrospective"
+    ],
+    "question": "A project manager is working with a high-growth startup that allows flexible hours and remote work. During the latest retrospective, a team member mentioned that team velocity was higher when the team worked together in the project room. The project manager wants to address this without disrupting the team’s culture. What should the project manager do?",
+    "question_vi": "Một project manager đang làm việc với một startup tăng trưởng nhanh cho phép giờ làm linh hoạt và làm việc từ xa. Trong retrospective gần nhất, một thành viên nhóm cho biết velocity của nhóm cao hơn khi nhóm làm việc cùng nhau trong phòng dự án. Project manager muốn giải quyết điều này mà không phá vỡ văn hóa của nhóm. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gather team feedback and evaluate the impact of colocation on velocity.",
+        "text_vi": "Thu thập phản hồi của nhóm và đánh giá tác động của việc làm việc cùng địa điểm đối với velocity.",
+        "why": "Đúng: thu thập phản hồi và đánh giá dữ liệu trước khi thay đổi cách làm việc."
+      },
+      {
+        "key": "B",
+        "text": "Refine the product backlog to maintain current team flexibility and output.",
+        "text_vi": "Tinh chỉnh product backlog để duy trì sự linh hoạt và đầu ra hiện tại của nhóm.",
+        "why": "Sai: tinh chỉnh backlog không liên quan đến vấn đề làm việc cùng địa điểm."
+      },
+      {
+        "key": "C",
+        "text": "Propose to senior leaders that organizational remote work policies be revised.",
+        "text_vi": "Đề xuất với lãnh đạo cấp cao sửa đổi các chính sách làm việc từ xa của tổ chức.",
+        "why": "Sai: đề xuất đổi chính sách tổ chức là quá sớm khi chưa đánh giá."
+      },
+      {
+        "key": "D",
+        "text": "Update the team charter to require in-person collaboration during sprints.",
+        "text_vi": "Cập nhật team charter để yêu cầu cộng tác trực tiếp tại chỗ trong các sprint.",
+        "why": "Sai: ép làm tại chỗ phá vỡ văn hóa của nhóm."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi retrospective nêu một nhận xét, PM thu thập phản hồi của nhóm và đánh giá tác động trước khi áp đặt thay đổi.",
+    "source": "LMS PMA Process-80 2026-11-29"
   }
 ]

@@ -626,5 +626,285 @@
     "answer": "B",
     "pmi_reasoning": "EV = % hoàn thành × BAC = 60% × $30.000 = $18.000; đáp án D là BAC, đây là con số bẫy. Phạm vi: ECO Process - Plan and manage budget; PMBOK 6: Control Costs (EVM); PMBOK 7: Measurement.",
     "source": "LMS QuizPMA De3 2026-11-22"
+  },
+  {
+    "id": "finance-0017",
+    "domain": "finance",
+    "tags": [
+      "cost",
+      "risk",
+      "process"
+    ],
+    "question": "During detailed project planning, stakeholders emphasize that the proposed initiative carries significant uncertainty and multiple high-risk exposures. The sponsor, who must secure external financing, insists on presenting the lowest possible project cost to lenders to improve the chances of approval. Senior management expects the project manager to deliver a budget that anticipates potential risks. The project manager has to balance sponsor pressure with the responsibility to include adequate contingency in the budget baseline. What should the project manager do?",
+    "question_vi": "Trong giai đoạn lập kế hoạch dự án chi tiết, các stakeholder nhấn mạnh rằng sáng kiến đề xuất có nhiều bất định và nhiều rủi ro cao. Sponsor, người phải huy động vốn bên ngoài, khăng khăng trình bày chi phí dự án thấp nhất có thể cho các bên cho vay để tăng khả năng được duyệt. Ban lãnh đạo cấp cao kỳ vọng project manager lập ngân sách có tính đến các rủi ro tiềm ẩn. Project manager phải cân bằng giữa áp lực của sponsor và trách nhiệm đưa contingency đủ vào budget baseline. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Quantify a realistic contingency reserve and incorporate it into the budget plan.",
+        "text_vi": "Lượng hóa một contingency reserve thực tế và đưa vào kế hoạch ngân sách.",
+        "why": "Đúng: contingency reserve nằm trong cost baseline và thuộc thẩm quyền PM; PM chịu trách nhiệm lượng hóa và đưa vào kế hoạch dựa trên phân tích rủi ro."
+      },
+      {
+        "key": "B",
+        "text": "Explain to the sponsor the potential overruns, schedule delays, and scope impacts.",
+        "text_vi": "Giải thích cho sponsor về khả năng vượt chi phí, trễ tiến độ và tác động đến phạm vi.",
+        "why": "Sai: chỉ là truyền thông, không đưa con số contingency vào baseline."
+      },
+      {
+        "key": "C",
+        "text": "Develop justification for contingency reserves and present it to senior management for approval.",
+        "text_vi": "Xây dựng lập luận cho contingency reserve và trình lên ban lãnh đạo cấp cao để phê duyệt.",
+        "why": "Sai: contingency reserve không cần phê duyệt riêng; management reserve mới cần."
+      },
+      {
+        "key": "D",
+        "text": "Compare overruns in historical project budgets and determine whether contingencies were applied.",
+        "text_vi": "So sánh mức vượt ngân sách của các dự án trong quá khứ và xác định xem contingency có được áp dụng hay không.",
+        "why": "Sai: chỉ là phân tích dữ liệu quá khứ, chưa có hành động và chưa lượng hóa contingency."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Contingency reserve cho rủi ro đã nhận diện là một phần của cost baseline và thuộc thẩm quyền PM. Khi bị ép cắt chi phí nhưng dự án có nhiều rủi ro, PM lượng hóa contingency thực tế và đưa vào kế hoạch ngân sách.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "finance-0018",
+    "domain": "finance",
+    "tags": [
+      "training",
+      "cost",
+      "process"
+    ],
+    "question": "A construction company is executing a strategic project with a fixed budget. During project monitoring, the project manager identifies unexpected cost increases caused by excess use of materials. Further investigation reveals that two recently hired team members have been acquiring additional materials without following reporting procedures. What should the project manager have done to prevent this situation?",
+    "question_vi": "Một công ty xây dựng đang thực hiện dự án chiến lược với ngân sách cố định. Trong giám sát dự án, project manager phát hiện chi phí tăng bất ngờ do dùng vật liệu quá mức. Điều tra thêm cho thấy hai thành viên mới được tuyển đã mua thêm vật liệu mà không tuân theo quy trình báo cáo. Project manager lẽ ra đã phải làm gì để ngăn tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Documented the risk of material overuse in the project’s risk register and monitored it during execution.",
+        "text_vi": "Ghi nhận rủi ro dùng vật liệu quá mức vào risk register của dự án và theo dõi trong quá trình thực hiện.",
+        "why": "Sai: ghi rủi ro vào register không ngăn được hành vi do thiếu hiểu quy trình."
+      },
+      {
+        "key": "B",
+        "text": "Provided early training to team members on material handling procedures and cost reporting expectations.",
+        "text_vi": "Đào tạo sớm cho các thành viên nhóm về quy trình xử lý vật liệu và kỳ vọng báo cáo chi phí.",
+        "why": "Đúng: nguyên nhân là người mới chưa hiểu quy trình; đào tạo sớm là biện pháp phòng ngừa trực tiếp."
+      },
+      {
+        "key": "C",
+        "text": "Included a contingency reserve in the cost baseline to account for fluctuations in material usage.",
+        "text_vi": "Đưa contingency reserve vào cost baseline để bù cho biến động sử dụng vật liệu.",
+        "why": "Sai: contingency chỉ bù chi phí khi đã xảy ra, không ngăn được vấn đề."
+      },
+      {
+        "key": "D",
+        "text": "Prevented the assignment of new team members to ongoing strategic projects with limited budgets.",
+        "text_vi": "Ngăn việc phân công thành viên mới vào các dự án chiến lược đang chạy có ngân sách hạn chế.",
+        "why": "Sai: cấm người mới tham gia là phản ứng quá mức."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Với câu hỏi 'lẽ ra phải làm gì để ngăn' và nguyên nhân do thiếu hiểu quy trình, biện pháp phòng ngừa là đào tạo sớm cho thành viên mới về quy trình và kỳ vọng.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "finance-0019",
+    "domain": "finance",
+    "tags": [
+      "hybrid",
+      "cost",
+      "communication"
+    ],
+    "question": "A project manager is managing a hybrid project with a fixed time and fixed price agreement. The project manager is having difficulty getting the team to submit their time sheets. The feedback received from the team is that work will be delivered every two weeks, so no time sheets are required. However, the project manager needs the time sheets to complete a cost assessment of the project. What should the project manager do to ensure all team members submit their time sheets as required?",
+    "question_vi": "Một project manager đang quản lý dự án hybrid theo thỏa thuận thời gian cố định và giá cố định. Project manager gặp khó khăn trong việc yêu cầu nhóm nộp time sheet. Phản hồi từ nhóm là công việc sẽ được giao hai tuần một lần nên không cần time sheet. Tuy nhiên, project manager cần time sheet để hoàn thành đánh giá chi phí của dự án. Project manager nên làm gì để bảo đảm mọi thành viên nhóm nộp time sheet theo yêu cầu?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask the project management office (PMO) to ensure the team submits their time sheets.",
+        "text_vi": "Nhờ văn phòng quản lý dự án (PMO) bảo đảm nhóm nộp time sheet.",
+        "why": "Sai: nhờ PMO ép buộc, không giải quyết nguyên nhân hiểu lầm của nhóm."
+      },
+      {
+        "key": "B",
+        "text": "Send a weekly reminder to each team member notifying them to submit their time sheets.",
+        "text_vi": "Gửi lời nhắc hằng tuần cho từng thành viên nhóm để nhắc nộp time sheet.",
+        "why": "Sai: chỉ nhắc nhở mang tính cưỡng chế, không giúp nhóm hiểu lý do."
+      },
+      {
+        "key": "C",
+        "text": "Explain the impact of not submitting time sheets on the project's cost assessment.",
+        "text_vi": "Giải thích tác động của việc không nộp time sheet đối với đánh giá chi phí của dự án.",
+        "why": "Đúng: giải thích để nhóm hiểu tác động và tự tuân thủ."
+      },
+      {
+        "key": "D",
+        "text": "Change the submission frequency for the time sheets from biweekly to weekly.",
+        "text_vi": "Đổi tần suất nộp time sheet từ hai tuần một lần sang hằng tuần.",
+        "why": "Sai: đổi tần suất không giải quyết hiểu lầm về sự cần thiết của time sheet."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi nhóm không tuân thủ vì hiểu chưa đúng, PM giải thích tác động và mục đích để họ tự giác tuân thủ thay vì ép buộc.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "finance-0020",
+    "domain": "finance",
+    "tags": [
+      "risk",
+      "governance",
+      "process"
+    ],
+    "question": "The IT team lead requests using project reserves to cover updates and stresses their importance. The project sponsor states that approving the request would build goodwill with senior leaders. The finance manager stresses that reserves are part of the project baseline and cannot be diverted. The risk manager warns that approving the request would leave the project exposed to known threats. What should the project manager do?",
+    "question_vi": "Trưởng nhóm IT yêu cầu dùng reserve của dự án để chi cho các bản cập nhật và nhấn mạnh tầm quan trọng của chúng. Sponsor cho rằng phê duyệt yêu cầu này sẽ tạo thiện cảm với các lãnh đạo cấp cao. Quản lý tài chính nhấn mạnh reserve là một phần của baseline dự án và không thể bị chuyển mục đích. Quản lý rủi ro cảnh báo rằng phê duyệt yêu cầu sẽ khiến dự án bị phơi nhiễm trước các mối đe dọa đã biết. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Approve the request to satisfy leadership because the potential for risk in this project is minimal.",
+        "text_vi": "Phê duyệt yêu cầu để làm hài lòng lãnh đạo vì khả năng rủi ro của dự án này là tối thiểu.",
+        "why": "Sai: duyệt để làm hài lòng lãnh đạo và giả định rủi ro tối thiểu, trong khi quản lý rủi ro cảnh báo ngược lại."
+      },
+      {
+        "key": "B",
+        "text": "Deny the request and explain that reserves are allocated for identified project risks only.",
+        "text_vi": "Từ chối yêu cầu và giải thích rằng reserve chỉ được phân bổ cho các rủi ro đã nhận diện của dự án.",
+        "why": "Đúng: contingency dành cho rủi ro đã nhận diện và thuộc baseline, không được chuyển sang mục đích khác."
+      },
+      {
+        "key": "C",
+        "text": "Reallocate the reserves temporarily and restore them later if any risks materialize.",
+        "text_vi": "Tạm thời phân bổ lại reserve và khôi phục sau nếu có rủi ro xảy ra.",
+        "why": "Sai: chuyển tạm rồi bù sau làm dự án bị phơi nhiễm trước các mối đe dọa đã biết."
+      },
+      {
+        "key": "D",
+        "text": "Initiate a new project to update the company's internal IT systems security.",
+        "text_vi": "Khởi động một dự án mới để cập nhật bảo mật hệ thống IT nội bộ của công ty.",
+        "why": "Sai: không giải quyết trực tiếp yêu cầu hiện tại và là quyết định ngoài phạm vi (giải thích bổ sung)."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Reserve chỉ dùng cho các rủi ro đã nhận diện của dự án và thuộc baseline; PM từ chối dùng reserve cho mục đích khác và giải thích lý do, bất kể áp lực lấy lòng lãnh đạo.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "finance-0021",
+    "domain": "finance",
+    "tags": [
+      "cost",
+      "stakeholders",
+      "governance"
+    ],
+    "question": "A project manager reports that actual costs exceed the baseline by 20% during a mid-project review. The project sponsor is pressuring the project manager to reduce scope to save money, while the quality assurance lead warns this could increase defects. The finance manager urges a baseline reset to realign scope and schedule, but the client insists that all benefits must remain. What should the project manager do?",
+    "question_vi": "Project manager báo cáo rằng chi phí thực tế vượt baseline 20% trong buổi review giữa dự án. Sponsor đang gây áp lực để project manager cắt phạm vi nhằm tiết kiệm tiền, trong khi trưởng nhóm quality assurance cảnh báo điều này có thể làm tăng lỗi. Quản lý tài chính thúc giục reset baseline để cân chỉnh lại phạm vi và tiến độ, nhưng khách hàng khăng khăng mọi lợi ích phải được giữ lại. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reduce testing and scope immediately to cut costs, even if benefits are diluted.",
+        "text_vi": "Cắt giảm kiểm thử và phạm vi ngay lập tức để giảm chi phí, dù lợi ích bị suy giảm.",
+        "why": "Sai: cắt kiểm thử và phạm vi ngay có thể làm tăng lỗi và suy giảm lợi ích."
+      },
+      {
+        "key": "B",
+        "text": "Delay any reporting of cost overruns because savings are expected to appear later in the project life cycle.",
+        "text_vi": "Trì hoãn việc báo cáo vượt chi phí vì dự kiến sẽ có khoản tiết kiệm xuất hiện sau trong vòng đời dự án.",
+        "why": "Sai: che giấu việc vượt chi phí, thiếu minh bạch."
+      },
+      {
+        "key": "C",
+        "text": "Develop a corrective plan with stakeholders for a baseline reset, and protect critical project benefits.",
+        "text_vi": "Xây dựng kế hoạch khắc phục cùng các stakeholder cho việc reset baseline và bảo vệ các lợi ích quan trọng của dự án.",
+        "why": "Đúng: kế hoạch khắc phục cùng stakeholder, reset baseline qua kiểm soát thay đổi và bảo vệ lợi ích cốt lõi."
+      },
+      {
+        "key": "D",
+        "text": "Outline total project benefits and explain that project scope could be reduced with little consequence.",
+        "text_vi": "Phác thảo tổng lợi ích dự án và giải thích rằng phạm vi dự án có thể được cắt giảm mà ít hậu quả.",
+        "why": "Sai: cho rằng cắt phạm vi ít hậu quả là không có cơ sở."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi vượt chi phí lớn, PM xây dựng kế hoạch khắc phục cùng stakeholder, bao gồm reset baseline qua quy trình chính thức và bảo vệ các lợi ích cốt lõi.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "finance-0022",
+    "domain": "finance",
+    "tags": [
+      "cost",
+      "risk",
+      "stakeholders"
+    ],
+    "question": "A project manager conducts a Monte Carlo simulation for a project with high variability in cost estimates. The analysis shows that with the current baseline estimate, there is only a 50% probability of completing the project within budget. By adding 10% to the estimate, the probability of meeting the budget increases to 75%. The customer insists on keeping costs as low as possible, but the finance manager stresses that the project must not exceed the approved budget. What should the project manager do?",
+    "question_vi": "Một project manager thực hiện mô phỏng Monte Carlo cho một dự án có độ biến thiên cao trong các ước tính chi phí. Phân tích cho thấy với ước tính baseline hiện tại, chỉ có 50% xác suất hoàn thành dự án trong ngân sách. Nếu cộng thêm 10% vào ước tính, xác suất đạt ngân sách tăng lên 75%. Khách hàng khăng khăng giữ chi phí thấp nhất có thể, nhưng quản lý tài chính nhấn mạnh dự án không được vượt ngân sách đã duyệt. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Maintain the current baseline estimate and document the 50% probability in risk exposure.",
+        "text_vi": "Giữ ước tính baseline hiện tại và ghi nhận xác suất 50% vào mức độ phơi nhiễm rủi ro.",
+        "why": "Sai: chấp nhận mức rủi ro cao khi chưa hỏi các stakeholder."
+      },
+      {
+        "key": "B",
+        "text": "Present the simulation outcomes to key stakeholders and facilitate a decision on the appropriate baseline.",
+        "text_vi": "Trình bày kết quả mô phỏng cho các stakeholder chủ chốt và điều phối việc ra quyết định về baseline phù hợp.",
+        "why": "Đúng: mức chấp nhận rủi ro là quyết định của stakeholder; PM trình bày dữ liệu và điều phối quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Increase the cost baseline by 10%, which is fully justified with Monte Carlo simulation probability results.",
+        "text_vi": "Tăng cost baseline thêm 10%, điều được biện minh hoàn toàn bằng kết quả xác suất của mô phỏng Monte Carlo.",
+        "why": "Sai: PM tự quyết định tăng baseline mà không có đồng thuận của stakeholder."
+      },
+      {
+        "key": "D",
+        "text": "Propose a compromise baseline to satisfy both the customer and the finance manager.",
+        "text_vi": "Đề xuất một baseline thỏa hiệp để làm hài lòng cả khách hàng và quản lý tài chính.",
+        "why": "Sai: PM tự quyết thay stakeholder bằng một thỏa hiệp không dựa trên dữ liệu."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi cần đánh đổi giữa rủi ro và chi phí, PM trình bày kết quả phân tích cho các stakeholder chủ chốt và điều phối việc họ quyết định baseline, thay vì tự quyết.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "finance-0023",
+    "domain": "finance",
+    "tags": [
+      "procurement",
+      "cost",
+      "governance"
+    ],
+    "question": "At project initiation, a vendor provided a quote for the project's required services totaling US$100,000. As the project progressed, evolving requirements led to a revised statement of work and procurement process, resulting in a new vendor quote exceeding US$250,000. The project’s allocated contingency is insufficient to cover this significant increase, threatening both scope and budget. What is the project manager’s best course of action?",
+    "question_vi": "Khi khởi động dự án, một vendor đưa báo giá cho các dịch vụ cần thiết của dự án với tổng cộng 100.000 USD. Khi dự án tiến triển, các yêu cầu thay đổi dẫn đến sửa statement of work và quy trình mua sắm, cho ra một báo giá mới của vendor vượt 250.000 USD. Contingency được phân bổ cho dự án không đủ bù khoản tăng đáng kể này, đe dọa cả phạm vi và ngân sách. Hành động tốt nhất của project manager là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Restart procurement to identify alternative vendors or solutions meeting requirements and funding.",
+        "text_vi": "Khởi động lại mua sắm để tìm các vendor hoặc giải pháp thay thế đáp ứng yêu cầu và nguồn vốn.",
+        "why": "Sai: tốn thời gian và rủi ro, và không giải quyết nhu cầu vốn."
+      },
+      {
+        "key": "B",
+        "text": "Review and reassess contract type and procurement strategy for different risk or payment structures.",
+        "text_vi": "Rà soát và đánh giá lại loại hợp đồng và chiến lược mua sắm cho các cơ cấu rủi ro hoặc thanh toán khác.",
+        "why": "Sai: đổi loại hợp đồng không lấp được khoảng trống khoảng 150.000 USD."
+      },
+      {
+        "key": "C",
+        "text": "Proceed with vendor’s best offer, ensuring compliance with company procurement policies.",
+        "text_vi": "Tiến hành với đề nghị tốt nhất của vendor, bảo đảm tuân thủ chính sách mua sắm của công ty.",
+        "why": "Sai: vượt thẩm quyền và thiếu nguồn vốn để chấp nhận."
+      },
+      {
+        "key": "D",
+        "text": "Escalate the budget shortfall issue to the steering committee and request guidance or funding.",
+        "text_vi": "Leo thang vấn đề thiếu hụt ngân sách lên steering committee và yêu cầu hướng dẫn hoặc kinh phí.",
+        "why": "Đúng: thiếu hụt vượt contingency và thẩm quyền của PM, cần steering committee quyết định nguồn vốn."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi nhu cầu vốn vượt contingency và thẩm quyền của PM, PM leo thang lên steering committee để xin hướng dẫn hoặc kinh phí.",
+    "source": "LMS PMA Process-80 2026-11-29"
   }
 ]

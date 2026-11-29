@@ -3320,5 +3320,603 @@
     "answer": "A",
     "pmi_reasoning": "Yêu cầu tuân thủ mới trong agile thì trao đổi với PO để ưu tiên trong backlog, không tự giao việc.",
     "source": "LMS Hall3 2026-11-14"
+  },
+  {
+    "id": "scope-0085",
+    "domain": "scope",
+    "tags": [
+      "quality",
+      "process"
+    ],
+    "question": "A project manager working in a matrix organization is managing a project that is scheduled to be completed in one month. At a project meeting, the project manager was informed that the number of errors encountered in the software code was steadily increasing. During discussions with the development team lead, the project manager is told that this is normal when trying to stay on schedule. The development team is pressing to move on so that a deadline is not missed, but the project manager is concerned. What should the project manager do?",
+    "question_vi": "Một project manager làm việc trong tổ chức ma trận đang quản lý dự án dự kiến hoàn thành trong một tháng. Tại cuộc họp dự án, project manager được báo rằng số lỗi trong mã phần mềm đang tăng đều. Khi trao đổi với trưởng nhóm phát triển, project manager được cho biết điều này là bình thường khi cố gắng bám tiến độ. Nhóm phát triển đang thúc đẩy tiếp tục để không trễ deadline, nhưng project manager lo ngại. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the work breakdown structure (WBS) and extend the durations in the project schedule to allow more development time.",
+        "text_vi": "Cập nhật cấu trúc phân rã công việc (WBS) và kéo dài thời lượng trong lịch để có thêm thời gian phát triển.",
+        "why": "Sai: thay đổi WBS và lịch khi chưa có dữ liệu phân tích là hành động vội vàng."
+      },
+      {
+        "key": "B",
+        "text": "Direct the team to continue development to avoid missing the deadline, noting that the risk has been mitigated.",
+        "text_vi": "Chỉ đạo nhóm tiếp tục phát triển để tránh trễ deadline, ghi nhận rằng rủi ro đã được giảm nhẹ.",
+        "why": "Sai: phớt lờ vấn đề; số lỗi tăng chưa được kiểm chứng và rủi ro chưa hề được giảm nhẹ."
+      },
+      {
+        "key": "C",
+        "text": "Examine the quality metrics to determine if the project is complying with the documented quality requirements.",
+        "text_vi": "Kiểm tra các chỉ số chất lượng để xác định dự án có tuân thủ các yêu cầu chất lượng đã được ghi nhận hay không.",
+        "why": "Đúng: trước khi đổi lịch hay kế hoạch, phải kiểm tra dữ liệu chất lượng so với yêu cầu đã ghi trong kế hoạch."
+      },
+      {
+        "key": "D",
+        "text": "Submit a change request through the change control process to extend the deadline, allowing more time for development.",
+        "text_vi": "Gửi change request qua quy trình kiểm soát thay đổi để kéo dài deadline, cho thêm thời gian phát triển.",
+        "why": "Sai: xin kéo dài deadline khi chưa phân tích là hành động chưa có cơ sở."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi thấy xu hướng xấu nhưng chưa có dữ liệu, PM phải xem số liệu chất lượng (Control Quality) so với yêu cầu chất lượng đã ghi trong kế hoạch trước khi ra quyết định. Ý kiến 'bình thường' của team lead chưa được kiểm chứng.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0086",
+    "domain": "scope",
+    "tags": [
+      "scope",
+      "stakeholders",
+      "process"
+    ],
+    "question": "A technology company is preparing to finalize the scope baseline for a new data analytics platform. Previous email surveys produced vague responses, and stakeholders hold conflicting priorities regarding project scope. The product owner wants to secure alignment before project approval and avoid repeating ineffective techniques. What should the project manager do?",
+    "question_vi": "Một công ty công nghệ đang chuẩn bị chốt scope baseline cho một nền tảng phân tích dữ liệu mới. Các khảo sát qua email trước đó cho phản hồi mơ hồ, và các stakeholder có ưu tiên mâu thuẫn về phạm vi dự án. Product owner muốn đạt sự thống nhất trước khi dự án được phê duyệt và tránh lặp lại các kỹ thuật không hiệu quả. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Request that each stakeholder submit a ranked list of preferred deliverables for project inclusion.",
+        "text_vi": "Yêu cầu mỗi stakeholder gửi danh sách xếp hạng các deliverable mong muốn đưa vào dự án.",
+        "why": "Sai: danh sách xếp hạng riêng lẻ lặp lại kiểu thu thập không hiệu quả và không giải quyết xung đột ưu tiên."
+      },
+      {
+        "key": "B",
+        "text": "Facilitate a collaborative workshop to validate the scope and build consensus among stakeholders.",
+        "text_vi": "Điều phối một workshop hợp tác để xác nhận phạm vi và xây dựng đồng thuận giữa các stakeholder.",
+        "why": "Đúng: workshop trực tiếp giúp xác nhận phạm vi và đạt đồng thuận, tránh lặp lại khảo sát không hiệu quả."
+      },
+      {
+        "key": "C",
+        "text": "Ask the functional managers to provide deliverable lists for incorporation into the scope baseline.",
+        "text_vi": "Nhờ các functional manager cung cấp danh sách deliverable để đưa vào scope baseline.",
+        "why": "Sai: chỉ lấy ý kiến qua functional manager, bỏ qua các stakeholder khác."
+      },
+      {
+        "key": "D",
+        "text": "Finalize the scope statement based on sponsor direction and circulate it for stakeholder signatures.",
+        "text_vi": "Chốt scope statement theo chỉ đạo của sponsor và chuyển cho các stakeholder ký.",
+        "why": "Sai: chốt theo sponsor và bỏ qua stakeholder, không xây dựng đồng thuận."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi ưu tiên scope của stakeholder mâu thuẫn và các cách thu thập gián tiếp không hiệu quả, PM điều phối workshop hợp tác để xác nhận phạm vi và xây dựng đồng thuận.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0087",
+    "domain": "scope",
+    "tags": [
+      "scope",
+      "stakeholders",
+      "process"
+    ],
+    "question": "During scope planning meetings, the operations lead focuses on back-end stability, but the marketing manager demands early delivery of customer-facing features. The sponsor warns that the budget cannot support both directions at the same time. The project management office stresses the need for a balanced scope baseline. What should the project manager do?",
+    "question_vi": "Trong các buổi họp lập kế hoạch phạm vi, trưởng bộ phận vận hành tập trung vào độ ổn định của hệ thống back-end, còn giám đốc marketing đòi giao sớm các tính năng hướng tới khách hàng. Sponsor cảnh báo ngân sách không thể hỗ trợ cả hai hướng cùng lúc. Văn phòng quản lý dự án (PMO) nhấn mạnh cần có scope baseline cân bằng. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Approve marketing’s request because visible features provide early wins and increase stakeholder support.",
+        "text_vi": "Chấp thuận yêu cầu của marketing vì các tính năng nhìn thấy được tạo thành công sớm và tăng sự ủng hộ của stakeholder.",
+        "why": "Sai: chọn một bên mà không có tiêu chí khách quan, bỏ qua nhu cầu bên còn lại."
+      },
+      {
+        "key": "B",
+        "text": "Approve operation's request because supporting a stable infrastructure prevents failures and ensures quality.",
+        "text_vi": "Chấp thuận yêu cầu của vận hành vì hạ tầng ổn định ngăn ngừa lỗi và bảo đảm chất lượng.",
+        "why": "Sai: chọn một bên mà không có tiêu chí khách quan, bỏ qua nhu cầu bên còn lại."
+      },
+      {
+        "key": "C",
+        "text": "Facilitate prioritization with stakeholders using agreed-upon business criteria before finalizing the scope baseline.",
+        "text_vi": "Điều phối việc ưu tiên cùng các stakeholder bằng các tiêu chí kinh doanh đã thống nhất trước khi chốt scope baseline.",
+        "why": "Đúng: ưu tiên theo tiêu chí kinh doanh đã thống nhất, cùng stakeholder, cho ra scope baseline cân bằng trong ràng buộc ngân sách."
+      },
+      {
+        "key": "D",
+        "text": "Request additional funding, stressing the customer satisfaction that will result from the early features release.",
+        "text_vi": "Xin thêm kinh phí, nhấn mạnh sự hài lòng của khách hàng sẽ có khi phát hành sớm các tính năng.",
+        "why": "Sai: xin thêm tiền để thỏa mãn cả hai khi sponsor đã nói ngân sách không đủ, và chưa ưu tiên."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi yêu cầu cạnh tranh và ngân sách hạn chế, PM điều phối việc ưu tiên cùng stakeholder dựa trên tiêu chí kinh doanh đã thống nhất rồi mới chốt scope baseline.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0088",
+    "domain": "scope",
+    "tags": [
+      "scope",
+      "quality",
+      "process"
+    ],
+    "question": "A project has met its milestones and completed all workflows. The project sponsor requests confirmation that all deliverables meet the agreed-upon specifications and quality standards. The project manager needs to ensure that all acceptance criteria have been met. What should the project manager do?",
+    "question_vi": "Một dự án đã đạt các milestone và hoàn thành mọi luồng công việc. Sponsor đề nghị xác nhận rằng mọi deliverable đáp ứng các đặc tả và tiêu chuẩn chất lượng đã thỏa thuận. Project manager cần bảo đảm đã đáp ứng mọi tiêu chí chấp nhận. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Review the work breakdown structure (WBS) to ensure that all tasks were performed in the specified order.",
+        "text_vi": "Rà soát cấu trúc phân rã công việc (WBS) để bảo đảm mọi công việc được thực hiện theo thứ tự quy định.",
+        "why": "Sai: WBS chỉ liệt kê công việc theo phạm vi, không thể hiện thứ tự và không dùng để nghiệm thu."
+      },
+      {
+        "key": "B",
+        "text": "Review the project scope and requirements to confirm that all objectives have been achieved successfully.",
+        "text_vi": "Rà soát phạm vi và các yêu cầu của dự án để xác nhận mọi mục tiêu đã đạt thành công.",
+        "why": "Đúng: đối chiếu deliverable với phạm vi và yêu cầu đã duyệt để xác nhận đạt tiêu chí chấp nhận."
+      },
+      {
+        "key": "C",
+        "text": "Conduct a project retrospective to verify that objectives listed in the project management plan have been achieved.",
+        "text_vi": "Tổ chức retrospective dự án để xác minh các mục tiêu nêu trong kế hoạch quản lý dự án đã đạt.",
+        "why": "Sai: retrospective dùng để cải tiến, không phải để nghiệm thu."
+      },
+      {
+        "key": "D",
+        "text": "Meet with key stakeholders to gauge their satisfaction and obtain feedback on the project deliverables and outcomes.",
+        "text_vi": "Gặp các stakeholder chủ chốt để đo mức độ hài lòng và thu thập phản hồi về các deliverable và kết quả của dự án.",
+        "why": "Sai: đo mức độ hài lòng khác với kiểm tra tiêu chí chấp nhận."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Muốn xác nhận deliverable đạt yêu cầu và tiêu chí chấp nhận, PM đối chiếu với scope và requirements đã duyệt (Validate Scope).",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0089",
+    "domain": "scope",
+    "tags": [
+      "agile",
+      "adaptive-planning",
+      "value-driven-delivery"
+    ],
+    "question": "A project manager is working on launching a minimum viable product (MVP) for a new-to-market product. The team has successfully progressed to the third iteration out of a planned total of six. During the upcoming iteration planning meeting, the customer notifies the team that a competitor intends to release a similar product to theirs in the next quarter, beating them to market. How should the project manager address this competitive challenge?",
+    "question_vi": "Một project manager đang làm việc để ra mắt sản phẩm khả dụng tối thiểu (MVP) cho một sản phẩm mới trên thị trường. Nhóm đã tiến tới iteration thứ ba trong tổng số sáu iteration theo kế hoạch. Trong buổi lập kế hoạch iteration sắp tới, khách hàng thông báo rằng một đối thủ dự định phát hành sản phẩm tương tự vào quý tới, đến thị trường trước họ. Project manager nên xử lý thách thức cạnh tranh này như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Work with the product owner to see if adding resources can accelerate delivery without hurting quality.",
+        "text_vi": "Làm việc với product owner để xem việc thêm nguồn lực có thể đẩy nhanh giao hàng mà không ảnh hưởng chất lượng hay không.",
+        "why": "Sai: thêm người giữa chừng không chắc nhanh hơn và có thể ảnh hưởng chất lượng."
+      },
+      {
+        "key": "B",
+        "text": "Meet with the customer to review backlog priorities and defer noncritical features.",
+        "text_vi": "Họp với khách hàng để rà soát các ưu tiên backlog và hoãn các tính năng không quan trọng.",
+        "why": "Sai: gần đúng nhưng chưa đề cập việc xác định lại MVP và kế hoạch phát hành, chỉ làm việc với khách hàng."
+      },
+      {
+        "key": "C",
+        "text": "Facilitate a team workshop to identify the core features needed for early value delivery.",
+        "text_vi": "Điều phối một workshop của nhóm để xác định các tính năng cốt lõi cần cho việc giao giá trị sớm.",
+        "why": "Sai: chỉ có nhóm tham gia, thiếu khách hàng và product owner là những người quyết định giá trị và kế hoạch phát hành."
+      },
+      {
+        "key": "D",
+        "text": "Collaborate with stakeholders to redefine MVP scope and adjust the release plan to launch earlier.",
+        "text_vi": "Phối hợp với các stakeholder để xác định lại phạm vi MVP và điều chỉnh kế hoạch phát hành nhằm ra mắt sớm hơn.",
+        "why": "Đúng: phạm vi MVP và kế hoạch phát hành do các stakeholder cùng quyết định, nhờ vậy ra mắt sớm hơn."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi thị trường thay đổi và còn thời gian, PM cùng stakeholder (khách hàng, product owner) xác định lại phạm vi MVP và điều chỉnh release plan, chứ không chỉ quyết trong nội bộ nhóm.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0090",
+    "domain": "scope",
+    "tags": [
+      "agile",
+      "scope",
+      "adaptive-planning"
+    ],
+    "question": "An agile project team is midway through delivery of agreed-upon functionality across five sprints. During project execution, the product owner requests two additional features, significantly increasing story points. The sponsor insists the original schedule and budget must be met, and asks the scrum master to address scope pressure without disrupting the current iteration. What should the scrum master do?",
+    "question_vi": "Một nhóm dự án agile đang ở giữa việc giao các chức năng đã thỏa thuận qua năm sprint. Trong quá trình thực hiện, product owner yêu cầu thêm hai tính năng, làm tăng đáng kể số story point. Sponsor khăng khăng phải giữ đúng tiến độ và ngân sách ban đầu, và yêu cầu scrum master xử lý áp lực về phạm vi mà không làm gián đoạn iteration hiện tại. Scrum master nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Collaborate with the product owner to reprioritize backlog items, deferring lower-value features for future releases.",
+        "text_vi": "Phối hợp với product owner để ưu tiên lại các hạng mục backlog, hoãn các tính năng giá trị thấp hơn sang các bản phát hành tương lai.",
+        "why": "Đúng: đổi hạng mục giá trị thấp lấy giá trị cao trong ràng buộc cố định, không làm gián đoạn sprint hiện tại."
+      },
+      {
+        "key": "B",
+        "text": "Extend the number of planned sprints and update the release plan to accommodate the two requested features.",
+        "text_vi": "Kéo dài số sprint đã lên kế hoạch và cập nhật kế hoạch phát hành để đáp ứng hai tính năng được yêu cầu.",
+        "why": "Sai: kéo dài số sprint vi phạm ràng buộc tiến độ mà sponsor yêu cầu."
+      },
+      {
+        "key": "C",
+        "text": "Expand the project scope to reflect any backlog changes without revisiting current sprint commitments.",
+        "text_vi": "Mở rộng phạm vi dự án để phản ánh mọi thay đổi của backlog mà không xem lại cam kết của sprint hiện tại.",
+        "why": "Sai: mở rộng phạm vi mà không xem lại cam kết, bỏ qua ràng buộc cố định."
+      },
+      {
+        "key": "D",
+        "text": "Request additional project budget and assign more development tasks to accelerate work within the timeline.",
+        "text_vi": "Xin thêm ngân sách dự án và giao thêm nhiều nhiệm vụ phát triển để đẩy nhanh công việc trong khung thời gian.",
+        "why": "Sai: sponsor đã nói giữ nguyên ngân sách; thêm việc vào cũng gây quá tải cho nhóm."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi thêm việc mà ràng buộc tiến độ và ngân sách cố định, PM/scrum master cùng product owner ưu tiên lại backlog, hoãn tính năng giá trị thấp, không làm gián đoạn sprint hiện tại.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0091",
+    "domain": "scope",
+    "tags": [
+      "scope",
+      "stakeholders",
+      "process"
+    ],
+    "question": "Midway through execution of a manufacturing project, a business analyst discovers that two stakeholder groups submitted overlapping requirements. Duplicate work packages are already in process. The client insists on keeping both requirements in place because they were requested by different departments. The sponsor is frustrated about wasted resources, and the project management office warns that leaving the duplication could trigger audits. What should the project manager do?",
+    "question_vi": "Giữa giai đoạn thực hiện một dự án sản xuất, một business analyst phát hiện hai nhóm stakeholder đã gửi các yêu cầu trùng lặp. Các work package trùng đang được thực hiện. Khách hàng khăng khăng giữ cả hai yêu cầu vì chúng do các phòng ban khác nhau đề xuất. Sponsor bực bội vì lãng phí nguồn lực, và văn phòng quản lý dự án cảnh báo việc để trùng lặp có thể dẫn đến audit. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Retain both deliverables to avoid stakeholder conflict with the awareness that duplication might increase cost.",
+        "text_vi": "Giữ cả hai deliverable để tránh xung đột với stakeholder, biết rằng sự trùng lặp có thể làm tăng chi phí.",
+        "why": "Sai: giữ cả hai gây lãng phí và rủi ro audit."
+      },
+      {
+        "key": "B",
+        "text": "Remove one deliverable to reduce waste to realign the budget, then initiate a formal change request.",
+        "text_vi": "Loại bỏ một deliverable để giảm lãng phí và điều chỉnh lại ngân sách, rồi khởi động change request chính thức.",
+        "why": "Sai: PM tự bỏ một deliverable khi chưa thống nhất với stakeholder."
+      },
+      {
+        "key": "C",
+        "text": "Request a report from the business analyst detailing areas of overlap and suggesting requirements to remove.",
+        "text_vi": "Yêu cầu business analyst lập báo cáo chi tiết các điểm trùng lặp và đề xuất yêu cầu cần loại bỏ.",
+        "why": "Sai: chỉ yêu cầu báo cáo mà chưa đưa ra quyết định cùng stakeholder."
+      },
+      {
+        "key": "D",
+        "text": "Facilitate a meeting with stakeholders and adjust the work breakdown structure (WBS) accordingly.",
+        "text_vi": "Điều phối cuộc họp với các stakeholder và điều chỉnh cấu trúc phân rã công việc (WBS) cho phù hợp.",
+        "why": "Đúng: cùng stakeholder thống nhất rồi điều chỉnh WBS để loại bỏ sự trùng lặp."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi yêu cầu trùng lặp, PM họp stakeholder để thống nhất và điều chỉnh WBS, thay vì tự quyết hay giữ cả hai gây lãng phí.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0092",
+    "domain": "scope",
+    "tags": [
+      "agile",
+      "value-driven-delivery",
+      "schedule"
+    ],
+    "question": "A company is expanding its product manufacturing operations to a new country. The launch date has been fixed and widely communicated across the organization and stakeholders. However, the project team is uncertain whether there is sufficient time to complete all planned product features before the deadline. The project manager must ensure that the most critical functionalities are delivered on time without compromising quality. What should the project manager do next?",
+    "question_vi": "Một công ty đang mở rộng hoạt động sản xuất sản phẩm sang một quốc gia mới. Ngày ra mắt đã được cố định và thông báo rộng rãi trong tổ chức và đến các stakeholder. Tuy nhiên, nhóm dự án không chắc có đủ thời gian hoàn thành mọi tính năng sản phẩm đã lên kế hoạch trước deadline hay không. Project manager phải bảo đảm các chức năng quan trọng nhất được giao đúng hạn mà không ảnh hưởng chất lượng. Tiếp theo, project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Add resources to the project team to increase velocity and deliver more features.",
+        "text_vi": "Thêm nguồn lực vào nhóm dự án để tăng velocity và giao nhiều tính năng hơn.",
+        "why": "Sai: thêm người không bảo đảm tăng velocity ngay, và chưa xác định cái gì quan trọng nhất."
+      },
+      {
+        "key": "B",
+        "text": "Collaborate with the project team to estimate the minimum viable product (MVP) features.",
+        "text_vi": "Phối hợp với nhóm dự án để ước tính các tính năng của sản phẩm khả dụng tối thiểu (MVP).",
+        "why": "Đúng: xác định phần tối thiểu có giá trị để giao đúng hạn cố định."
+      },
+      {
+        "key": "C",
+        "text": "Reduce operations documentation significantly and finalize it after the product launch.",
+        "text_vi": "Cắt giảm đáng kể tài liệu vận hành và hoàn thiện sau khi ra mắt sản phẩm.",
+        "why": "Sai: cắt tài liệu vận hành ảnh hưởng chất lượng và khả năng vận hành."
+      },
+      {
+        "key": "D",
+        "text": "Escalate the schedule risk to executives and request a revised project deadline.",
+        "text_vi": "Báo cáo rủi ro tiến độ lên lãnh đạo và yêu cầu thay đổi deadline dự án.",
+        "why": "Sai: xin dời hạn khi chưa phân tích là quá sớm."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi ngày giao cố định và không kịp mọi tính năng, PM cùng nhóm xác định MVP, tức phần tối thiểu có giá trị, để giao đúng hạn.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0093",
+    "domain": "scope",
+    "tags": [
+      "quality",
+      "compliance",
+      "process"
+    ],
+    "question": "A project manager is leading a project to deliver a new product in a heavily regulated industry and must prioritize quality management practices. The project manager is considering the management of quality improvements. What should the project manager emphasize to ensure a focus on managing quality improvements?",
+    "question_vi": "Một project manager đang dẫn dắt dự án giao sản phẩm mới trong ngành được quản lý chặt chẽ và phải ưu tiên các thực hành quản lý chất lượng. Project manager đang cân nhắc việc quản lý các cải tiến chất lượng. Project manager nên nhấn mạnh điều gì để bảo đảm tập trung vào quản lý các cải tiến chất lượng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prioritize rapid product release and analyze consumer feedback to identify and execute the necessary quality improvements.",
+        "text_vi": "Ưu tiên phát hành sản phẩm nhanh và phân tích phản hồi của người tiêu dùng để xác định và thực hiện các cải tiến chất lượng cần thiết.",
+        "why": "Sai: ra mắt nhanh rồi mới sửa là rủi ro trong ngành quy định chặt."
+      },
+      {
+        "key": "B",
+        "text": "Implement a strategy of frequent quality audits and product defect tracking to identify and address any quality issues.",
+        "text_vi": "Triển khai chiến lược audit chất lượng thường xuyên và theo dõi lỗi sản phẩm để xác định và xử lý các vấn đề chất lượng.",
+        "why": "Sai: audit và theo dõi lỗi chỉ để phát hiện, không thiết lập nền tảng cho cải tiến."
+      },
+      {
+        "key": "C",
+        "text": "Streamline quality and compliance practices by delegating responsibility for quality control to a designated team member.",
+        "text_vi": "Tinh giản các thực hành chất lượng và tuân thủ bằng cách giao trách nhiệm kiểm soát chất lượng cho một thành viên được chỉ định.",
+        "why": "Sai: giao cho một người làm giảm sự tham gia của cả nhóm và không bảo đảm chất lượng."
+      },
+      {
+        "key": "D",
+        "text": "Establish clear quality metrics and targets for each project stage to ensure compliance with regulatory quality standards.",
+        "text_vi": "Thiết lập các chỉ số chất lượng và mục tiêu rõ ràng cho từng giai đoạn dự án để bảo đảm tuân thủ các tiêu chuẩn chất lượng theo quy định.",
+        "why": "Đúng: chỉ số và mục tiêu rõ ràng ở từng giai đoạn là nền tảng cho cải tiến chất lượng và tuân thủ quy định."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Trong ngành quy định chặt, quản lý chất lượng bắt đầu bằng việc thiết lập chỉ số chất lượng và mục tiêu rõ ràng cho từng giai đoạn để bảo đảm tuân thủ và cải tiến.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0094",
+    "domain": "scope",
+    "tags": [
+      "scope",
+      "artifacts",
+      "process"
+    ],
+    "question": "A project is in the early stages of planning. The project manager must define the project scope statement and weigh the expected value of the deliverables against the performance indices. What should the project manager do?",
+    "question_vi": "Một dự án đang ở giai đoạn đầu của lập kế hoạch. Project manager phải định nghĩa project scope statement và cân nhắc giá trị kỳ vọng của các deliverable so với các chỉ số hiệu suất. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Explain why some requested items must be excluded from the scope of the project.",
+        "text_vi": "Giải thích vì sao một số hạng mục được yêu cầu phải bị loại khỏi phạm vi dự án.",
+        "why": "Sai: đây là phần exclusions, không giúp đo giá trị."
+      },
+      {
+        "key": "B",
+        "text": "Provide detailed descriptions of all scope components so that exactly what is being included is clear.",
+        "text_vi": "Cung cấp mô tả chi tiết cho mọi thành phần phạm vi để làm rõ chính xác những gì được đưa vào.",
+        "why": "Sai: làm rõ phạm vi nhưng không liên kết với việc đo giá trị."
+      },
+      {
+        "key": "C",
+        "text": "Make all assumptions and constraints explicit so that the scope has a realistic foundation.",
+        "text_vi": "Nêu rõ mọi giả định và ràng buộc để phạm vi có nền tảng thực tế.",
+        "why": "Sai: cần cho scope statement nhưng không liên quan đến các chỉ số hiệu suất."
+      },
+      {
+        "key": "D",
+        "text": "Document the scope items in percentages to help measure how much expected value is achieved.",
+        "text_vi": "Ghi các hạng mục phạm vi theo tỷ lệ phần trăm để giúp đo mức độ giá trị kỳ vọng đạt được.",
+        "why": "Đúng: gán tỷ trọng % cho từng hạng mục phạm vi cho phép đo phần giá trị đã đạt và dùng với chỉ số hiệu suất như EV."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi cần gắn phạm vi với việc đo giá trị đạt được, PM gán tỷ trọng phần trăm cho từng hạng mục phạm vi để dùng với các chỉ số hiệu suất.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0095",
+    "domain": "scope",
+    "tags": [
+      "scope",
+      "predictive",
+      "artifacts"
+    ],
+    "question": "A consumer electronics company is planning a new product launch. The project team has completed the scope statement, but during a planning workshop, functional managers argue for moving directly into scheduling. The business analyst warns that the work breakdown structure (WBS) and some deliverables might not yet be fully captured. What should the project manager do in this scenario?",
+    "question_vi": "Một công ty điện tử tiêu dùng đang lên kế hoạch ra mắt sản phẩm mới. Nhóm dự án đã hoàn thành scope statement, nhưng trong một buổi workshop lập kế hoạch, các functional manager đề nghị chuyển ngay sang lập lịch. Business analyst cảnh báo rằng cấu trúc phân rã công việc (WBS) và một số deliverable có thể chưa được ghi nhận đầy đủ. Project manager nên làm gì trong tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Break down the project into the scheduled activities first and then derive the WBS from those tasks.",
+        "text_vi": "Phân rã dự án thành các hoạt động đã lập lịch trước rồi suy ra WBS từ các công việc đó.",
+        "why": "Sai: đảo ngược thứ tự; WBS phải có trước các hoạt động và lịch."
+      },
+      {
+        "key": "B",
+        "text": "Organize the WBS by the individual team members rather than by the deliverables to simplify assignments.",
+        "text_vi": "Tổ chức WBS theo từng thành viên nhóm thay vì theo deliverable để đơn giản hóa việc phân công.",
+        "why": "Sai: WBS phải theo deliverable, không theo người."
+      },
+      {
+        "key": "C",
+        "text": "Develop a deliverable‑oriented WBS and support the WBS dictionary to ensure clarity and completion.",
+        "text_vi": "Xây dựng WBS hướng deliverable và hỗ trợ WBS dictionary để bảo đảm sự rõ ràng và đầy đủ.",
+        "why": "Đúng: WBS hướng deliverable cùng WBS dictionary phải có trước khi lập lịch để bảo đảm đầy đủ."
+      },
+      {
+        "key": "D",
+        "text": "Use rolling wave planning to leave lower‑level WBS details and work packages until the next phase.",
+        "text_vi": "Dùng rolling wave planning để để lại các chi tiết WBS cấp thấp hơn và work package đến giai đoạn sau.",
+        "why": "Sai: rolling wave để chi tiết lại sau chưa cần thiết khi vấn đề là chưa đủ deliverable."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Sau khi có scope statement, PM xây dựng WBS hướng deliverable và WBS dictionary trước, rồi mới lập lịch.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0096",
+    "domain": "scope",
+    "tags": [
+      "scope",
+      "stakeholders",
+      "process"
+    ],
+    "question": "The project manager demonstrates a prototype to the customer halfway through a system development project. The customer notes that several key features are missing and escalates the issue to key stakeholders. The sponsor believes the project is being executed according to plan and that requirements were properly documented. The project team claims they have followed the approved scope baseline and work breakdown structure (WBS). Relevant stakeholders task the project manager with clarifying whether the customer’s concerns are justified and recommending next steps while protecting the project’s schedule, budget, and stakeholder relationships. What should the project manager do first?",
+    "question_vi": "Project manager trình diễn một nguyên mẫu cho khách hàng ở giữa dự án phát triển hệ thống. Khách hàng nhận xét rằng thiếu một số tính năng chính và leo thang vấn đề lên các stakeholder chủ chốt. Sponsor tin rằng dự án đang được thực hiện đúng kế hoạch và các yêu cầu đã được ghi nhận đúng. Nhóm dự án cho rằng họ đã làm theo scope baseline và cấu trúc phân rã công việc (WBS) đã duyệt. Các stakeholder liên quan giao project manager làm rõ liệu mối quan ngại của khách hàng có chính đáng hay không và đề xuất các bước tiếp theo, đồng thời bảo vệ tiến độ, ngân sách và quan hệ với stakeholder. Trước tiên, project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Work with the team to investigate why the features were not delivered despite appearing in the requirements documentation.",
+        "text_vi": "Làm việc với nhóm để điều tra vì sao các tính năng không được giao dù xuất hiện trong tài liệu yêu cầu.",
+        "why": "Sai: nghe hợp lý nhưng đã giả định các tính năng có trong yêu cầu, trong khi chưa kiểm tra baseline."
+      },
+      {
+        "key": "B",
+        "text": "Request additional budget and schedule contingency funding to incorporate the disputed features into the product design.",
+        "text_vi": "Xin thêm ngân sách và quỹ dự phòng tiến độ để đưa các tính năng đang tranh cãi vào thiết kế sản phẩm.",
+        "why": "Sai: quá sớm; chưa biết mối quan ngại có chính đáng hay không."
+      },
+      {
+        "key": "C",
+        "text": "Develop a change management plan to include the disputed features without delaying critical project milestones.",
+        "text_vi": "Xây dựng kế hoạch quản lý thay đổi để đưa các tính năng đang tranh cãi vào mà không làm chậm các milestone quan trọng.",
+        "why": "Sai: thêm tính năng khi chưa biết chúng có thuộc baseline hay không."
+      },
+      {
+        "key": "D",
+        "text": "Validate whether the missing features are included in the approved scope baseline and WBS deliverables.",
+        "text_vi": "Xác nhận xem các tính năng bị thiếu có nằm trong scope baseline và các deliverable WBS đã duyệt hay không.",
+        "why": "Đúng: trước khi chọn giải pháp phải xác định mối quan ngại có chính đáng không bằng cách đối chiếu scope baseline và WBS."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi tranh chấp về tính năng bị thiếu, bước đầu tiên là đối chiếu với scope baseline và WBS đã duyệt để biết mối quan ngại có chính đáng không, rồi mới chọn giải pháp.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0097",
+    "domain": "scope",
+    "tags": [
+      "scope",
+      "artifacts",
+      "team"
+    ],
+    "question": "A project team is eager to begin working on the schedule, now that the project scope statement is complete. In a scope planning meeting, the functional managers tell the project manager that staff need to stay focused on technical work. Meanwhile, the business analyst is concerned that not all scope has been captured. What should the project manager do next regarding the work breakdown structure (WBS)?",
+    "question_vi": "Nhóm dự án đang háo hức bắt đầu làm lịch, vì project scope statement đã hoàn tất. Trong một buổi họp lập kế hoạch phạm vi, các functional manager nói với project manager rằng nhân viên cần tập trung vào công việc kỹ thuật. Trong khi đó, business analyst lo ngại chưa nắm bắt hết phạm vi. Tiếp theo, project manager nên làm gì về cấu trúc phân rã công việc (WBS)?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Use the schedule development process to identify activities and then build the WBS from them later.",
+        "text_vi": "Dùng quy trình phát triển lịch để xác định các hoạt động rồi xây dựng WBS từ chúng sau.",
+        "why": "Sai: đảo ngược thứ tự; WBS phải có trước các hoạt động."
+      },
+      {
+        "key": "B",
+        "text": "Create the WBS from the scope statement and share it with the team during schedule development.",
+        "text_vi": "Tạo WBS từ scope statement và chia sẻ với nhóm trong quá trình phát triển lịch.",
+        "why": "Sai: không có sự tham gia của nhóm nên dễ bỏ sót công việc."
+      },
+      {
+        "key": "C",
+        "text": "Use a bottom‑up WBS approach in collaboration with the team to capture all scope efficiently.",
+        "text_vi": "Dùng cách tiếp cận WBS từ dưới lên (bottom-up) phối hợp với nhóm để nắm bắt toàn bộ phạm vi một cách hiệu quả.",
+        "why": "Đúng: bottom-up cùng nhóm giúp nắm bắt mọi công việc và dùng thời gian của nhóm hiệu quả."
+      },
+      {
+        "key": "D",
+        "text": "Use a top‑down WBS approach with functional managers to decompose the project into deliverables.",
+        "text_vi": "Dùng cách tiếp cận WBS từ trên xuống (top-down) với các functional manager để phân rã dự án thành các deliverable.",
+        "why": "Sai: functional manager khó thấy hết các công việc kỹ thuật chi tiết."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi lo ngại phạm vi chưa được nắm hết, PM dùng WBS bottom-up cùng nhóm; WBS luôn được lập trước khi lập lịch.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0098",
+    "domain": "scope",
+    "tags": [
+      "scope",
+      "process",
+      "predictive"
+    ],
+    "question": "A sponsor has met with key stakeholders to launch a high-profile project. The schedule and budget baselines have already been established with little flexibility. The project manager must ensure deliverables are completed on time, within budget, and to the required quality standards. The sponsor wants the project to start immediately with all essential project artifacts in place. What should the project manager do first?",
+    "question_vi": "Một sponsor đã gặp các stakeholder chủ chốt để khởi động một dự án có tính chất nổi bật. Các baseline về tiến độ và ngân sách đã được thiết lập với ít sự linh hoạt. Project manager phải bảo đảm các deliverable hoàn thành đúng hạn, trong ngân sách và đạt các tiêu chuẩn chất lượng yêu cầu. Sponsor muốn dự án bắt đầu ngay với mọi artifact thiết yếu của dự án đã sẵn sàng. Trước tiên, project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Schedule a meeting early in the project to design a stakeholder register for management and communication planning.",
+        "text_vi": "Lên lịch một cuộc họp sớm trong dự án để thiết kế stakeholder register phục vụ lập kế hoạch quản lý và giao tiếp.",
+        "why": "Sai: hợp lý trong initiating nói chung, nhưng đề nhấn mạnh giao đúng hạn, ngân sách, chất lượng với baseline đã có nên WBS ưu tiên hơn."
+      },
+      {
+        "key": "B",
+        "text": "Create a quality management plan to document quality standards, processes, and roles for quality assurance.",
+        "text_vi": "Tạo kế hoạch quản lý chất lượng để ghi nhận các tiêu chuẩn, quy trình và vai trò cho quality assurance.",
+        "why": "Sai: kế hoạch chất lượng phụ thuộc vào phạm vi đã được định nghĩa, nên không phải bước đầu tiên."
+      },
+      {
+        "key": "C",
+        "text": "Prepare a project management plan integrating all subsidiary plans into a comprehensive baseline for execution.",
+        "text_vi": "Chuẩn bị kế hoạch quản lý dự án tích hợp mọi kế hoạch phụ thành một baseline toàn diện để thực hiện.",
+        "why": "Sai: kế hoạch quản lý dự án tích hợp cần các kế hoạch phụ có trước."
+      },
+      {
+        "key": "D",
+        "text": "Develop a detailed work breakdown structure (WBS) to define scope and organize the project’s activities.",
+        "text_vi": "Xây dựng cấu trúc phân rã công việc (WBS) chi tiết để định nghĩa phạm vi và tổ chức các hoạt động của dự án.",
+        "why": "Đúng: theo lập luận của đề, WBS là artifact nền tảng định nghĩa phạm vi và tổ chức công việc khi baseline đã có."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi baseline đã có và cần bắt đầu ngay với các artifact thiết yếu, WBS là bước đầu tiên để định nghĩa phạm vi và tổ chức công việc, làm nền cho các kế hoạch khác.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0099",
+    "domain": "scope",
+    "tags": [
+      "quality",
+      "process"
+    ],
+    "question": "An environmental monitoring equipment manufacturer has initiated a project to develop a new diagnostic unit and is now midway through the execution phase. The team has completed assembly of the first production batch and is conducting final testing of the units. A recurring defect is appearing in 3 out of 20 units tested. The project team is uncertain how the defect might affect the batch and needs guidance. What should the project manager do?",
+    "question_vi": "Một nhà sản xuất thiết bị giám sát môi trường đã khởi động dự án phát triển một thiết bị chẩn đoán mới và hiện ở giữa giai đoạn thực hiện. Nhóm đã hoàn tất lắp ráp lô sản xuất đầu tiên và đang kiểm thử cuối cùng các thiết bị. Một lỗi lặp lại xuất hiện ở 3 trong 20 thiết bị được kiểm thử. Nhóm dự án không chắc lỗi có thể ảnh hưởng đến lô như thế nào và cần hướng dẫn. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Determine whether the improvements are necessary by reviewing adherence to the quality management plan.",
+        "text_vi": "Xác định các cải tiến có cần thiết hay không bằng cách rà soát mức độ tuân thủ kế hoạch quản lý chất lượng.",
+        "why": "Sai: mới rà soát quy trình, chưa đánh giá mức ảnh hưởng của lỗi lên lô hiện tại."
+      },
+      {
+        "key": "B",
+        "text": "Add the defect as a new item in the risk register and develop a cost-effective response plan to prevent recurrence.",
+        "text_vi": "Thêm lỗi này như một hạng mục mới vào risk register và xây dựng kế hoạch ứng phó hiệu quả về chi phí để ngăn tái diễn.",
+        "why": "Sai: lỗi đã xảy ra là issue, không phải risk."
+      },
+      {
+        "key": "C",
+        "text": "Revise the quality management plan to incorporate additional preventive measures for future production cycles.",
+        "text_vi": "Sửa kế hoạch quản lý chất lượng để đưa thêm các biện pháp phòng ngừa cho các chu kỳ sản xuất tương lai.",
+        "why": "Sai: hướng phòng ngừa cho tương lai, trong khi lỗi hiện tại chưa được đánh giá."
+      },
+      {
+        "key": "D",
+        "text": "Use inspections and statistical sampling to assess the defect and confirm compliance with quality requirements.",
+        "text_vi": "Dùng kiểm tra (inspection) và lấy mẫu thống kê để đánh giá lỗi và xác nhận tuân thủ các yêu cầu chất lượng.",
+        "why": "Đúng: chưa biết mức độ ảnh hưởng nên dùng kiểm tra và lấy mẫu thống kê để đánh giá và xác nhận tuân thủ yêu cầu chất lượng."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi lỗi đã xuất hiện và chưa rõ mức độ ảnh hưởng, PM dùng kiểm tra và lấy mẫu thống kê để đánh giá trước khi sửa quy trình cho tương lai; lỗi đã xảy ra là issue chứ không phải risk.",
+    "source": "LMS PMA Process-80 2026-11-29"
   }
 ]

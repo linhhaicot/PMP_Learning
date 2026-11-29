@@ -5208,5 +5208,1244 @@
     "answer": "B",
     "pmi_reasoning": "Với từ khóa 'systematic' và 'first': xác định đối tượng và cấu trúc trước, rồi mới chọn công cụ hay phương pháp chuyển giao. Phạm vi: ECO Business Environment - Manage project knowledge / Support organizational change; PMBOK 6: Manage Project Knowledge; PMBOK 7: Stakeholders.",
     "source": "LMS QuizPMA De4 2026-11-22"
+  },
+  {
+    "id": "governance-0133",
+    "domain": "governance",
+    "tags": [
+      "business-value",
+      "benefits",
+      "process"
+    ],
+    "question": "A project manager is finishing a project in a complex environment where the initial scope, timeline, and resources have evolved over time. The sponsor is requesting insights on the realization of benefits and the overall value delivered by the project. The project manager needs to calculate the value of the project outcomes, considering both the planned benefits and any additional value that may have emerged throughout the project life cycle. The project manager also needs to consider any challenges faced during execution, such as budget deviations, changes in scope, and varying stakeholder expectations. How should the project manager calculate the value of the project outcomes?",
+    "question_vi": "Một project manager đang kết thúc dự án trong môi trường phức tạp, nơi phạm vi, tiến độ và nguồn lực ban đầu đã thay đổi theo thời gian. Sponsor yêu cầu thông tin về việc hiện thực hóa lợi ích và tổng giá trị mà dự án mang lại. Project manager cần tính giá trị của kết quả dự án, xét cả lợi ích đã lập kế hoạch lẫn giá trị bổ sung phát sinh trong vòng đời dự án. Project manager cũng phải cân nhắc các thách thức trong quá trình thực hiện như lệch ngân sách, thay đổi phạm vi và kỳ vọng thay đổi của stakeholder. Project manager nên tính giá trị của kết quả dự án như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Evaluate both qualitative and quantitative project benefits, considering their alignment with the project's strategic goals.",
+        "text_vi": "Đánh giá cả lợi ích định tính và định lượng của dự án, xét sự phù hợp với mục tiêu chiến lược của dự án.",
+        "why": "Đúng: môi trường phức tạp nên giá trị gồm lợi ích định lượng, định tính và cả giá trị phát sinh ngoài kế hoạch, và phải đối chiếu với mục tiêu chiến lược."
+      },
+      {
+        "key": "B",
+        "text": "Calculate the tangible benefits and divide them by the total project expenses to measure the project's return on investment (ROI).",
+        "text_vi": "Tính các lợi ích hữu hình rồi chia cho tổng chi phí dự án để đo tỷ suất hoàn vốn (ROI) của dự án.",
+        "why": "Sai: bỏ qua lợi ích vô hình và giá trị phát sinh mà đề nêu rõ; ROI chỉ là một thước đo tài chính."
+      },
+      {
+        "key": "C",
+        "text": "Perform a retrospective financial analysis to assess whether the expected financial benefits were realized.",
+        "text_vi": "Thực hiện phân tích tài chính hồi cứu để đánh giá xem các lợi ích tài chính kỳ vọng có đạt được hay không.",
+        "why": "Sai: vẫn chỉ nhìn góc độ tài chính, không phản ánh toàn bộ giá trị."
+      },
+      {
+        "key": "D",
+        "text": "Compare the actual project outcomes with the initial budget to evaluate the project's financial performance.",
+        "text_vi": "So sánh kết quả thực tế của dự án với ngân sách ban đầu để đánh giá hiệu quả tài chính của dự án.",
+        "why": "Sai: baseline ban đầu đã thay đổi, và so với ngân sách là đo hiệu quả chi phí chứ không phải giá trị mang lại."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi hỏi về giá trị của kết quả dự án, tư duy PMI là đánh giá cả lợi ích định tính lẫn định lượng, đối chiếu với mục tiêu chiến lược, kể cả giá trị phát sinh ngoài kế hoạch. Bài học: đừng chọn ROI hay ngân sách một mình để đo giá trị.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0134",
+    "domain": "governance",
+    "tags": [
+      "benefits",
+      "value-driven-delivery",
+      "process"
+    ],
+    "question": "A large manufacturer of electronic devices releases regular product updates. The current project delivers outputs on schedule, but adoption metrics show customers are not using the new features. Stakeholders demand evidence of realized benefits. The project sponsor is criticizing the project manager for focusing on delivery rather than outcomes. What should the project manager do?",
+    "question_vi": "Một nhà sản xuất thiết bị điện tử lớn thường xuyên phát hành các bản cập nhật sản phẩm. Dự án hiện tại giao output đúng tiến độ, nhưng các chỉ số adoption cho thấy khách hàng không dùng các tính năng mới. Các stakeholder đòi bằng chứng về lợi ích đã đạt được. Sponsor chỉ trích project manager vì tập trung vào việc giao hàng thay vì kết quả (outcome). Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Provide earned value metrics as proof because the project is within budget and on schedule.",
+        "text_vi": "Cung cấp các chỉ số earned value làm bằng chứng vì dự án nằm trong ngân sách và đúng tiến độ.",
+        "why": "Sai: earned value đo tiến độ và chi phí (output), không chứng minh lợi ích; trả lời sai câu hỏi sponsor đặt ra."
+      },
+      {
+        "key": "B",
+        "text": "Clarify that benefit realization is the sponsor’s responsibility and outside project scope.",
+        "text_vi": "Làm rõ rằng việc hiện thực hóa lợi ích là trách nhiệm của sponsor và nằm ngoài phạm vi dự án.",
+        "why": "Sai: đùn đẩy trách nhiệm; PM có vai trò trong việc hiện thực hóa lợi ích."
+      },
+      {
+        "key": "C",
+        "text": "Provide testimonials from selected users as evidence of the value that is being delivered.",
+        "text_vi": "Cung cấp lời chứng thực của một số người dùng được chọn làm bằng chứng cho giá trị đang được mang lại.",
+        "why": "Sai: lời chứng thực của vài người dùng chỉ là giai thoại, không phải bằng chứng khách quan."
+      },
+      {
+        "key": "D",
+        "text": "Collaborate with stakeholders to analyze adoption gaps and adapt plans to improve benefits realization.",
+        "text_vi": "Phối hợp với các stakeholder để phân tích khoảng cách về adoption và điều chỉnh kế hoạch nhằm cải thiện việc hiện thực hóa lợi ích.",
+        "why": "Đúng: nguyên nhân gốc là khoảng cách giữa giao hàng và việc người dùng áp dụng; cần phân tích cùng stakeholder và điều chỉnh kế hoạch để thực sự tạo ra lợi ích."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Giao đúng hạn, đúng ngân sách không phải bằng chứng của giá trị. Khi adoption thấp, PM phải chuyển trọng tâm từ output sang outcome: cùng stakeholder phân tích khoảng cách và điều chỉnh kế hoạch để hiện thực hóa lợi ích.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0135",
+    "domain": "governance",
+    "tags": [
+      "process",
+      "business-value",
+      "artifacts"
+    ],
+    "question": "After analyzing performance metrics during project execution, the project manager realizes that some metrics offer misleading information about the project’s progress. Although a large number of deliverables have been completed, closer examination reveals that many of them were smaller, partial, or less important, and most of the more difficult tasks still remain. It will be critical to ensure more useful metrics for the remainder of the project. What should the project manager do?",
+    "question_vi": "Sau khi phân tích các chỉ số hiệu suất trong giai đoạn thực hiện dự án, project manager nhận ra một số chỉ số cho thông tin gây hiểu nhầm về tiến độ. Dù đã hoàn thành nhiều deliverable, xem xét kỹ thì thấy phần lớn là các deliverable nhỏ, dở dang hoặc ít quan trọng, và hầu hết các công việc khó hơn vẫn còn lại. Việc có các chỉ số hữu ích hơn cho phần còn lại của dự án là rất quan trọng. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Create shorter reporting periods so that all metrics are analyzed more frequently.",
+        "text_vi": "Tạo các kỳ báo cáo ngắn hơn để tất cả chỉ số được phân tích thường xuyên hơn.",
+        "why": "Sai: đo thường xuyên hơn một chỉ số sai thì kết quả vẫn sai."
+      },
+      {
+        "key": "B",
+        "text": "Revise the metrics to measure outcomes related to the project’s major goals.",
+        "text_vi": "Điều chỉnh các chỉ số để đo các kết quả liên quan đến các mục tiêu chính của dự án.",
+        "why": "Đúng: vấn đề nằm ở thứ đang được đo (đếm số deliverable); phải đổi sang chỉ số gắn với các mục tiêu chính của dự án."
+      },
+      {
+        "key": "C",
+        "text": "Supplement existing metrics with additional ones to gain a variety of perspectives.",
+        "text_vi": "Bổ sung thêm các chỉ số khác vào các chỉ số hiện có để có nhiều góc nhìn đa dạng.",
+        "why": "Sai: thêm chỉ số chỉ thêm nhiễu mà không sửa chỉ số đang gây hiểu nhầm."
+      },
+      {
+        "key": "D",
+        "text": "Ensure that the metrics prioritize measuring the project’s return on investment.",
+        "text_vi": "Đảm bảo các chỉ số ưu tiên đo tỷ suất hoàn vốn (ROI) của dự án.",
+        "why": "Sai: chỉ tập trung vào ROI là quá hẹp và không giải quyết vấn đề đo tiến độ."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi metric gây hiểu nhầm, PM sửa metric cho gắn với mục tiêu chính của dự án (outcome), chứ không đo thường xuyên hơn hay thêm metric cho đủ.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0136",
+    "domain": "governance",
+    "tags": [
+      "process",
+      "artifacts",
+      "knowledge-management"
+    ],
+    "question": "A project manager is developing a configuration management plan for a project that will produce a large amount of information. The project manager needs to sort this information into useful records that will identify what kind of information to track, where to store it, and how to control access to it. What should the project manager do?",
+    "question_vi": "Một project manager đang xây dựng kế hoạch quản lý cấu hình (configuration management plan) cho dự án sẽ tạo ra lượng thông tin lớn. Project manager cần phân loại thông tin này thành các hồ sơ hữu ích, xác định loại thông tin cần theo dõi, nơi lưu trữ và cách kiểm soát truy cập. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Provide detailed procedures for handling all possible types of information to prevent confusion and make it easier for the team to keep records.",
+        "text_vi": "Cung cấp quy trình chi tiết để xử lý mọi loại thông tin có thể có nhằm tránh nhầm lẫn và giúp nhóm giữ hồ sơ dễ dàng hơn.",
+        "why": "Sai: quy trình chi tiết cho mọi loại thông tin gây quá tải, khó thực hiện (không tailor)."
+      },
+      {
+        "key": "B",
+        "text": "Create a configuration management plan that outlines how to handle work performance data generated during project execution.",
+        "text_vi": "Tạo kế hoạch quản lý cấu hình nêu cách xử lý work performance data phát sinh trong quá trình thực hiện dự án.",
+        "why": "Đúng: configuration management plan xác định cách nhận diện, lưu trữ và kiểm soát thông tin cốt lõi của dự án như work performance data, vừa đủ cho nhu cầu dự án."
+      },
+      {
+        "key": "C",
+        "text": "Protect access to project records by defining control mechanisms that are strict enough to meet predictive life cycle governance requirements.",
+        "text_vi": "Bảo vệ quyền truy cập hồ sơ dự án bằng cách xác định các cơ chế kiểm soát đủ chặt để đáp ứng yêu cầu governance của vòng đời predictive.",
+        "why": "Sai: tự suy diễn dự án là predictive và áp kiểm soát chặt trong khi đề không yêu cầu; quá mức cần thiết."
+      },
+      {
+        "key": "D",
+        "text": "Specify the handling of informal communications artifacts such as emails and phone conversations that might otherwise be overlooked.",
+        "text_vi": "Quy định cách xử lý các artifact giao tiếp không chính thức như email và cuộc trò chuyện điện thoại vốn có thể bị bỏ sót.",
+        "why": "Sai: chỉ là một phần nhỏ của thông tin, không bao quát nhu cầu của kế hoạch."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Kế hoạch quản lý cấu hình nên tập trung vào thông tin cốt lõi của dự án (nhận diện, lưu trữ, kiểm soát truy cập), vừa đủ cho nhu cầu dự án; không cố bao phủ mọi thứ và không tự thêm yêu cầu kiểm soát.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0137",
+    "domain": "governance",
+    "tags": [
+      "agile",
+      "retrospective",
+      "process"
+    ],
+    "question": "After several iterations, the project manager feels that although the team is completing the work as planned, they are not entirely comfortable with some of the agile processes used in the project. When should the project manager talk about this and make adjustments?",
+    "question_vi": "Sau nhiều iteration, project manager cảm thấy rằng dù nhóm đang hoàn thành công việc theo kế hoạch, họ chưa hoàn toàn thoải mái với một số quy trình agile đang dùng trong dự án. Khi nào project manager nên bàn về việc này và điều chỉnh?",
+    "options": [
+      {
+        "key": "A",
+        "text": "At the next daily coordination meeting.",
+        "text_vi": "Tại cuộc họp điều phối hằng ngày kế tiếp.",
+        "why": "Sai: họp hằng ngày chỉ ngắn gọn về công việc, không phải nơi cải tiến quy trình."
+      },
+      {
+        "key": "B",
+        "text": "At the lessons learned workshop.",
+        "text_vi": "Tại buổi lessons learned workshop.",
+        "why": "Sai: lessons learned workshop thường diễn ra ở cuối dự án, quá muộn để điều chỉnh."
+      },
+      {
+        "key": "C",
+        "text": "At the next retrospective meeting.",
+        "text_vi": "Tại cuộc họp retrospective kế tiếp.",
+        "why": "Đúng: retrospective là sự kiện chính thức để nhóm xem lại và cải tiến quy trình."
+      },
+      {
+        "key": "D",
+        "text": "At the next iteration planning meeting.",
+        "text_vi": "Tại cuộc họp lập kế hoạch iteration kế tiếp.",
+        "why": "Sai: iteration planning là để lập kế hoạch công việc của iteration, không phải để cải tiến quy trình."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Trong agile, cải tiến quy trình được thực hiện tại retrospective sau mỗi iteration.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0138",
+    "domain": "governance",
+    "tags": [
+      "ethics",
+      "compliance",
+      "process"
+    ],
+    "question": "During an audit, reviewers discover inconsistent reporting of working hours across different teams. The sponsor suggests that the project manager minimize the reviewers' findings so executives remain confident. The client demands assurance that project status reports are accurate and reliable. What should the project manager do?",
+    "question_vi": "Trong một cuộc audit, các reviewer phát hiện việc báo cáo giờ làm việc giữa các nhóm không nhất quán. Sponsor gợi ý project manager giảm nhẹ các phát hiện của reviewer để lãnh đạo vẫn giữ được niềm tin. Khách hàng đòi được bảo đảm rằng các báo cáo trạng thái dự án chính xác và đáng tin cậy. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Downplay inconsistencies, citing a misunderstanding of reporting requirements.",
+        "text_vi": "Giảm nhẹ các điểm không nhất quán, viện dẫn việc hiểu nhầm yêu cầu báo cáo.",
+        "why": "Sai: thiếu trung thực, vi phạm Code of Ethics."
+      },
+      {
+        "key": "B",
+        "text": "Remove detailed hour tracking from the status report and replace it with a summary of completed tasks.",
+        "text_vi": "Bỏ phần theo dõi giờ chi tiết khỏi báo cáo trạng thái và thay bằng bản tóm tắt các công việc đã hoàn thành.",
+        "why": "Sai: che giấu thông tin thay vì làm báo cáo đáng tin cậy."
+      },
+      {
+        "key": "C",
+        "text": "Correct the inconsistencies, reconcile all reported hours, and update status reports for stakeholders.",
+        "text_vi": "Sửa các điểm không nhất quán, đối chiếu toàn bộ giờ đã báo cáo và cập nhật báo cáo trạng thái cho các stakeholder.",
+        "why": "Đúng: sửa dữ liệu gốc, đối chiếu giờ làm và cập nhật báo cáo là cách duy nhất làm báo cáo đáng tin cậy."
+      },
+      {
+        "key": "D",
+        "text": "Get a second expert opinion to go over the reporting inconsistencies.",
+        "text_vi": "Xin ý kiến của một chuyên gia thứ hai để rà soát các điểm không nhất quán trong báo cáo.",
+        "why": "Sai: trì hoãn, không sửa sai."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Theo Code of Ethics, PM phải trung thực. Khi dữ liệu báo cáo sai, hãy sửa và đối chiếu rồi cập nhật báo cáo; không che giấu, không bỏ thông tin, không trì hoãn.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0139",
+    "domain": "governance",
+    "tags": [
+      "closing",
+      "procurement",
+      "process"
+    ],
+    "question": "A project requiring major equipment rental is completing its final milestone two months early. The financial manager demands refunds for the unused portion of rental contracts. The project manager must ensure resources are properly released, and project closure is conducted in compliance with organizational and contractual procedures. What should the project manager do?",
+    "question_vi": "Một dự án cần thuê thiết bị lớn đang hoàn thành mốc cuối sớm hai tháng. Giám đốc tài chính yêu cầu hoàn tiền phần chưa sử dụng của các hợp đồng thuê. Project manager phải bảo đảm các nguồn lực được giải phóng đúng cách và việc đóng dự án tuân thủ các thủ tục của tổ chức và hợp đồng. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Document financial implications, release rented equipment formally, and update organizational process assets accordingly.",
+        "text_vi": "Ghi nhận các tác động tài chính, chính thức trả thiết bị thuê và cập nhật organizational process assets tương ứng.",
+        "why": "Sai: chưa kiểm tra điều khoản hợp đồng về chấm dứt sớm, trong khi việc hoàn tiền phụ thuộc vào đó."
+      },
+      {
+        "key": "B",
+        "text": "Conduct formal procurement closure, validate vendor acceptance, and confirm contract provisions for early termination.",
+        "text_vi": "Tiến hành đóng mua sắm chính thức, xác nhận việc nghiệm thu của vendor và xác nhận các điều khoản hợp đồng về chấm dứt sớm.",
+        "why": "Đúng: hoàn tiền phụ thuộc điều khoản hợp đồng; phải đóng mua sắm chính thức, xác nhận nghiệm thu và xác nhận điều khoản chấm dứt sớm."
+      },
+      {
+        "key": "C",
+        "text": "Involve the procurement and legal departments with finance’s refund request for resolution within contractual boundaries.",
+        "text_vi": "Đưa bộ phận mua sắm và pháp lý vào cùng yêu cầu hoàn tiền của tài chính để giải quyết trong phạm vi hợp đồng.",
+        "why": "Sai: chỉ đẩy vấn đề cho bộ phận khác mà PM chưa tự rà soát hợp đồng."
+      },
+      {
+        "key": "D",
+        "text": "Extend discussions with the vendors to evaluate renegotiation of contract terms and update cost forecasts appropriately.",
+        "text_vi": "Kéo dài các cuộc thảo luận với vendor để đánh giá việc đàm phán lại các điều khoản hợp đồng và cập nhật dự báo chi phí phù hợp.",
+        "why": "Sai: đàm phán lại khi chưa biết hợp đồng quy định gì là quá sớm."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi dự án đóng sớm và có hợp đồng liên quan, PM rà các điều khoản chấm dứt sớm và thực hiện đóng mua sắm chính thức trước khi đòi tiền hay đàm phán lại.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0140",
+    "domain": "governance",
+    "tags": [
+      "hybrid",
+      "framework",
+      "process"
+    ],
+    "question": "A project manager is leading a complex initiative involving both hardware and software components. The customer approved a detailed project plan based on a predictive model, which included a comprehensive Gantt chart and clearly defined involvement points. The software team suggests adopting agile practices to improve delivery speed and flexibility. What should the project manager do?",
+    "question_vi": "Một project manager đang dẫn dắt sáng kiến phức tạp gồm cả thành phần phần cứng và phần mềm. Khách hàng đã duyệt kế hoạch dự án chi tiết dựa trên mô hình predictive, gồm biểu đồ Gantt đầy đủ và các điểm tham gia được xác định rõ. Nhóm phần mềm đề xuất áp dụng các thực hành agile để cải thiện tốc độ và tính linh hoạt khi giao hàng. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Evaluate the most effective delivery approach to balance value and needs.",
+        "text_vi": "Đánh giá cách tiếp cận giao hàng hiệu quả nhất để cân bằng giữa giá trị và nhu cầu.",
+        "why": "Đúng: không đổi ngay mà đánh giá cách tiếp cận phù hợp (tailoring, có thể hybrid) cho từng phần."
+      },
+      {
+        "key": "B",
+        "text": "Switch to agile sprints to accelerate the delivery of the software components.",
+        "text_vi": "Chuyển sang các sprint agile để đẩy nhanh việc giao các thành phần phần mềm.",
+        "why": "Sai: chuyển sang agile ngay là vội vàng, chưa đánh giá."
+      },
+      {
+        "key": "C",
+        "text": "Instruct the team to follow the original Gantt chart without modifications.",
+        "text_vi": "Chỉ đạo nhóm làm theo biểu đồ Gantt ban đầu mà không điều chỉnh gì.",
+        "why": "Sai: cứng nhắc giữ Gantt, bỏ qua đề xuất hợp lý của team."
+      },
+      {
+        "key": "D",
+        "text": "Request that the sponsor reassess the customer engagement strategy and roles.",
+        "text_vi": "Đề nghị sponsor xem xét lại chiến lược và vai trò tương tác với khách hàng.",
+        "why": "Sai: đẩy cho sponsor một vấn đề không phải gốc rễ."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi có đề xuất đổi phương pháp, PM đánh giá và tailor cách tiếp cận (ví dụ hybrid cho phần cứng và phần mềm), không chuyển đổi ngay và cũng không giữ cứng kế hoạch.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0141",
+    "domain": "governance",
+    "tags": [
+      "compliance",
+      "change-control",
+      "process"
+    ],
+    "question": "A radar device manufacturer has revised their popular product and is getting ready to deliver it to a new customer. Before the product is shipped, the governing regulatory body issues new guidance for the certification of all radar devices, effective in the very near term. The customer insists that the radar devices they receive must meet all regulatory requirements and be safe to use. The customer demands a refund if the devices they receive are noncompliant. What should the project manager do?",
+    "question_vi": "Một nhà sản xuất thiết bị radar đã cải tiến sản phẩm phổ biến của mình và chuẩn bị giao cho khách hàng mới. Trước khi sản phẩm được vận chuyển, cơ quan quản lý ban hành hướng dẫn mới về chứng nhận cho mọi thiết bị radar, có hiệu lực trong thời gian rất gần. Khách hàng khăng khăng rằng các thiết bị radar họ nhận phải đáp ứng mọi yêu cầu quy định và an toàn khi sử dụng. Khách hàng đòi hoàn tiền nếu thiết bị nhận được không tuân thủ. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Review the contract with the customer and negotiate adjustments to scope, cost, and schedule to reflect the regulatory change.",
+        "text_vi": "Rà soát hợp đồng với khách hàng và thương lượng điều chỉnh phạm vi, chi phí và tiến độ để phản ánh thay đổi quy định.",
+        "why": "Sai: rà hợp đồng và thương lượng là việc làm sau khi có change request, không phải bước chính thức đưa thay đổi vào kế hoạch."
+      },
+      {
+        "key": "B",
+        "text": "Submit a formal change request to integrate the new regulatory requirements into the approved project plan before delivery.",
+        "text_vi": "Gửi change request chính thức để đưa các yêu cầu quy định mới vào kế hoạch dự án đã duyệt trước khi giao hàng.",
+        "why": "Đúng: yêu cầu quy định bắt buộc làm thay đổi baseline đã duyệt nên phải qua change request chính thức để đưa vào kế hoạch trước khi giao."
+      },
+      {
+        "key": "C",
+        "text": "Analyze the regulatory guidance with the compliance team, update the risk register, and initiate the change control process.",
+        "text_vi": "Phân tích hướng dẫn quy định cùng nhóm compliance, cập nhật risk register và khởi động quy trình kiểm soát thay đổi.",
+        "why": "Sai: gần đúng nhưng đây là yêu cầu chắc chắn, không phải rủi ro, nên cập nhật risk register không phải việc cốt lõi; B là hành động trực tiếp và đủ."
+      },
+      {
+        "key": "D",
+        "text": "Proceed with current delivery and extend warranty coverage while preparing a revised version that meets the new regulations.",
+        "text_vi": "Tiến hành giao hàng hiện tại và kéo dài bảo hành trong khi chuẩn bị phiên bản sửa đổi đáp ứng quy định mới.",
+        "why": "Sai: giao sản phẩm không tuân thủ, khách hàng có thể đòi hoàn tiền và vi phạm quy định."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Yêu cầu quy định mới và bắt buộc làm thay đổi baseline đã duyệt, nên PM gửi change request chính thức để đưa vào kế hoạch trước khi giao. Đừng biến nó thành rủi ro và đừng giao sản phẩm không tuân thủ.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0142",
+    "domain": "governance",
+    "tags": [
+      "closing",
+      "governance",
+      "process"
+    ],
+    "question": "A development team has finalized the last deliverable of a system integration project. Functional managers are insisting that the project manager release the team immediately so they can join a newly approved initiative with an aggressive start date. The project management office (PMO) reminds the project manager that several governance-mandated closure activities remain incomplete and insists on full compliance with governance and audit requirements. The sponsor emphasizes the urgency to begin the next project. What should the project manager do?",
+    "question_vi": "Một nhóm phát triển đã hoàn thành deliverable cuối cùng của dự án tích hợp hệ thống. Các functional manager khăng khăng yêu cầu project manager giải phóng nhóm ngay để họ tham gia sáng kiến mới được duyệt có ngày bắt đầu gấp. Văn phòng quản lý dự án (PMO) nhắc project manager rằng một số hoạt động đóng dự án bắt buộc theo governance vẫn chưa hoàn thành và đòi hỏi tuân thủ đầy đủ yêu cầu governance và audit. Sponsor nhấn mạnh tính cấp bách để bắt đầu dự án tiếp theo. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Release all project resources immediately to support the new initiative and then complete remaining closure activities.",
+        "text_vi": "Giải phóng ngay mọi nguồn lực dự án để hỗ trợ sáng kiến mới rồi mới hoàn tất các hoạt động đóng dự án còn lại.",
+        "why": "Sai: giải phóng nhóm trước khi đóng vi phạm governance và yêu cầu audit."
+      },
+      {
+        "key": "B",
+        "text": "Communicate to stakeholders that the opportunity to provide their final feedback and lessons learned is closing soon.",
+        "text_vi": "Thông báo cho các stakeholder rằng cơ hội đóng góp phản hồi cuối cùng và lessons learned sắp khép lại.",
+        "why": "Sai: chỉ thông báo về cơ hội phản hồi, không hoàn thành việc đóng dự án theo governance."
+      },
+      {
+        "key": "C",
+        "text": "Coordinate with the PMO to extend the project’s end date and ensure all compliance tasks are completed before closure.",
+        "text_vi": "Phối hợp với PMO để kéo dài ngày kết thúc dự án và bảo đảm hoàn tất mọi nhiệm vụ tuân thủ trước khi đóng.",
+        "why": "Sai: kéo dài ngày kết thúc dự án là không cần thiết, chỉ cần hoàn tất đóng dự án theo quy trình."
+      },
+      {
+        "key": "D",
+        "text": "Follow the governance process to formally close the project, obtain sponsor approval, and then release all resources.",
+        "text_vi": "Làm theo quy trình governance để chính thức đóng dự án, được sponsor phê duyệt, rồi mới giải phóng toàn bộ nguồn lực.",
+        "why": "Đúng: đóng dự án đúng quy trình governance, có sponsor phê duyệt, rồi mới giải phóng nguồn lực."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi đóng dự án, PM làm theo quy trình governance, được sponsor phê duyệt rồi mới giải phóng nguồn lực; áp lực từ dự án kế tiếp không thể thay thế yêu cầu tuân thủ.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0143",
+    "domain": "governance",
+    "tags": [
+      "hybrid",
+      "ethics",
+      "process"
+    ],
+    "question": "A project manager is working on a hybrid project. The burnup chart shows backlog growth outpacing delivery for several iterations. The sponsor insists that status reporting should remain green because the company executives prefer positive updates. The client complains the progress reporting is misleading. The project management office highlights that project governance requires accurate trend reporting. What should the project manager do?",
+    "question_vi": "Một project manager đang làm dự án hybrid. Biểu đồ burnup cho thấy backlog tăng nhanh hơn việc giao hàng trong nhiều iteration. Sponsor khăng khăng trạng thái báo cáo phải giữ màu xanh vì lãnh đạo công ty thích cập nhật tích cực. Khách hàng phàn nàn rằng báo cáo tiến độ gây hiểu nhầm. PMO nhấn mạnh governance dự án đòi hỏi báo cáo xu hướng chính xác. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Report green status to satisfy the sponsor and record backlog expansion risks in the risk register.",
+        "text_vi": "Báo cáo trạng thái xanh để làm hài lòng sponsor và ghi các rủi ro do backlog mở rộng vào risk register.",
+        "why": "Sai: báo cáo sai trạng thái để làm hài lòng sponsor, thiếu trung thực."
+      },
+      {
+        "key": "B",
+        "text": "Report yellow status, explain the backlog growth, and present corrective backlog refinement actions.",
+        "text_vi": "Báo cáo trạng thái vàng, giải thích sự tăng trưởng của backlog và trình bày các hành động khắc phục việc tinh chỉnh backlog.",
+        "why": "Đúng: báo trạng thái đúng thực tế kèm nguyên nhân và hành động khắc phục."
+      },
+      {
+        "key": "C",
+        "text": "Maintain green status and commit to adjustments after the project team has a chance to catch up.",
+        "text_vi": "Giữ trạng thái xanh và cam kết điều chỉnh sau khi nhóm dự án có cơ hội bắt kịp.",
+        "why": "Sai: giữ xanh gây hiểu nhầm cho tới khi nhóm bắt kịp."
+      },
+      {
+        "key": "D",
+        "text": "Maintain green status because the planned solution includes dozens of new resources dedicated to this project.",
+        "text_vi": "Giữ trạng thái xanh vì giải pháp dự kiến có hàng chục nguồn lực mới dành riêng cho dự án này.",
+        "why": "Sai: dựa trên nguồn lực chưa có để giữ xanh, không phản ánh thực tế."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi bị áp lực 'giữ xanh', PM báo cáo trạng thái đúng thực tế (yellow), giải thích nguyên nhân và đề xuất hành động khắc phục, theo Code of Ethics.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0144",
+    "domain": "governance",
+    "tags": [
+      "agile",
+      "retrospective",
+      "process"
+    ],
+    "question": "An agile project team finds it difficult to monitor the changes made to the product because its process is cumbersome and prone to errors. What should the project manager do to address the issue?",
+    "question_vi": "Một nhóm dự án agile thấy khó theo dõi các thay đổi đối với sản phẩm vì quy trình của họ cồng kềnh và dễ mắc lỗi. Project manager nên làm gì để giải quyết vấn đề?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Assign the responsibility for the process to a single person to ensure accountability in case of failure.",
+        "text_vi": "Giao trách nhiệm về quy trình cho một người duy nhất để bảo đảm trách nhiệm giải trình khi thất bại.",
+        "why": "Sai: giao cho một người không cải thiện bản thân quy trình, chỉ quy trách nhiệm."
+      },
+      {
+        "key": "B",
+        "text": "Use the next retrospective to assess the process’s effectiveness and decide if adjustments are necessary.",
+        "text_vi": "Dùng retrospective kế tiếp để đánh giá hiệu quả của quy trình và quyết định có cần điều chỉnh hay không.",
+        "why": "Đúng: retrospective là nơi nhóm tự đánh giá và điều chỉnh quy trình."
+      },
+      {
+        "key": "C",
+        "text": "Obtain the sponsor’s approval to discontinue the current process and accept the risk of removing it.",
+        "text_vi": "Xin sponsor chấp thuận ngừng quy trình hiện tại và chấp nhận rủi ro khi bỏ nó.",
+        "why": "Sai: bỏ quy trình khi chưa đánh giá là rủi ro không cần thiết."
+      },
+      {
+        "key": "D",
+        "text": "Secure funds to acquire a software-based solution that can speed up the process and reduce errors.",
+        "text_vi": "Đảm bảo kinh phí để mua giải pháp phần mềm có thể đẩy nhanh quy trình và giảm lỗi.",
+        "why": "Sai: mua phần mềm khi chưa hiểu nguyên nhân gốc rễ là vội vàng."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi quy trình của nhóm agile kém hiệu quả, PM để nhóm đánh giá và điều chỉnh qua retrospective trước khi quyết định công cụ hay thay đổi lớn.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0145",
+    "domain": "governance",
+    "tags": [
+      "business-value",
+      "stakeholders",
+      "process"
+    ],
+    "question": "A portfolio manager is navigating an increasingly competitive, volatile, and complex business environment. Senior management has asked the project manager to identify which innovative business initiatives should be prioritized within the portfolio. The sponsor stresses that initiatives must be selected for their ability to deliver long-term value, and stakeholders voice concerns about associated project risks and uncertainty. The project manager must guide the group toward a balanced decision. What should the project manager do?",
+    "question_vi": "Một portfolio manager đang điều hướng môi trường kinh doanh ngày càng cạnh tranh, biến động và phức tạp. Ban lãnh đạo cấp cao yêu cầu project manager xác định những sáng kiến kinh doanh đổi mới nào nên được ưu tiên trong portfolio. Sponsor nhấn mạnh các sáng kiến phải được chọn dựa trên khả năng mang lại giá trị dài hạn, và các stakeholder lo ngại về rủi ro và bất định liên quan của dự án. Project manager phải dẫn dắt nhóm đến một quyết định cân bằng. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Balance strategic alignment with the initiative's benefits, prioritizing alignment over stakeholder consensus on value.",
+        "text_vi": "Cân bằng giữa sự phù hợp chiến lược với lợi ích của sáng kiến, ưu tiên sự phù hợp hơn là đồng thuận của stakeholder về giá trị.",
+        "why": "Sai: gạt đồng thuận của stakeholder về giá trị, trong khi đề yêu cầu một quyết định cân bằng."
+      },
+      {
+        "key": "B",
+        "text": "Focus on assessing project achievability, ranking initiatives primarily by deliverability and execution feasibility.",
+        "text_vi": "Tập trung đánh giá tính khả thi của dự án, xếp hạng các sáng kiến chủ yếu theo khả năng giao hàng và tính khả thi thực hiện.",
+        "why": "Sai: xếp hạng theo khả năng thực hiện bỏ qua yếu tố giá trị dài hạn."
+      },
+      {
+        "key": "C",
+        "text": "Perform detailed portfolio risk analyses and then recommend initiatives with the lowest overall risk exposure.",
+        "text_vi": "Thực hiện phân tích rủi ro portfolio chi tiết rồi đề xuất các sáng kiến có mức độ phơi nhiễm rủi ro tổng thể thấp nhất.",
+        "why": "Sai: chọn rủi ro thấp nhất là né rủi ro, không phải tối đa hóa giá trị."
+      },
+      {
+        "key": "D",
+        "text": "Facilitate structured stakeholder ideation sessions to identify and define value components for each initiative.",
+        "text_vi": "Điều phối các buổi ideation có cấu trúc với stakeholder để xác định và định nghĩa các thành phần giá trị của từng sáng kiến.",
+        "why": "Đúng: PM dẫn dắt nhóm xác định các thành phần giá trị của từng sáng kiến; từ đó việc ưu tiên mới có căn cứ."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi chọn sáng kiến theo giá trị dài hạn, PM điều phối stakeholder cùng xác định các thành phần giá trị của từng sáng kiến trước, rồi mới ưu tiên có căn cứ và cân bằng.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0146",
+    "domain": "governance",
+    "tags": [
+      "compliance",
+      "change-control",
+      "process"
+    ],
+    "question": "A telecommunications company is working on a project that is nearing completion when a federal agency announces a new applicable compliance standard. The quality assurance lead insists that the project must be updated to comply with the new standard. The sponsor warns that resulting cost and schedule impacts would be severe. The client refuses acceptance without regulatory compliance. What should the project manager do next?",
+    "question_vi": "Một công ty viễn thông đang thực hiện dự án sắp hoàn thành thì một cơ quan liên bang công bố chuẩn tuân thủ mới có áp dụng. Trưởng nhóm quality assurance khăng khăng dự án phải được cập nhật để tuân thủ chuẩn mới. Sponsor cảnh báo tác động về chi phí và tiến độ sẽ rất nghiêm trọng. Khách hàng từ chối nghiệm thu nếu không tuân thủ quy định. Tiếp theo, project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Automate the compliance process to reduce human error and increase efficiency in compliance management.",
+        "text_vi": "Tự động hóa quy trình tuân thủ để giảm lỗi của con người và tăng hiệu quả quản lý tuân thủ.",
+        "why": "Sai: không xử lý yêu cầu cụ thể này đối với baseline hiện tại."
+      },
+      {
+        "key": "B",
+        "text": "Develop and implement training programs to educate employees about compliance requirements and best practices.",
+        "text_vi": "Xây dựng và triển khai các chương trình đào tạo để giáo dục nhân viên về yêu cầu tuân thủ và thực hành tốt nhất.",
+        "why": "Sai: đào tạo nhân viên không xử lý yêu cầu cụ thể này."
+      },
+      {
+        "key": "C",
+        "text": "Design a temporary workaround and modify practices for the next iteration that comply with the new standard.",
+        "text_vi": "Thiết kế một giải pháp tạm thời và điều chỉnh cách làm cho iteration tiếp theo để tuân thủ chuẩn mới.",
+        "why": "Sai: giải pháp tạm và để dành iteration sau không phù hợp khi dự án sắp xong và khách hàng sẽ không nghiệm thu."
+      },
+      {
+        "key": "D",
+        "text": "Process the requirement through change control with impact analysis for cost, schedule, and compliance.",
+        "text_vi": "Xử lý yêu cầu này qua kiểm soát thay đổi, kèm phân tích tác động về chi phí, tiến độ và tuân thủ.",
+        "why": "Đúng: yêu cầu mới làm thay đổi baseline nên phải qua change control kèm phân tích tác động."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Yêu cầu tuân thủ mới giữa chừng hoặc cuối dự án phải đi qua quy trình kiểm soát thay đổi với phân tích tác động về chi phí, tiến độ và tuân thủ.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0147",
+    "domain": "governance",
+    "tags": [
+      "closing",
+      "lessons-learned",
+      "process"
+    ],
+    "question": "Key stakeholders have determined that a complex project did not meet its objectives. The project manager must determine the reasons behind the project’s failure. What should the project manager do next?",
+    "question_vi": "Các stakeholder chủ chốt xác định rằng một dự án phức tạp không đạt được mục tiêu. Project manager phải xác định nguyên nhân dẫn đến thất bại của dự án. Tiếp theo, project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Conduct a postmortem analysis and document the findings to inform and improve future projects.",
+        "text_vi": "Tiến hành phân tích post-mortem và ghi lại các phát hiện để làm căn cứ và cải thiện các dự án tương lai.",
+        "why": "Đúng: mục đích là học hỏi, thông qua phân tích sau dự án và ghi lại phát hiện cho các dự án tương lai."
+      },
+      {
+        "key": "B",
+        "text": "Execute a root cause analysis to assign responsibility for the failure and reallocate resources to similar projects.",
+        "text_vi": "Thực hiện phân tích nguyên nhân gốc để quy trách nhiệm cho thất bại và phân bổ lại nguồn lực cho các dự án tương tự.",
+        "why": "Sai: ý định quy trách nhiệm đi ngược tinh thần học hỏi; mục tiêu là cải tiến, không phải đổ lỗi."
+      },
+      {
+        "key": "C",
+        "text": "Survey stakeholders for their opinions on the project’s failure and share the findings with the team.",
+        "text_vi": "Khảo sát ý kiến của các stakeholder về thất bại của dự án và chia sẻ kết quả với nhóm.",
+        "why": "Sai: chỉ thu thập ý kiến, thiếu phân tích."
+      },
+      {
+        "key": "D",
+        "text": "Ensure that the company’s next project is smaller and less complex, increasing the likelihood of success.",
+        "text_vi": "Bảo đảm dự án tiếp theo của công ty nhỏ hơn và ít phức tạp hơn, tăng khả năng thành công.",
+        "why": "Sai: né tránh vấn đề thay vì tìm hiểu nguyên nhân."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi dự án không đạt mục tiêu, PM thực hiện post-mortem và ghi lại lessons learned để cải thiện về sau; không quy trách nhiệm hay né vấn đề.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0148",
+    "domain": "governance",
+    "tags": [
+      "agile",
+      "communication",
+      "ethics"
+    ],
+    "question": "During a cross-functional team meeting, key stakeholders request that the project manager show a single overall status metric. Earned value metrics show schedule slippage, but agile velocity trends appear stable. The sponsor suggests that the project manager present only velocity, but the finance manager stresses that both sets of data must be disclosed to meet requirements. What should the project manager do?",
+    "question_vi": "Trong cuộc họp liên chức năng, các stakeholder chủ chốt yêu cầu project manager trình bày một chỉ số trạng thái tổng thể duy nhất. Các chỉ số earned value cho thấy tiến độ bị trượt, nhưng xu hướng velocity của agile có vẻ ổn định. Sponsor gợi ý project manager chỉ trình bày velocity, nhưng quản lý tài chính nhấn mạnh phải công bố cả hai bộ dữ liệu để đáp ứng yêu cầu. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Report only earned value results to comply with cost and schedule governance requirements.",
+        "text_vi": "Chỉ báo cáo kết quả earned value để tuân thủ yêu cầu governance về chi phí và tiến độ.",
+        "why": "Sai: bỏ một nguồn dữ liệu và không giải thích sự khác biệt."
+      },
+      {
+        "key": "B",
+        "text": "Prepare an integrated report that highlights only the positive values from both sets of data.",
+        "text_vi": "Chuẩn bị báo cáo tích hợp chỉ nêu bật các giá trị tích cực từ cả hai bộ dữ liệu.",
+        "why": "Sai: chọn lọc thông tin, thiếu trung thực."
+      },
+      {
+        "key": "C",
+        "text": "Focus on next steps to give stakeholders a clear understanding of the project's future direction.",
+        "text_vi": "Tập trung vào các bước tiếp theo để các stakeholder hiểu rõ hướng đi tương lai của dự án.",
+        "why": "Sai: né trình bày số liệu, thiếu minh bạch."
+      },
+      {
+        "key": "D",
+        "text": "Include both metrics in the report and explain the differences, risks, and corrective actions.",
+        "text_vi": "Đưa cả hai chỉ số vào báo cáo và giải thích các khác biệt, rủi ro và hành động khắc phục.",
+        "why": "Đúng: trung thực và đầy đủ; giải thích vì sao hai chỉ số khác nhau và đề xuất hành động khắc phục."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi hai chỉ số mâu thuẫn, PM báo cáo cả hai, giải thích sự khác biệt, rủi ro và hành động khắc phục; không chọn một chỉ số hay chỉ nêu mặt tích cực.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0149",
+    "domain": "governance",
+    "tags": [
+      "compliance",
+      "change-control",
+      "integration"
+    ],
+    "question": "A healthcare organization is in mid-project execution of their annual patient database system update when a key stakeholder raises concerns about new regulations regarding patient privacy protection. Compliance adherence and long-term patient trust are a priority, but implementing the new regulations would require design modifications that could increase costs and extend the timeline. The project has been running under a limited schedule and budget constraints with pressure from key stakeholders to demonstrate progress. What should the project manager do?",
+    "question_vi": "Một tổ chức y tế đang ở giữa giai đoạn thực hiện việc cập nhật hệ thống cơ sở dữ liệu bệnh nhân hằng năm thì một stakeholder chủ chốt nêu lo ngại về các quy định mới về bảo vệ quyền riêng tư của bệnh nhân. Việc tuân thủ và niềm tin dài hạn của bệnh nhân là ưu tiên, nhưng triển khai quy định mới sẽ đòi hỏi sửa đổi thiết kế có thể làm tăng chi phí và kéo dài tiến độ. Dự án đang chạy với ràng buộc tiến độ và ngân sách hạn chế, cùng áp lực từ các stakeholder chủ chốt phải chứng minh tiến độ. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Perform an earned value (EV) analysis to evaluate progress against performance baselines and objectives.",
+        "text_vi": "Thực hiện phân tích earned value (EV) để đánh giá tiến độ so với các performance baseline và mục tiêu.",
+        "why": "Sai: EV đo tiến độ hiện tại, không đánh giá tác động của một thay đổi cụ thể."
+      },
+      {
+        "key": "B",
+        "text": "Compare estimated versus actual impacts on scope, cost, and schedule deliverables to quantify benefits.",
+        "text_vi": "So sánh tác động ước tính và thực tế lên phạm vi, chi phí và tiến độ của các deliverable để lượng hóa lợi ích.",
+        "why": "Đúng: cần lượng hóa tác động của thay đổi lên cả ba ràng buộc phạm vi, chi phí, tiến độ để có cơ sở quyết định."
+      },
+      {
+        "key": "C",
+        "text": "Run Monte Carlo simulations to forecast potential risks, uncertainties, and expected performance outcomes.",
+        "text_vi": "Chạy mô phỏng Monte Carlo để dự báo các rủi ro, bất định và kết quả hiệu suất kỳ vọng.",
+        "why": "Sai: Monte Carlo dự báo xác suất tổng thể, không đánh giá tác động của một thay đổi cụ thể; phức tạp quá mức."
+      },
+      {
+        "key": "D",
+        "text": "Conduct detailed cost analytics to measure projected financial consequences across all project phases.",
+        "text_vi": "Thực hiện phân tích chi phí chi tiết để đo hậu quả tài chính dự kiến qua mọi giai đoạn dự án.",
+        "why": "Sai: chỉ phân tích một chiều (chi phí)."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi có thay đổi do quy định, PM đánh giá tác động đủ ba chiều phạm vi, chi phí, tiến độ để làm cơ sở quyết định, không dùng công cụ nặng hay chỉ nhìn một chiều.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0150",
+    "domain": "governance",
+    "tags": [
+      "change-control",
+      "integration",
+      "process"
+    ],
+    "question": "A project manager is assigned to a new project launched in a new country. A month into the project, they realize it is customary to take a week off to celebrate an upcoming holiday. This holiday was not accounted for in the project schedule, but HR confirms that resources will be unavailable that week. The project manager is concerned that ignoring the holiday could potentially breach labor laws. What should the project manager do?",
+    "question_vi": "Một project manager được giao một dự án mới triển khai ở một quốc gia mới. Một tháng sau khi dự án bắt đầu, họ nhận ra rằng theo phong tục sẽ nghỉ một tuần để mừng một kỳ nghỉ lễ sắp tới. Kỳ nghỉ này chưa được tính vào lịch dự án, nhưng HR xác nhận nguồn lực sẽ không có mặt trong tuần đó. Project manager lo ngại việc bỏ qua kỳ nghỉ có thể vi phạm luật lao động. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Recruit new resources who do not celebrate the holiday to work to maintain the original schedule.",
+        "text_vi": "Tuyển nguồn lực mới không ăn mừng kỳ nghỉ này để làm việc nhằm giữ lịch ban đầu.",
+        "why": "Sai: thay nguồn lực là phản ứng quá mức và không giải quyết vấn đề lịch."
+      },
+      {
+        "key": "B",
+        "text": "Request contingency funds to offer overtime pay to resources willing to work during the holiday.",
+        "text_vi": "Xin quỹ contingency để trả lương làm thêm giờ cho các nguồn lực sẵn sàng làm việc trong kỳ nghỉ.",
+        "why": "Sai: dùng contingency trả làm thêm giờ có thể vi phạm luật lao động và contingency dành cho rủi ro đã nhận diện."
+      },
+      {
+        "key": "C",
+        "text": "Hire a cultural expert to prepare a feasibility study of the ramifications of ignoring the national holiday.",
+        "text_vi": "Thuê một chuyên gia văn hóa lập nghiên cứu khả thi về hậu quả của việc bỏ qua kỳ nghỉ lễ quốc gia.",
+        "why": "Sai: tốn kém và thừa; vấn đề là thay đổi lịch cần được xử lý qua quy trình."
+      },
+      {
+        "key": "D",
+        "text": "Perform an integrated change control and impact analysis to determine a way forward.",
+        "text_vi": "Thực hiện kiểm soát thay đổi tích hợp và phân tích tác động để xác định hướng đi.",
+        "why": "Đúng: lịch bị thay đổi do sự kiện chưa lường trước nên cần integrated change control và phân tích tác động."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi một sự kiện chưa lường trước làm thay đổi lịch, PM thực hiện kiểm soát thay đổi tích hợp và phân tích tác động để xác định hướng đi, không tự xử lý rời rạc.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0151",
+    "domain": "governance",
+    "tags": [
+      "framework",
+      "adaptive-planning",
+      "predictive"
+    ],
+    "question": "A municipal government is undertaking a significant redevelopment project across a large city. Because of the scope and impact of the project, closing off the entire development area during construction is not feasible. The project manager needs to accommodate the city and the public during the construction phase of the project. Which approach should the project manager implement?",
+    "question_vi": "Chính quyền thành phố đang thực hiện một dự án tái phát triển lớn trên toàn thành phố. Do quy mô và tác động của dự án, việc đóng cửa toàn bộ khu vực phát triển trong thời gian thi công là không khả thi. Project manager cần đáp ứng nhu cầu của thành phố và công chúng trong giai đoạn thi công dự án. Project manager nên áp dụng cách tiếp cận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "An iterative approach to allow the team to adapt rapidly to changes in the project environment.",
+        "text_vi": "Cách tiếp cận iterative để nhóm thích ứng nhanh với các thay đổi trong môi trường dự án.",
+        "why": "Sai: iterative dùng để tinh chỉnh dần khi yêu cầu chưa rõ; đề không nói yêu cầu chưa rõ mà nhấn mạnh giao theo từng phần."
+      },
+      {
+        "key": "B",
+        "text": "A hybrid approach to allow for modularized deliverables and iterations on the project design phase.",
+        "text_vi": "Cách tiếp cận hybrid để cho phép các deliverable dạng mô-đun và các iteration trong giai đoạn thiết kế dự án.",
+        "why": "Sai: đề không mô tả hai phần tách biệt phù hợp cho hybrid."
+      },
+      {
+        "key": "C",
+        "text": "An incremental approach to adjust to the project environment and deliver the project value in phases.",
+        "text_vi": "Cách tiếp cận incremental để thích ứng với môi trường dự án và giao giá trị của dự án theo từng giai đoạn.",
+        "why": "Đúng: giao giá trị theo từng giai đoạn giúp thành phố và công chúng vẫn vận hành trong lúc thi công."
+      },
+      {
+        "key": "D",
+        "text": "A predictive approach to stabilize the project plan, adhere to regulatory oversight, and deliver value on a tight schedule.",
+        "text_vi": "Cách tiếp cận predictive để ổn định kế hoạch dự án, tuân thủ giám sát quy định và giao giá trị theo tiến độ chặt.",
+        "why": "Sai: predictive phù hợp khi mọi thứ ổn định, không đáp ứng nhu cầu giao theo phần."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi cần giao giá trị theo từng phần và hoạt động vẫn tiếp diễn, chọn incremental; iterative là tinh chỉnh dần khi yêu cầu chưa rõ.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0152",
+    "domain": "governance",
+    "tags": [
+      "knowledge-management",
+      "artifacts",
+      "team"
+    ],
+    "question": "The actions of a new project will be bound by the organization’s documented policies, standards, and procedures. The project manager needs to make these artifacts easily accessible for the team and to encourage team members to refer to them frequently for guidance. What should the project manager do?",
+    "question_vi": "Các hành động của một dự án mới sẽ bị ràng buộc bởi các chính sách, tiêu chuẩn và quy trình được ghi nhận của tổ chức. Project manager cần làm cho các artifact này dễ truy cập đối với nhóm và khuyến khích các thành viên tham chiếu chúng thường xuyên để được hướng dẫn. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Send reminder emails urging the team to review the project artifacts with instructions on where to find them.",
+        "text_vi": "Gửi email nhắc nhở thúc giục nhóm xem lại các artifact của dự án, kèm hướng dẫn nơi tìm chúng.",
+        "why": "Sai: chỉ là nhắc nhở, không làm cho tài liệu dễ truy cập hơn."
+      },
+      {
+        "key": "B",
+        "text": "Offer virtual collaboration tools to make it easier for team members to update policies and procedures in real-time.",
+        "text_vi": "Cung cấp các công cụ cộng tác ảo để các thành viên dễ dàng cập nhật chính sách và quy trình theo thời gian thực.",
+        "why": "Sai: chính sách và quy trình của tổ chức không do nhóm dự án tự sửa theo thời gian thực."
+      },
+      {
+        "key": "C",
+        "text": "Organize the documents on a central website that individual team members can access as often as needed.",
+        "text_vi": "Sắp xếp các tài liệu trên một website tập trung để từng thành viên có thể truy cập bất cứ khi nào cần.",
+        "why": "Đúng: yêu cầu cốt lõi là truy cập dễ và liên tục; một kho tập trung đáp ứng trực tiếp."
+      },
+      {
+        "key": "D",
+        "text": "Hold workshops on how to use the policies and procedures so the team can become familiar with them quickly.",
+        "text_vi": "Tổ chức các workshop về cách dùng chính sách và quy trình để nhóm nhanh chóng làm quen với chúng.",
+        "why": "Sai: workshop chỉ giúp làm quen một lần, không bảo đảm truy cập thường xuyên."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi cần nhóm truy cập dễ và tham chiếu thường xuyên các tài liệu chính sách, PM đặt chúng ở kho tập trung dễ truy cập; workshop hay nhắc nhở không thay thế được.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0153",
+    "domain": "governance",
+    "tags": [
+      "ethics",
+      "compliance",
+      "process"
+    ],
+    "question": "The project sponsor is pressuring the project manager to adjust defect metrics before the next executive review. The quality assurance lead warns that doing this would undermine transparency. The finance manager notes that manipulated data could trigger an audit. What should the project manager do?",
+    "question_vi": "Sponsor dự án đang gây áp lực để project manager điều chỉnh các chỉ số lỗi trước buổi review tiếp theo của lãnh đạo. Trưởng nhóm quality assurance cảnh báo làm vậy sẽ làm suy yếu tính minh bạch. Quản lý tài chính lưu ý rằng dữ liệu bị thao túng có thể dẫn đến audit. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Report metrics transparently, explaining issues and corrective actions, to preserve trust and compliance.",
+        "text_vi": "Báo cáo các chỉ số một cách minh bạch, giải thích các vấn đề và hành động khắc phục, để giữ niềm tin và tuân thủ.",
+        "why": "Đúng: báo cáo số liệu thật kèm nguyên nhân và hành động khắc phục, tuân thủ Code of Ethics."
+      },
+      {
+        "key": "B",
+        "text": "Modify the defect metrics to satisfy the sponsor, prioritizing optics over accuracy and audit credibility.",
+        "text_vi": "Sửa các chỉ số lỗi để làm hài lòng sponsor, ưu tiên hình thức hơn tính chính xác và uy tín khi audit.",
+        "why": "Sai: thao túng dữ liệu, vi phạm đạo đức và có thể bị audit."
+      },
+      {
+        "key": "C",
+        "text": "Delay reporting until project numbers improve, trading transparency for temporary executive comfort.",
+        "text_vi": "Trì hoãn báo cáo cho đến khi các con số của dự án cải thiện, đánh đổi tính minh bạch lấy sự thoải mái tạm thời của lãnh đạo.",
+        "why": "Sai: che giấu thông tin để chờ số liệu đẹp hơn."
+      },
+      {
+        "key": "D",
+        "text": "Adjust the defect metrics as requested by the sponsor, knowing that an audit would be inconclusive.",
+        "text_vi": "Điều chỉnh các chỉ số lỗi theo yêu cầu của sponsor, biết rằng audit sẽ không đưa ra kết luận.",
+        "why": "Sai: vẫn là thao túng dữ liệu dù cho rằng audit không kết luận được."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi bị yêu cầu chỉnh số liệu, PM từ chối và báo cáo số liệu thật kèm giải thích và hành động khắc phục, theo Code of Ethics.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0154",
+    "domain": "governance",
+    "tags": [
+      "closing",
+      "process"
+    ],
+    "question": "A project management office (PMO) is evaluating a project’s finances as the project nears completion. The finance department has confirmed that contractors have been paid and their contracts have been closed. The sponsor needs to know that the project can be closed and resources can be reassigned. What should the project manager do?",
+    "question_vi": "Một văn phòng quản lý dự án (PMO) đang đánh giá tài chính của dự án khi dự án gần hoàn thành. Phòng tài chính đã xác nhận các nhà thầu đã được thanh toán và hợp đồng của họ đã đóng. Sponsor cần biết dự án có thể đóng và các nguồn lực có thể được phân công lại hay không. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Work with the PMO to confirm stakeholders’ satisfaction with final project results.",
+        "text_vi": "Làm việc với PMO để xác nhận mức độ hài lòng của stakeholder với kết quả cuối cùng của dự án.",
+        "why": "Sai: chỉ là một phần của việc đóng dự án, chưa xác nhận toàn bộ deliverable và hồ sơ cuối."
+      },
+      {
+        "key": "B",
+        "text": "Ensure deliverables adhere to quality standards set forth in the project plan.",
+        "text_vi": "Bảo đảm các deliverable tuân thủ các tiêu chuẩn chất lượng nêu trong kế hoạch dự án.",
+        "why": "Sai: chất lượng đã được kiểm tra trước đó trong quá trình thực hiện; không phải điều kiện cuối để đóng."
+      },
+      {
+        "key": "C",
+        "text": "Calculate the project's net present value (NPV) as a measure of its success.",
+        "text_vi": "Tính giá trị hiện tại ròng (NPV) của dự án như một thước đo thành công.",
+        "why": "Sai: NPV là thước đo đầu tư, không phải điều kiện để đóng dự án."
+      },
+      {
+        "key": "D",
+        "text": "Verify that all project deliverables, including final financial reports, are complete.",
+        "text_vi": "Xác minh rằng mọi deliverable của dự án, gồm cả báo cáo tài chính cuối cùng, đã hoàn tất.",
+        "why": "Đúng: đóng dự án cần xác nhận mọi deliverable hoàn tất, gồm cả báo cáo tài chính cuối cùng."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Trước khi đóng dự án và giải phóng nguồn lực, PM xác minh mọi deliverable và hồ sơ cuối, gồm cả báo cáo tài chính, đã hoàn tất.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0155",
+    "domain": "governance",
+    "tags": [
+      "closing",
+      "stakeholders",
+      "communication"
+    ],
+    "question": "A pharmaceutical company has developed a product with known risks. Results from a clinical trial reveals significant adverse effects of health consequences among users. The project sponsor insists on shutting down the project immediately. What should the project manager do?",
+    "question_vi": "Một công ty dược đã phát triển một sản phẩm có các rủi ro đã biết. Kết quả thử nghiệm lâm sàng cho thấy tác dụng phụ bất lợi đáng kể về sức khỏe ở người dùng. Sponsor dự án khăng khăng đóng dự án ngay lập tức. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Discuss with senior management how to allocate remaining budget for other projects.",
+        "text_vi": "Thảo luận với ban lãnh đạo cấp cao về cách phân bổ ngân sách còn lại cho các dự án khác.",
+        "why": "Sai: quá sớm khi chưa thông báo cho stakeholder về việc đóng."
+      },
+      {
+        "key": "B",
+        "text": "Research the causes for the potential negative results and document the lessons learned.",
+        "text_vi": "Nghiên cứu nguyên nhân của các kết quả tiêu cực tiềm ẩn và ghi lại lessons learned.",
+        "why": "Sai: làm trong hoặc sau khi đóng, không phải bước đầu tiên."
+      },
+      {
+        "key": "C",
+        "text": "Initiate a development project for an alternative product without the known risks.",
+        "text_vi": "Khởi động một dự án phát triển sản phẩm thay thế không có các rủi ro đã biết.",
+        "why": "Sai: ngoài phạm vi và chưa có quyết định về sản phẩm thay thế."
+      },
+      {
+        "key": "D",
+        "text": "Communicate with key stakeholders regarding early closure plans and expectations.",
+        "text_vi": "Trao đổi với các stakeholder chủ chốt về kế hoạch đóng sớm và các kỳ vọng.",
+        "why": "Đúng: đóng sớm ảnh hưởng nhiều bên, thông báo kế hoạch đóng và kỳ vọng cho stakeholder là bước ưu tiên."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi dự án bị dừng sớm, PM trước hết trao đổi với các stakeholder chủ chốt về kế hoạch đóng sớm và kỳ vọng; lessons learned và các việc khác đến sau.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0156",
+    "domain": "governance",
+    "tags": [
+      "benefits",
+      "compliance",
+      "change-management"
+    ],
+    "question": "A project to update a cell phone model is in the execution phase when the project manager learns that a design modification might be required to comply with a new industry standard. The client notes that benefits should be evaluated only after feedback is obtained. Key stakeholders believe implementing the change could provide long-term benefits, but they have concerns that pursuing the modification now could cause cost overruns and schedule delays. Delaying the project could create compliance risks. What should the project manager do?",
+    "question_vi": "Một dự án cập nhật một mẫu điện thoại đang ở giai đoạn thực hiện thì project manager biết rằng có thể cần sửa thiết kế để tuân thủ một chuẩn ngành mới. Khách hàng lưu ý rằng lợi ích chỉ nên được đánh giá sau khi có phản hồi. Các stakeholder chủ chốt tin rằng thực hiện thay đổi có thể mang lại lợi ích dài hạn, nhưng lo ngại việc theo đuổi sửa đổi ngay bây giờ có thể gây vượt chi phí và chậm tiến độ. Trì hoãn dự án có thể tạo ra rủi ro tuân thủ. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Review project scope and objectives to assess compliance impacts, delivery risks, and alignment with organizational goals.",
+        "text_vi": "Rà soát phạm vi và mục tiêu của dự án để đánh giá tác động tuân thủ, rủi ro giao hàng và sự phù hợp với mục tiêu của tổ chức.",
+        "why": "Sai: đánh giá tác động chung nhưng chưa giải quyết bất đồng về lợi ích mà đề nêu."
+      },
+      {
+        "key": "B",
+        "text": "Identify measurable benefits such as cost savings, efficiency, revenue, or satisfaction, ensuring criteria for consistent evaluation.",
+        "text_vi": "Xác định các lợi ích đo được như tiết kiệm chi phí, hiệu quả, doanh thu hoặc sự hài lòng, bảo đảm có tiêu chí để đánh giá nhất quán.",
+        "why": "Đúng: để tranh luận về lợi ích có cơ sở, cần xác định các lợi ích đo được và tiêu chí đánh giá nhất quán."
+      },
+      {
+        "key": "C",
+        "text": "Review the cost management plan before requesting additional budget for compliance, aligning with project objectives.",
+        "text_vi": "Rà soát kế hoạch quản lý chi phí trước khi xin thêm ngân sách cho tuân thủ, cân chỉnh với mục tiêu của dự án.",
+        "why": "Sai: chưa có cơ sở để xin thêm ngân sách khi chưa đánh giá lợi ích."
+      },
+      {
+        "key": "D",
+        "text": "Measure projected ROI, comparing expected benefits with and without modification, validating assumptions.",
+        "text_vi": "Đo ROI dự kiến, so sánh lợi ích kỳ vọng khi có và không có sửa đổi, xác nhận các giả định.",
+        "why": "Sai: chỉ nhìn góc độ tài chính, thiếu tiêu chí đánh giá nhất quán."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi bất đồng về lợi ích của một thay đổi, PM xác định các lợi ích đo được cùng tiêu chí đánh giá nhất quán để các bên tranh luận có cơ sở.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0157",
+    "domain": "governance",
+    "tags": [
+      "compliance",
+      "stakeholders",
+      "quality"
+    ],
+    "question": "A healthcare organization is developing a product subject to regulations that protect patient information. The client is pushing for early product delivery, but the organization is unexpectedly short-staffed. The project sponsor supports accelerating the schedule to appease the client. The quality assurance manager warns that experienced staff is necessary to meet acceptance criteria as specified in the project plan. What should the project manager do?",
+    "question_vi": "Một tổ chức y tế đang phát triển sản phẩm chịu sự điều chỉnh của các quy định bảo vệ thông tin bệnh nhân. Khách hàng đang thúc ép giao sản phẩm sớm, nhưng tổ chức bất ngờ thiếu nhân sự. Sponsor dự án ủng hộ việc đẩy nhanh tiến độ để làm hài lòng khách hàng. Quản lý quality assurance cảnh báo cần có nhân sự giàu kinh nghiệm để đáp ứng các tiêu chí chấp nhận như quy định trong kế hoạch dự án. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the compliance framework, outlining the procedures needed to meet regulatory requirements with new staffing information.",
+        "text_vi": "Cập nhật khung tuân thủ, nêu các quy trình cần thiết để đáp ứng yêu cầu quy định với thông tin nhân sự mới.",
+        "why": "Sai: chỉ cập nhật khung tuân thủ mà không giải quyết áp lực tiến độ và thiếu nhân sự."
+      },
+      {
+        "key": "B",
+        "text": "Hire temporary contractors to fill the empty staff positions and incentivize them to meet the accelerated schedule.",
+        "text_vi": "Thuê các nhà thầu tạm thời để lấp các vị trí trống và khuyến khích họ đáp ứng tiến độ được đẩy nhanh.",
+        "why": "Sai: nhà thầu tạm thời thiếu kinh nghiệm không bảo đảm đạt tiêu chí chấp nhận và quy định."
+      },
+      {
+        "key": "C",
+        "text": "Maintain the original schedule, communicate and collaborate with stakeholders to mitigate risks, and adhere to compliance requirements.",
+        "text_vi": "Giữ tiến độ ban đầu, trao đổi và phối hợp với các stakeholder để giảm nhẹ rủi ro và tuân thủ các yêu cầu quy định.",
+        "why": "Đúng: không hy sinh tuân thủ; trao đổi và phối hợp với stakeholder để giảm rủi ro."
+      },
+      {
+        "key": "D",
+        "text": "Prioritize tasks most important in meeting the accelerated schedule and rank the tasks related to regulatory compliance secondary.",
+        "text_vi": "Ưu tiên các công việc quan trọng nhất để đáp ứng tiến độ được đẩy nhanh và xếp các công việc tuân thủ quy định ở mức thứ yếu.",
+        "why": "Sai: hạ ưu tiên tuân thủ là vi phạm quy định bảo vệ dữ liệu."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi có áp lực rút ngắn tiến độ nhưng có quy định bắt buộc, PM giữ tuân thủ, giữ tiến độ ban đầu và trao đổi với stakeholder để giảm rủi ro.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0158",
+    "domain": "governance",
+    "tags": [
+      "ethics",
+      "communication",
+      "schedule"
+    ],
+    "question": "A project manager is tasked with reporting the current status of a major project at an upcoming review meeting. Two critical milestones were delayed by four weeks. The sponsor insists the overall project status should remain green until after the major executive demonstration scheduled for ten days. What should the project manager do?",
+    "question_vi": "Một project manager được giao báo cáo trạng thái hiện tại của một dự án lớn tại buổi review sắp tới. Hai milestone quan trọng đã bị chậm bốn tuần. Sponsor khăng khăng trạng thái tổng thể của dự án phải giữ màu xanh cho đến sau buổi trình diễn trước lãnh đạo dự kiến sau mười ngày. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Report yellow status, explain the schedule variances, and present corrective recovery measures.",
+        "text_vi": "Báo cáo trạng thái vàng, giải thích các chênh lệch tiến độ và trình bày các biện pháp phục hồi khắc phục.",
+        "why": "Đúng: báo trạng thái đúng thực tế, giải thích chênh lệch và đưa biện pháp phục hồi."
+      },
+      {
+        "key": "B",
+        "text": "Report red status and suspend project activities until a revised baseline is formally approved.",
+        "text_vi": "Báo cáo trạng thái đỏ và tạm dừng các hoạt động dự án cho đến khi baseline sửa đổi được chính thức duyệt.",
+        "why": "Sai: quá mức khi chưa cần dừng dự án."
+      },
+      {
+        "key": "C",
+        "text": "Maintain a green status to satisfy the sponsor and disclose the delays after the executive demonstration.",
+        "text_vi": "Giữ trạng thái xanh để làm hài lòng sponsor và công bố các chậm trễ sau buổi trình diễn trước lãnh đạo.",
+        "why": "Sai: thiếu trung thực, che giấu chậm trễ để làm hài lòng sponsor."
+      },
+      {
+        "key": "D",
+        "text": "Address the delay with the team in the upcoming sprint retrospective meeting to identify the cause.",
+        "text_vi": "Giải quyết việc chậm trễ với nhóm tại buổi sprint retrospective sắp tới để xác định nguyên nhân.",
+        "why": "Sai: chỉ bàn trong nội bộ, không giải quyết việc báo cáo và vẫn che giấu với buổi review sắp tới."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi tiến độ trễ và sponsor đòi giữ xanh, PM báo cáo trạng thái đúng thực tế (yellow), giải thích chênh lệch và đưa biện pháp phục hồi; không che giấu hay trì hoãn.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0159",
+    "domain": "governance",
+    "tags": [
+      "framework",
+      "process",
+      "business-environment"
+    ],
+    "question": "A public utility company needs to add generation and transmission infrastructure to serve its growing customer base. The project manager needs to evaluate the project to determine what is required for its successful execution. The sponsor insists that total cost should be used to determine the project requirements. The customer stresses that the magnitude of the project demands a more closely examined approach. What should the project manager do?",
+    "question_vi": "Một công ty điện lực công ích cần bổ sung hạ tầng phát điện và truyền tải để phục vụ cơ sở khách hàng đang tăng. Project manager cần đánh giá dự án để xác định những gì cần có để thực hiện thành công. Sponsor khăng khăng dùng tổng chi phí để xác định các yêu cầu của dự án. Khách hàng nhấn mạnh quy mô của dự án đòi hỏi cách tiếp cận được xem xét kỹ hơn. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Identify major complexity variables and include them in the project charter.",
+        "text_vi": "Xác định các biến phức tạp chính và đưa chúng vào project charter.",
+        "why": "Sai: chỉ xét một chiều (độ phức tạp), và charter không phải nơi phân loại dự án."
+      },
+      {
+        "key": "B",
+        "text": "Assess stakeholder numbers and their familiarity with organizational goals.",
+        "text_vi": "Đánh giá số lượng stakeholder và mức độ họ hiểu các mục tiêu của tổ chức.",
+        "why": "Sai: chỉ là một yếu tố, không đánh giá toàn bộ dự án."
+      },
+      {
+        "key": "C",
+        "text": "Estimate deliverable effort and record it in the work breakdown structure.",
+        "text_vi": "Ước tính nỗ lực của các deliverable và ghi vào cấu trúc phân rã công việc (WBS).",
+        "why": "Sai: không phải đánh giá tổng thể dự án để xác định cách tiếp cận."
+      },
+      {
+        "key": "D",
+        "text": "Create a project matrix showing project size, uncertainty, and complexity.",
+        "text_vi": "Tạo một ma trận dự án thể hiện quy mô, mức độ bất định và độ phức tạp của dự án.",
+        "why": "Đúng: ma trận quy mô, bất định và phức tạp đánh giá dự án nhiều chiều, hơn chỉ một chỉ số chi phí."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Để đánh giá dự án và tailoring cách tiếp cận, PM dùng ma trận thể hiện quy mô, bất định và độ phức tạp, thay vì chỉ dựa vào tổng chi phí.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0160",
+    "domain": "governance",
+    "tags": [
+      "artifacts",
+      "communication",
+      "value-driven-delivery"
+    ],
+    "question": "The project sponsor is increasingly concerned about the value being delivered and wants assurance that the project is staying on schedule and aligned with expected benefits. What should the project manager do to provide objective evidence of performance?",
+    "question_vi": "Sponsor dự án ngày càng lo ngại về giá trị đang được giao và muốn có sự bảo đảm rằng dự án đang đúng tiến độ và phù hợp với các lợi ích kỳ vọng. Project manager nên làm gì để cung cấp bằng chứng khách quan về hiệu suất?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Highlight the outcomes delivered at recent phase gates.",
+        "text_vi": "Nêu bật các kết quả đã giao tại các phase gate gần đây.",
+        "why": "Sai: chỉ là kết quả của giai đoạn trước, không phải xu hướng hiện tại."
+      },
+      {
+        "key": "B",
+        "text": "Increase the frequency of detailed project status reports.",
+        "text_vi": "Tăng tần suất các báo cáo trạng thái dự án chi tiết.",
+        "why": "Sai: nhiều báo cáo hơn không có nghĩa là khách quan hơn."
+      },
+      {
+        "key": "C",
+        "text": "Compare current performance against previous forecasts.",
+        "text_vi": "So sánh hiệu suất hiện tại với các dự báo trước đó.",
+        "why": "Đúng: so sánh hiệu suất thực tế với dự báo trước cho dữ liệu khách quan về xu hướng."
+      },
+      {
+        "key": "D",
+        "text": "Invite the sponsor to attend daily coordination meetings.",
+        "text_vi": "Mời sponsor tham dự các cuộc họp điều phối hằng ngày.",
+        "why": "Sai: tham dự họp hằng ngày không cung cấp bằng chứng khách quan về hiệu suất."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi cần bằng chứng khách quan về hiệu suất, PM so sánh hiệu suất hiện tại với các dự báo trước đó thay vì chỉ tăng số lượng báo cáo.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0161",
+    "domain": "governance",
+    "tags": [
+      "benefits",
+      "business-value",
+      "value-driven-delivery"
+    ],
+    "question": "A large-scale, multi-year transformation project was completed according to the defined requirements and within the approved budget and schedule. The requirements were validated and confirmed by the business. However, the post-delivery analysis of the project revealed that the project did not provide the benefits as expected. What should the project manager have done to avoid this?",
+    "question_vi": "Một dự án chuyển đổi quy mô lớn nhiều năm đã hoàn thành đúng các yêu cầu đã định nghĩa và trong ngân sách và tiến độ đã duyệt. Các yêu cầu đã được bộ phận kinh doanh xác nhận. Tuy nhiên, phân tích sau khi giao hàng cho thấy dự án không mang lại các lợi ích như kỳ vọng. Project manager lẽ ra đã phải làm gì để tránh điều này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ensured the requirements were properly captured in the product backlog.",
+        "text_vi": "Bảo đảm các yêu cầu được ghi nhận đúng trong product backlog.",
+        "why": "Sai: các yêu cầu đã được xác nhận nên đó không phải nguyên nhân thiếu lợi ích."
+      },
+      {
+        "key": "B",
+        "text": "Created a business strategy to assist with organizational change management.",
+        "text_vi": "Tạo chiến lược kinh doanh để hỗ trợ quản lý thay đổi tổ chức.",
+        "why": "Sai: chiến lược kinh doanh là trách nhiệm khác và không đảm bảo đo được lợi ích."
+      },
+      {
+        "key": "C",
+        "text": "Improved the status reporting processes to highlight specific project results.",
+        "text_vi": "Cải thiện các quy trình báo cáo trạng thái để nêu bật các kết quả cụ thể của dự án.",
+        "why": "Sai: cải thiện báo cáo trạng thái không đo được giá trị kinh doanh."
+      },
+      {
+        "key": "D",
+        "text": "Measured and demonstrated business value throughout the project lifecycle.",
+        "text_vi": "Đo lường và chứng minh giá trị kinh doanh xuyên suốt vòng đời dự án.",
+        "why": "Đúng: đo và chứng minh giá trị liên tục xuyên suốt vòng đời dự án giúp bảo đảm lợi ích đạt được."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Dự án đạt yêu cầu, ngân sách và tiến độ nhưng không đạt lợi ích là do không đo và chứng minh giá trị suốt vòng đời; PM cần đo giá trị kinh doanh liên tục.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0162",
+    "domain": "governance",
+    "tags": [
+      "agile",
+      "adaptive-planning",
+      "framework"
+    ],
+    "question": "A software development team is designing a mobile app aimed at a new target market. The team is concerned about delivering on the value proposition of the project because they have limited information about customer preferences. The project manager is relying on stakeholder feedback to gauge the project’s progress and needs to ensure stakeholder feedback is adequately addressed. What approach should the project manager implement?",
+    "question_vi": "Một nhóm phát triển phần mềm đang thiết kế một ứng dụng di động nhắm đến thị trường mục tiêu mới. Nhóm lo ngại về việc đáp ứng value proposition của dự án vì có ít thông tin về sở thích của khách hàng. Project manager đang dựa vào phản hồi của stakeholder để đánh giá tiến độ của dự án và cần bảo đảm phản hồi của stakeholder được xử lý đầy đủ. Project manager nên áp dụng cách tiếp cận nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A hybrid approach with a clear scope and schedule baseline but with teams adopting an adaptive approach to respond to feedback.",
+        "text_vi": "Cách tiếp cận hybrid với phạm vi và baseline tiến độ rõ ràng nhưng các nhóm áp dụng cách tiếp cận thích ứng để phản hồi.",
+        "why": "Sai: hybrid với baseline rõ ràng không phù hợp khi yêu cầu chưa rõ và phụ thuộc phản hồi."
+      },
+      {
+        "key": "B",
+        "text": "A change request so stakeholders can submit feedback and track the project's success.",
+        "text_vi": "Một change request để stakeholder gửi phản hồi và theo dõi thành công của dự án.",
+        "why": "Sai: change request không phải cơ chế để thu thập phản hồi."
+      },
+      {
+        "key": "C",
+        "text": "An iterative approach with the work organized in a backlog that can be refined daily based on stakeholder feedback.",
+        "text_vi": "Cách tiếp cận iterative với công việc được tổ chức trong backlog có thể được tinh chỉnh hằng ngày dựa trên phản hồi của stakeholder.",
+        "why": "Đúng: yêu cầu chưa rõ và dựa vào phản hồi của stakeholder nên cần iterative với backlog được tinh chỉnh liên tục."
+      },
+      {
+        "key": "D",
+        "text": "Investment control to ensure key stakeholder feedback is prioritized and the workload delivers on projected value and return on investment.",
+        "text_vi": "Kiểm soát đầu tư (investment control) để bảo đảm phản hồi chính của stakeholder được ưu tiên và khối lượng công việc mang lại giá trị và ROI dự kiến.",
+        "why": "Sai: investment control là công cụ ở cấp portfolio/đầu tư, không giải quyết nhu cầu thu thập phản hồi để tinh chỉnh công việc."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi yêu cầu chưa rõ và phải dựa vào phản hồi của stakeholder, chọn iterative với backlog tinh chỉnh liên tục theo phản hồi.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0163",
+    "domain": "governance",
+    "tags": [
+      "business-value",
+      "benefits",
+      "framework"
+    ],
+    "question": "A healthcare organization is planning a major public health campaign. To gauge the project’s success, the project team must work with key stakeholders to identify value components and measure the value of the project. What should the project manager use to achieve this goal?",
+    "question_vi": "Một tổ chức y tế đang lên kế hoạch cho một chiến dịch y tế công cộng lớn. Để đánh giá thành công của dự án, nhóm dự án phải làm việc với các stakeholder chủ chốt để xác định các thành phần giá trị và đo giá trị của dự án. Project manager nên dùng gì để đạt mục tiêu này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A value breakdown structure to connect the project scope and its intended value to the product scope.",
+        "text_vi": "Cấu trúc phân rã giá trị (value breakdown structure) để kết nối phạm vi dự án và giá trị dự kiến của nó với phạm vi sản phẩm.",
+        "why": "Đúng: value breakdown structure phân rã giá trị thành các thành phần và liên kết với phạm vi để đo lường."
+      },
+      {
+        "key": "B",
+        "text": "A quality control process that defines the attributes of value generated by the project and ensures project deliverables meet them.",
+        "text_vi": "Quy trình kiểm soát chất lượng xác định các thuộc tính của giá trị do dự án tạo ra và bảo đảm các deliverable đáp ứng chúng.",
+        "why": "Sai: kiểm soát chất lượng kiểm tra deliverable, không xác định các thành phần giá trị."
+      },
+      {
+        "key": "C",
+        "text": "A value proposition that defines the expected value of the project outcomes and their delivery method.",
+        "text_vi": "Value proposition xác định giá trị kỳ vọng của các kết quả dự án và phương thức giao chúng.",
+        "why": "Sai: value proposition nêu giá trị kỳ vọng nhưng không phân rã và đo các thành phần giá trị."
+      },
+      {
+        "key": "D",
+        "text": "The expected monetary value of the project to identify the estimated value of project outcomes as expressed in monetary terms.",
+        "text_vi": "Giá trị tiền tệ kỳ vọng (expected monetary value) của dự án để xác định giá trị ước tính của các kết quả dự án bằng tiền.",
+        "why": "Sai: EMV là công cụ phân tích rủi ro định lượng, không dùng để xác định thành phần giá trị."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Để xác định các thành phần giá trị cùng stakeholder và đo giá trị, dùng value breakdown structure; EMV là công cụ phân tích rủi ro.",
+    "source": "LMS PMA Process-80 2026-11-29"
   }
 ]

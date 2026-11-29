@@ -2199,5 +2199,205 @@
     "answer": "D",
     "pmi_reasoning": "Rủi ro bên ngoài nhiều kịch bản + yêu cầu proactive thì dùng scenario planning. Lưu ý: câu hỏi nguồn thiếu dấu chấm trước 'What should...' nhưng vẫn có câu hỏi cuối. Phạm vi: ECO Process, Assess and manage risks; PMBOK 6 Plan Risk Responses; PMBOK 7 Uncertainty, Planning.",
     "source": "LMS QuizPMA De2 2026-11-22"
+  },
+  {
+    "id": "risk-0057",
+    "domain": "risk",
+    "tags": [
+      "risk",
+      "process",
+      "cost"
+    ],
+    "question": "A project manager is leading a large infrastructure project for a government client. The project is currently in the planning phase. The project relies on government funding, which is subject to approval processes and potential delays. The project manager anticipates that any delay in funding could impact the cash flow and timeline of the project. What should the project manager do?",
+    "question_vi": "Một project manager đang dẫn dắt dự án hạ tầng lớn cho khách hàng chính phủ. Dự án hiện ở giai đoạn lập kế hoạch. Dự án phụ thuộc vào nguồn vốn chính phủ, vốn phải qua các quy trình phê duyệt và có thể bị chậm. Project manager dự đoán bất kỳ sự chậm trễ nào về vốn đều có thể ảnh hưởng đến dòng tiền và tiến độ của dự án. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Conduct a thorough risk assessment to identify potential financial risks and their impact.",
+        "text_vi": "Thực hiện đánh giá rủi ro kỹ lưỡng để xác định các rủi ro tài chính tiềm ẩn và tác động của chúng.",
+        "why": "Đúng: đang ở giai đoạn lập kế hoạch và rủi ro chưa xảy ra nên cần đánh giá rủi ro trước khi chọn biện pháp."
+      },
+      {
+        "key": "B",
+        "text": "Renegotiate supplier contracts to turn them into fixed-price contracts to mitigate potential impacts.",
+        "text_vi": "Đàm phán lại hợp đồng nhà cung cấp để chuyển thành hợp đồng giá cố định nhằm giảm nhẹ các tác động tiềm ẩn.",
+        "why": "Sai: đổi hợp đồng sang giá cố định là phản ứng khi chưa đánh giá tác động."
+      },
+      {
+        "key": "C",
+        "text": "Submit a formal request for a budget increase based on the potential for increased costs.",
+        "text_vi": "Gửi yêu cầu chính thức tăng ngân sách dựa trên khả năng chi phí tăng.",
+        "why": "Sai: xin tăng ngân sách khi chưa có cơ sở phân tích."
+      },
+      {
+        "key": "D",
+        "text": "Communicate frequently with the funding agency to stay informed about funding timelines and requirements.",
+        "text_vi": "Thường xuyên trao đổi với cơ quan cấp vốn để nắm thông tin về tiến độ và yêu cầu cấp vốn.",
+        "why": "Sai: chỉ giao tiếp với cơ quan tài trợ mà không đánh giá tác động của rủi ro."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi rủi ro chưa xảy ra và đang lập kế hoạch, PM đánh giá rủi ro (nhận diện, phân tích tác động) trước rồi mới chọn chiến lược ứng phó.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "risk-0058",
+    "domain": "risk",
+    "tags": [
+      "lessons-learned",
+      "risk",
+      "cost"
+    ],
+    "question": "A project manager is assigned to a project similar in scope and complexity to a previous initiative. The sponsor explains that in the earlier project, the costs of several tasks were underestimated and multiple unforeseen events severely impacted the budget. Senior management requires this project to demonstrate stronger planning discipline by quantifying risk exposure, applying knowledge gained, and ensuring adequate contingency allocations. What should the project manager do first?",
+    "question_vi": "Một project manager được giao một dự án tương tự về phạm vi và độ phức tạp với một sáng kiến trước đó. Sponsor giải thích rằng trong dự án trước, chi phí của nhiều công việc bị ước tính thấp và nhiều sự kiện không lường trước đã tác động nghiêm trọng đến ngân sách. Ban lãnh đạo cấp cao yêu cầu dự án này thể hiện kỷ luật lập kế hoạch tốt hơn bằng cách lượng hóa mức độ phơi nhiễm rủi ro, áp dụng kiến thức đã có và bảo đảm phân bổ contingency đủ. Trước tiên, project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Schedule high-risk and high-cost activities earlier to reveal potential overruns and enable proactive mitigation strategies.",
+        "text_vi": "Lập lịch các hoạt động rủi ro cao và chi phí cao sớm hơn để lộ ra khả năng vượt chi phí và cho phép các chiến lược giảm nhẹ chủ động.",
+        "why": "Sai: là một chiến lược đến sau khi đã phân tích, không phải bước đầu tiên."
+      },
+      {
+        "key": "B",
+        "text": "Assign the most experienced resources and actively engage stakeholders to strengthen planning for critical high-risk tasks.",
+        "text_vi": "Giao các nguồn lực giàu kinh nghiệm nhất và chủ động thu hút stakeholder để củng cố việc lập kế hoạch cho các công việc rủi ro cao quan trọng.",
+        "why": "Sai: biện pháp chung chung, chưa dựa trên phân tích lessons learned."
+      },
+      {
+        "key": "C",
+        "text": "Analyze lessons learned from the previous project to quantify impacts and determine corrective responses.",
+        "text_vi": "Phân tích lessons learned của dự án trước để lượng hóa tác động và xác định các phản ứng khắc phục.",
+        "why": "Đúng: bước đầu tiên là phân tích lessons learned và lượng hóa tác động; từ đó mới xác định phản ứng."
+      },
+      {
+        "key": "D",
+        "text": "Identify historical cost underestimations, record root causes, and define measurable contingency strategies for future risks.",
+        "text_vi": "Xác định các trường hợp ước tính chi phí thấp trong quá khứ, ghi lại nguyên nhân gốc và định nghĩa các chiến lược contingency đo lường được cho các rủi ro tương lai.",
+        "why": "Sai: nhảy sang xây chiến lược contingency trước khi phân tích và lượng hóa tác động."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Với câu hỏi 'làm gì trước' và có dự án tương tự trước đó, PM phân tích lessons learned và lượng hóa tác động trước, rồi mới xác định phản ứng và chiến lược contingency.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "risk-0059",
+    "domain": "risk",
+    "tags": [
+      "quality",
+      "issue",
+      "stakeholders"
+    ],
+    "question": "A serious quality issue has been identified during the implementation of a major public infrastructure project that could delay completion by three months. There are public safety and compliance implications, and stakeholders have conflicting priorities and opinions. An initial assessment of the situation has identified three potential strategies for addressing the issue. What should the project manager do first?",
+    "question_vi": "Một vấn đề chất lượng nghiêm trọng được xác định trong quá trình thực hiện dự án hạ tầng công cộng lớn, có thể làm chậm hoàn thành ba tháng. Vấn đề có hệ quả về an toàn công cộng và tuân thủ, và các stakeholder có ưu tiên cũng như ý kiến mâu thuẫn. Đánh giá ban đầu đã xác định ba chiến lược tiềm năng để xử lý vấn đề. Trước tiên, project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Conduct a comprehensive impact analysis of all potential solutions before engaging stakeholders.",
+        "text_vi": "Thực hiện phân tích tác động toàn diện của mọi giải pháp tiềm năng trước khi làm việc với các stakeholder.",
+        "why": "Đúng: cần dữ liệu về tác động của từng phương án trước khi đưa cho các stakeholder đang mâu thuẫn."
+      },
+      {
+        "key": "B",
+        "text": "Organize an emergency stakeholder meeting to present the issue and collaborate on solution selection.",
+        "text_vi": "Tổ chức họp khẩn với stakeholder để trình bày vấn đề và cùng chọn giải pháp.",
+        "why": "Sai: họp khẩn trước khi có phân tích thì stakeholder chưa có cơ sở để chọn."
+      },
+      {
+        "key": "C",
+        "text": "Escalate the issue to senior leadership for executive decision-making and resource authorization.",
+        "text_vi": "Báo cáo vấn đề lên lãnh đạo cấp cao để họ ra quyết định và cấp quyền nguồn lực.",
+        "why": "Sai: escalate ngay khi chưa phân tích là vội vàng."
+      },
+      {
+        "key": "D",
+        "text": "Implement the safest technical solution and develop a communications management plan for stakeholders.",
+        "text_vi": "Triển khai giải pháp kỹ thuật an toàn nhất và xây dựng kế hoạch quản lý giao tiếp cho các stakeholder.",
+        "why": "Sai: chọn phương án khi chưa phân tích tác động của các phương án."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Với câu hỏi 'làm gì trước' và có nhiều phương án, PM phân tích tác động của từng phương án trước khi làm việc với stakeholder để ra quyết định có cơ sở.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "risk-0060",
+    "domain": "risk",
+    "tags": [
+      "issue",
+      "procurement",
+      "process"
+    ],
+    "question": "A new project manager has taken over an ongoing project that seems to be on track with budget and schedule, based on progress reports. A key supplier suddenly informs the project manager that they cannot deliver critical materials as scheduled due to manufacturing issues. This could affect the project's critical path. The previous project manager left limited documentation about supplier relationships and contingency plans. What should the project manager do first to address this situation?",
+    "question_vi": "Một project manager mới tiếp quản dự án đang chạy, dựa trên các báo cáo tiến độ thì dự án có vẻ đúng ngân sách và tiến độ. Một nhà cung cấp chủ chốt đột ngột thông báo cho project manager rằng họ không thể giao vật liệu quan trọng đúng lịch do các vấn đề sản xuất. Điều này có thể ảnh hưởng đến đường găng của dự án. Project manager trước đó để lại ít tài liệu về quan hệ với nhà cung cấp và các kế hoạch dự phòng. Trước tiên, project manager nên làm gì để xử lý tình huống này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Conduct an impact analysis on schedule, budget, and quality to understand the full implications.",
+        "text_vi": "Thực hiện phân tích tác động lên tiến độ, ngân sách và chất lượng để hiểu đầy đủ các hệ quả.",
+        "why": "Đúng: với câu hỏi 'làm gì trước', cần hiểu tác động đầy đủ trước khi chọn phương án."
+      },
+      {
+        "key": "B",
+        "text": "Review existing contracts and escalation procedures with the supplier for resolution options.",
+        "text_vi": "Rà soát các hợp đồng hiện có và quy trình leo thang với nhà cung cấp để tìm các phương án giải quyết.",
+        "why": "Sai: rà hợp đồng là một bước sau khi đã hiểu tác động."
+      },
+      {
+        "key": "C",
+        "text": "Immediately search for alternative suppliers to replace the critical materials and components.",
+        "text_vi": "Ngay lập tức tìm các nhà cung cấp thay thế để thay vật liệu và linh kiện quan trọng.",
+        "why": "Sai: tìm nhà cung cấp thay thế ngay khi chưa phân tích tác động là vội vàng."
+      },
+      {
+        "key": "D",
+        "text": "Update the risk register and implement predetermined contingency plans for supplier delays.",
+        "text_vi": "Cập nhật risk register và triển khai các contingency plan định sẵn cho việc nhà cung cấp trễ.",
+        "why": "Sai: PM mới không có contingency plan định sẵn để triển khai."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi có sự cố nhà cung cấp và PM mới tiếp quản, bước đầu tiên là phân tích tác động lên tiến độ, ngân sách và chất lượng trước khi chọn phương án.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "risk-0061",
+    "domain": "risk",
+    "tags": [
+      "risk",
+      "procurement",
+      "process"
+    ],
+    "question": "A major event planned for tens of thousands of people is fast approaching. The project manager discovers financial reports that show a primary vendor is close to bankruptcy. The sponsor urges reducing reliance on this vendor. The client fears delays, but the procurement manager recommends activating the contingency plan. No alternative supplier is formally contracted. What should the project manager do?",
+    "question_vi": "Một sự kiện lớn dành cho hàng chục nghìn người đang đến gần. Project manager phát hiện các báo cáo tài chính cho thấy một vendor chính sắp phá sản. Sponsor thúc giục giảm sự phụ thuộc vào vendor này. Khách hàng lo ngại về chậm trễ, nhưng quản lý mua sắm khuyến nghị kích hoạt contingency plan. Chưa có nhà cung cấp thay thế nào được ký hợp đồng chính thức. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Continue with the vendor and hope financial stability improves before deliveries are impacted.",
+        "text_vi": "Tiếp tục với vendor và hy vọng tình hình tài chính cải thiện trước khi việc giao hàng bị ảnh hưởng.",
+        "why": "Sai: thụ động, không chuẩn bị cho rủi ro lớn đã có bằng chứng."
+      },
+      {
+        "key": "B",
+        "text": "Reduce project scope immediately to decrease dependency and explore options to reduce business with the vendor.",
+        "text_vi": "Cắt giảm phạm vi dự án ngay để giảm sự phụ thuộc và tìm cách giảm quan hệ kinh doanh với vendor.",
+        "why": "Sai: cắt phạm vi ngay là phản ứng quá mức."
+      },
+      {
+        "key": "C",
+        "text": "Initiate contingency planning with the procurement manager and explore alternative supplier options.",
+        "text_vi": "Khởi động việc lập kế hoạch dự phòng cùng quản lý mua sắm và tìm hiểu các phương án nhà cung cấp thay thế.",
+        "why": "Đúng: rủi ro lớn, thời gian gấp; kích hoạt kế hoạch dự phòng và tìm nhà cung cấp thay thế ngay cùng bộ phận mua sắm."
+      },
+      {
+        "key": "D",
+        "text": "Meet with the vendor to learn if the information discovered is correct and discuss options to mitigate bankruptcy.",
+        "text_vi": "Họp với vendor để biết thông tin phát hiện có đúng không và bàn cách giảm thiểu việc phá sản.",
+        "why": "Sai: hợp lý nhưng làm chậm; bằng chứng đã có từ báo cáo tài chính nên ưu tiên là chuẩn bị phương án."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi có rủi ro lớn đã có bằng chứng và sự kiện sắp diễn ra, PM kích hoạt lập kế hoạch dự phòng cùng bộ phận mua sắm và tìm nhà cung cấp thay thế ngay.",
+    "source": "LMS PMA Process-80 2026-11-29"
   }
 ]

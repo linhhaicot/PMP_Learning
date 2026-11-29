@@ -1806,5 +1806,163 @@
     "answer": "C",
     "pmi_reasoning": "CFD có 'In Progress' phình ra và 'Done' phẳng thì siết WIP limit, hoàn thành việc dở trước. Phạm vi: ECO Process, Plan and manage schedule / Agile practices; PMBOK 6 Control Schedule (Agile Practice Guide); PMBOK 7 Delivery, Measurement.",
     "source": "LMS QuizPMA De2 2026-11-22"
+  },
+  {
+    "id": "schedule-0047",
+    "domain": "schedule",
+    "tags": [
+      "schedule",
+      "change-control",
+      "stakeholders"
+    ],
+    "question": "A pharmaceutical company is developing a new product that requires regulatory approval. The company receives the approvals later than planned, causing two milestones to be missed. The project sponsor presses for immediate acceleration in the workflow without a formal change request for an increase in costs. The finance controller warns that overtime is not budgeted. What should the project manager do?",
+    "question_vi": "Một công ty dược đang phát triển sản phẩm mới cần phê duyệt của cơ quan quản lý. Công ty nhận được các phê duyệt trễ hơn kế hoạch, khiến hai milestone bị lỡ. Sponsor thúc đẩy tăng tốc ngay lập tức quy trình làm việc mà không cần change request chính thức cho phần tăng chi phí. Kiểm soát viên tài chính cảnh báo rằng chi phí làm thêm giờ chưa có trong ngân sách. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Approve overtime to make up for lost time and submit a request for additional funding.",
+        "text_vi": "Duyệt làm thêm giờ để bù thời gian đã mất và gửi yêu cầu bổ sung kinh phí.",
+        "why": "Sai: duyệt chi phí làm thêm giờ trước khi có phê duyệt, bỏ qua kiểm soát thay đổi."
+      },
+      {
+        "key": "B",
+        "text": "Continue execution without change and work with the project team to strategize alternatives for recovery.",
+        "text_vi": "Tiếp tục thực hiện không thay đổi và cùng nhóm dự án tìm các phương án phục hồi.",
+        "why": "Sai: chạy tiếp mà không thay đổi thì không phục hồi được tiến độ, và chỉ bàn trong nhóm mà chưa đưa stakeholder vào."
+      },
+      {
+        "key": "C",
+        "text": "Develop recovery options and present trade-offs for schedule, cost, and risks to stakeholders.",
+        "text_vi": "Xây dựng các phương án phục hồi và trình bày các đánh đổi về tiến độ, chi phí và rủi ro cho các stakeholder.",
+        "why": "Đúng: đưa ra các phương án và đánh đổi để stakeholder quyết định, đi qua kiểm soát thay đổi khi cần."
+      },
+      {
+        "key": "D",
+        "text": "Perform a risk assessment and re-baseline the project schedule based on the results.",
+        "text_vi": "Thực hiện đánh giá rủi ro và re-baseline lịch dự án dựa trên kết quả.",
+        "why": "Sai: re-baseline quá sớm khi chưa có phương án phục hồi được các bên đồng ý."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi trễ do yếu tố bên ngoài và bị ép tăng tốc, PM xây dựng các phương án phục hồi kèm đánh đổi về tiến độ, chi phí, rủi ro để stakeholder quyết định; không tự duyệt chi phí ngoài quy trình.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "schedule-0048",
+    "domain": "schedule",
+    "tags": [
+      "schedule",
+      "process"
+    ],
+    "question": "A construction project is now 18 months into execution, but the schedule performance index (SPI) is only 0.68, indicating a significant delay. The project manager is committed to delivering the project on time, without increasing the budget or changing the scope. What is the best approach the project manager should take to recover the schedule?",
+    "question_vi": "Một dự án xây dựng đã thực hiện được 18 tháng, nhưng chỉ số hiệu suất tiến độ (SPI) chỉ là 0,68, cho thấy chậm đáng kể. Project manager quyết tâm giao dự án đúng hạn, không tăng ngân sách và không thay đổi phạm vi. Cách tiếp cận tốt nhất để project manager phục hồi tiến độ là gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Crash the schedule by increasing resources to speed up delayed activities.",
+        "text_vi": "Crash lịch bằng cách tăng nguồn lực để đẩy nhanh các hoạt động bị trễ.",
+        "why": "Sai: crashing cần thêm nguồn lực nên tăng chi phí, trái với ràng buộc không tăng ngân sách."
+      },
+      {
+        "key": "B",
+        "text": "Fast-track the schedule by performing activities in parallel where possible.",
+        "text_vi": "Fast-track lịch bằng cách thực hiện các hoạt động song song khi có thể.",
+        "why": "Đúng: fast-tracking không cần thêm chi phí (chấp nhận thêm rủi ro), phù hợp ràng buộc không đổi ngân sách và phạm vi."
+      },
+      {
+        "key": "C",
+        "text": "Reduce the project scope to shorten the timeline for the remaining work.",
+        "text_vi": "Giảm phạm vi dự án để rút ngắn thời gian cho công việc còn lại.",
+        "why": "Sai: giảm phạm vi trái với ràng buộc không đổi phạm vi."
+      },
+      {
+        "key": "D",
+        "text": "Lower the quality standards to allow the team to deliver the project faster.",
+        "text_vi": "Hạ tiêu chuẩn chất lượng để nhóm giao dự án nhanh hơn.",
+        "why": "Sai: hạ chất lượng là không chấp nhận được và không phải kỹ thuật rút ngắn tiến độ."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi 'không tăng ngân sách, không đổi phạm vi' và cần rút ngắn lịch, chọn fast-tracking (chạy song song, chấp nhận thêm rủi ro) thay vì crashing.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "schedule-0049",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "team",
+      "adaptive-planning"
+    ],
+    "question": "A team is working on a new technology deployment project. This product has never been implemented before, so there are no past data or historical records available. The team is tasked with providing an initial timeline, budget, and other critical estimates to the client. How should the project manager handle this situation?",
+    "question_vi": "Một nhóm đang làm dự án triển khai công nghệ mới. Sản phẩm này chưa từng được triển khai trước đây nên không có dữ liệu hay hồ sơ lịch sử trong quá khứ. Nhóm được giao đưa ra tiến độ ban đầu, ngân sách và các ước tính quan trọng khác cho khách hàng. Project manager nên xử lý tình huống này như thế nào?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Create comprehensive project management plans that include a detailed budget.",
+        "text_vi": "Lập các kế hoạch quản lý dự án toàn diện kèm ngân sách chi tiết.",
+        "why": "Sai: kế hoạch chi tiết khi chưa đủ thông tin là không thực tế."
+      },
+      {
+        "key": "B",
+        "text": "Provide guidance on project cost, time, and quality.",
+        "text_vi": "Đưa ra hướng dẫn về chi phí, thời gian và chất lượng của dự án.",
+        "why": "Sai: chỉ hướng dẫn chung, không đưa ra ước tính cần có."
+      },
+      {
+        "key": "C",
+        "text": "Develop estimations with the team and explain the assumptions to the client.",
+        "text_vi": "Xây dựng các ước tính cùng nhóm và giải thích các giả định cho khách hàng.",
+        "why": "Đúng: ước tính cùng nhóm và nêu rõ giả định để khách hàng hiểu cơ sở của ước tính."
+      },
+      {
+        "key": "D",
+        "text": "Encourage the team to perform retrospectives at intervals.",
+        "text_vi": "Khuyến khích nhóm thực hiện retrospective theo định kỳ.",
+        "why": "Sai: retrospective định kỳ không phải là cách đưa ra ước tính ban đầu."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi thiếu dữ liệu lịch sử, PM xây dựng ước tính cùng nhóm và giải thích rõ các giả định cho khách hàng.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "schedule-0050",
+    "domain": "schedule",
+    "tags": [
+      "schedule",
+      "process"
+    ],
+    "question": "Midway through a project, the project manager reports that actual costs are in line with the budget. However, members of the steering committee expressed concern that the team might be behind schedule, despite the budget appearing acceptable. They want confirmation that work is being delivered as originally planned. What should the project manager review to address this concern? Select from the drop-down list below.",
+    "question_vi": "Giữa dự án, project manager báo cáo rằng chi phí thực tế phù hợp với ngân sách. Tuy nhiên, các thành viên ban chỉ đạo (steering committee) lo ngại nhóm có thể đang trễ tiến độ, dù ngân sách có vẻ chấp nhận được. Họ muốn xác nhận rằng công việc đang được giao đúng như kế hoạch ban đầu. Project manager nên xem xét chỉ số nào để giải quyết mối lo này?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cost performance index (CPI)",
+        "text_vi": "Chỉ số hiệu suất chi phí (CPI)",
+        "why": "Sai: CPI đo hiệu quả chi phí, trong khi đề nói chi phí đã ổn."
+      },
+      {
+        "key": "B",
+        "text": "Schedule variance (SV)",
+        "text_vi": "Chênh lệch tiến độ (SV)",
+        "why": "Đúng: SV = EV - PV cho biết công việc làm được so với kế hoạch, tức tiến độ."
+      },
+      {
+        "key": "C",
+        "text": "Estimate to complete (ETC)",
+        "text_vi": "Ước tính chi phí hoàn thành (ETC)",
+        "why": "Sai: ETC ước tính chi phí còn lại, không đo tiến độ."
+      },
+      {
+        "key": "D",
+        "text": "Earned value (EV)",
+        "text_vi": "Giá trị thu được (EV)",
+        "why": "Sai: EV là giá trị công việc đã làm, chỉ một vế của SV, không so sánh với kế hoạch."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Câu hỏi về tiến độ dùng SV hoặc SPI; câu hỏi về chi phí dùng CV hoặc CPI.",
+    "source": "LMS PMA Process-80 2026-11-29"
   }
 ]
