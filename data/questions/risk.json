@@ -2399,5 +2399,123 @@
     "answer": "C",
     "pmi_reasoning": "Khi có rủi ro lớn đã có bằng chứng và sự kiện sắp diễn ra, PM kích hoạt lập kế hoạch dự phòng cùng bộ phận mua sắm và tìm nhà cung cấp thay thế ngay.",
     "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0085",
+    "domain": "risk",
+    "tags": [
+      "quality",
+      "process"
+    ],
+    "question": "A project manager working in a matrix organization is managing a project that is scheduled to be completed in one month. At a project meeting, the project manager was informed that the number of errors encountered in the software code was steadily increasing. During discussions with the development team lead, the project manager is told that this is normal when trying to stay on schedule. The development team is pressing to move on so that a deadline is not missed, but the project manager is concerned. What should the project manager do?",
+    "question_vi": "Một project manager làm việc trong tổ chức ma trận đang quản lý dự án dự kiến hoàn thành trong một tháng. Tại cuộc họp dự án, project manager được báo rằng số lỗi trong mã phần mềm đang tăng đều. Khi trao đổi với trưởng nhóm phát triển, project manager được cho biết điều này là bình thường khi cố gắng bám tiến độ. Nhóm phát triển đang thúc đẩy tiếp tục để không trễ deadline, nhưng project manager lo ngại. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Update the work breakdown structure (WBS) and extend the durations in the project schedule to allow more development time.",
+        "text_vi": "Cập nhật cấu trúc phân rã công việc (WBS) và kéo dài thời lượng trong lịch để có thêm thời gian phát triển.",
+        "why": "Sai: thay đổi WBS và lịch khi chưa có dữ liệu phân tích là hành động vội vàng."
+      },
+      {
+        "key": "B",
+        "text": "Direct the team to continue development to avoid missing the deadline, noting that the risk has been mitigated.",
+        "text_vi": "Chỉ đạo nhóm tiếp tục phát triển để tránh trễ deadline, ghi nhận rằng rủi ro đã được giảm nhẹ.",
+        "why": "Sai: phớt lờ vấn đề; số lỗi tăng chưa được kiểm chứng và rủi ro chưa hề được giảm nhẹ."
+      },
+      {
+        "key": "C",
+        "text": "Examine the quality metrics to determine if the project is complying with the documented quality requirements.",
+        "text_vi": "Kiểm tra các chỉ số chất lượng để xác định dự án có tuân thủ các yêu cầu chất lượng đã được ghi nhận hay không.",
+        "why": "Đúng: trước khi đổi lịch hay kế hoạch, phải kiểm tra dữ liệu chất lượng so với yêu cầu đã ghi trong kế hoạch."
+      },
+      {
+        "key": "D",
+        "text": "Submit a change request through the change control process to extend the deadline, allowing more time for development.",
+        "text_vi": "Gửi change request qua quy trình kiểm soát thay đổi để kéo dài deadline, cho thêm thời gian phát triển.",
+        "why": "Sai: xin kéo dài deadline khi chưa phân tích là hành động chưa có cơ sở."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi thấy xu hướng xấu nhưng chưa có dữ liệu, PM phải xem số liệu chất lượng (Control Quality) so với yêu cầu chất lượng đã ghi trong kế hoạch trước khi ra quyết định. Ý kiến 'bình thường' của team lead chưa được kiểm chứng.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0093",
+    "domain": "risk",
+    "tags": [
+      "quality",
+      "compliance",
+      "process"
+    ],
+    "question": "A project manager is leading a project to deliver a new product in a heavily regulated industry and must prioritize quality management practices. The project manager is considering the management of quality improvements. What should the project manager emphasize to ensure a focus on managing quality improvements?",
+    "question_vi": "Một project manager đang dẫn dắt dự án giao sản phẩm mới trong ngành được quản lý chặt chẽ và phải ưu tiên các thực hành quản lý chất lượng. Project manager đang cân nhắc việc quản lý các cải tiến chất lượng. Project manager nên nhấn mạnh điều gì để bảo đảm tập trung vào quản lý các cải tiến chất lượng?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prioritize rapid product release and analyze consumer feedback to identify and execute the necessary quality improvements.",
+        "text_vi": "Ưu tiên phát hành sản phẩm nhanh và phân tích phản hồi của người tiêu dùng để xác định và thực hiện các cải tiến chất lượng cần thiết.",
+        "why": "Sai: ra mắt nhanh rồi mới sửa là rủi ro trong ngành quy định chặt."
+      },
+      {
+        "key": "B",
+        "text": "Implement a strategy of frequent quality audits and product defect tracking to identify and address any quality issues.",
+        "text_vi": "Triển khai chiến lược audit chất lượng thường xuyên và theo dõi lỗi sản phẩm để xác định và xử lý các vấn đề chất lượng.",
+        "why": "Sai: audit và theo dõi lỗi chỉ để phát hiện, không thiết lập nền tảng cho cải tiến."
+      },
+      {
+        "key": "C",
+        "text": "Streamline quality and compliance practices by delegating responsibility for quality control to a designated team member.",
+        "text_vi": "Tinh giản các thực hành chất lượng và tuân thủ bằng cách giao trách nhiệm kiểm soát chất lượng cho một thành viên được chỉ định.",
+        "why": "Sai: giao cho một người làm giảm sự tham gia của cả nhóm và không bảo đảm chất lượng."
+      },
+      {
+        "key": "D",
+        "text": "Establish clear quality metrics and targets for each project stage to ensure compliance with regulatory quality standards.",
+        "text_vi": "Thiết lập các chỉ số chất lượng và mục tiêu rõ ràng cho từng giai đoạn dự án để bảo đảm tuân thủ các tiêu chuẩn chất lượng theo quy định.",
+        "why": "Đúng: chỉ số và mục tiêu rõ ràng ở từng giai đoạn là nền tảng cho cải tiến chất lượng và tuân thủ quy định."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Trong ngành quy định chặt, quản lý chất lượng bắt đầu bằng việc thiết lập chỉ số chất lượng và mục tiêu rõ ràng cho từng giai đoạn để bảo đảm tuân thủ và cải tiến.",
+    "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0099",
+    "domain": "risk",
+    "tags": [
+      "quality",
+      "process"
+    ],
+    "question": "An environmental monitoring equipment manufacturer has initiated a project to develop a new diagnostic unit and is now midway through the execution phase. The team has completed assembly of the first production batch and is conducting final testing of the units. A recurring defect is appearing in 3 out of 20 units tested. The project team is uncertain how the defect might affect the batch and needs guidance. What should the project manager do?",
+    "question_vi": "Một nhà sản xuất thiết bị giám sát môi trường đã khởi động dự án phát triển một thiết bị chẩn đoán mới và hiện ở giữa giai đoạn thực hiện. Nhóm đã hoàn tất lắp ráp lô sản xuất đầu tiên và đang kiểm thử cuối cùng các thiết bị. Một lỗi lặp lại xuất hiện ở 3 trong 20 thiết bị được kiểm thử. Nhóm dự án không chắc lỗi có thể ảnh hưởng đến lô như thế nào và cần hướng dẫn. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Determine whether the improvements are necessary by reviewing adherence to the quality management plan.",
+        "text_vi": "Xác định các cải tiến có cần thiết hay không bằng cách rà soát mức độ tuân thủ kế hoạch quản lý chất lượng.",
+        "why": "Sai: mới rà soát quy trình, chưa đánh giá mức ảnh hưởng của lỗi lên lô hiện tại."
+      },
+      {
+        "key": "B",
+        "text": "Add the defect as a new item in the risk register and develop a cost-effective response plan to prevent recurrence.",
+        "text_vi": "Thêm lỗi này như một hạng mục mới vào risk register và xây dựng kế hoạch ứng phó hiệu quả về chi phí để ngăn tái diễn.",
+        "why": "Sai: lỗi đã xảy ra là issue, không phải risk."
+      },
+      {
+        "key": "C",
+        "text": "Revise the quality management plan to incorporate additional preventive measures for future production cycles.",
+        "text_vi": "Sửa kế hoạch quản lý chất lượng để đưa thêm các biện pháp phòng ngừa cho các chu kỳ sản xuất tương lai.",
+        "why": "Sai: hướng phòng ngừa cho tương lai, trong khi lỗi hiện tại chưa được đánh giá."
+      },
+      {
+        "key": "D",
+        "text": "Use inspections and statistical sampling to assess the defect and confirm compliance with quality requirements.",
+        "text_vi": "Dùng kiểm tra (inspection) và lấy mẫu thống kê để đánh giá lỗi và xác nhận tuân thủ các yêu cầu chất lượng.",
+        "why": "Đúng: chưa biết mức độ ảnh hưởng nên dùng kiểm tra và lấy mẫu thống kê để đánh giá và xác nhận tuân thủ yêu cầu chất lượng."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi lỗi đã xuất hiện và chưa rõ mức độ ảnh hưởng, PM dùng kiểm tra và lấy mẫu thống kê để đánh giá trước khi sửa quy trình cho tương lai; lỗi đã xảy ra là issue chứ không phải risk.",
+    "source": "LMS PMA Process-80 2026-11-29"
   }
 ]

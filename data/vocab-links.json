@@ -772,8 +772,8 @@
   },
   "vocab-0045": {
    "domains": [
-    "scope",
-    "resources"
+    "resources",
+    "scope"
    ],
    "tags": [
     "process",
@@ -2023,7 +2023,7 @@
   "vocab-0123": {
    "domains": [
     "resources",
-    "scope"
+    "risk"
    ],
    "tags": [
     "process",
@@ -2130,8 +2130,8 @@
   },
   "vocab-0131": {
    "domains": [
-    "scope",
-    "governance"
+    "governance",
+    "scope"
    ],
    "tags": [
     "process",
@@ -6340,8 +6340,8 @@
   },
   "vocab-0436": {
    "domains": [
-    "scope",
-    "resources"
+    "resources",
+    "scope"
    ],
    "tags": [
     "process",
@@ -6770,8 +6770,8 @@
   },
   "vocab-0469": {
    "domains": [
-    "scope",
-    "resources"
+    "resources",
+    "risk"
    ],
    "tags": [
     "process",
