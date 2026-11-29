@@ -7,11 +7,15 @@ import { computeStreak, dayKey } from '../logic/stats.js';
 import { needsReview } from '../logic/mastery.js';
 import { progress } from '../logic/session.js';
 import { installState, promptInstall, onInstallChange } from '../pwa.js';
+import { todayCard, progressBars } from './today.js';
+import { vocabSummary, questionSummary } from '../logic/progress-summary.js';
+import { planForToday, doneToday, DEFAULT_EXAM_DATE } from '../plan/plan.js';
+import { readLocal } from './local.js';
 
 const TYPE_ORDER = ['quick', 'medium', 'long', 'mock'];
 
 export async function homeScreen(ctx) {
-  const [stats, attempts] = await Promise.all([ctx.storage.getStats(), ctx.storage.listAttempts()]);
+  const [stats, attempts, vocabProgress] = await Promise.all([ctx.storage.getStats(), ctx.storage.listAttempts(), ctx.storage.getVocabProgress()]);
   let active = await ctx.storage.getActiveSession();
   const state = { type: 'quick', medium: MEDIUM_MIN, domains: new Set(), tags: new Set() };
   const root = h('div', { class: 'screen' });
@@ -35,6 +39,17 @@ export async function homeScreen(ctx) {
       count: state.type === 'medium' ? state.medium : undefined,
     });
   }
+
+  async function launchWith(opts) {
+    if (!confirmDiscard()) return;
+    await launch(ctx, opts);
+  }
+
+  const examDate = readLocal('examDate') || DEFAULT_EXAM_DATE;
+  const plan = planForToday({ today: now, examDate, vocab: ctx.vocab, questions: ctx.questions, vocabProgress, stats });
+  const done = doneToday({ attempts, vocabProgress, now });
+  const vSum = vocabSummary(ctx.vocab, vocabProgress);
+  const qSum = questionSummary(ctx.questions, stats);
 
   async function startReview() {
     if (!confirmDiscard()) return;
@@ -66,6 +81,8 @@ export async function homeScreen(ctx) {
         h('div', { class: 'row' },
           h('button', { class: 'primary', onClick: () => go(active.mode === 'exam' ? 'exam' : 'quiz') }, 'Resume'),
           h('button', { onClick: async () => { await ctx.storage.clearActiveSession(); active = null; draw(); } }, 'Discard'))) : null,
+      todayCard({ plan, done, launchWith }),
+      h('div', { class: 'card' }, h('h2', {}, 'Progress'), ...progressBars(vSum, qSum)),
       h('div', { class: 'card' },
         h('h2', {}, 'Session'),
         h('div', { class: 'row' }, TYPE_ORDER.map((t) => h('button', {

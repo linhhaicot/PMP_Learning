@@ -3,6 +3,7 @@ import { readLocal, writeLocal } from './local.js';
 import { buildExport, parseImport } from '../logic/exportImport.js';
 import { installState, promptInstall } from '../pwa.js';
 import { EXPORT_REMINDER_DAYS } from '../config.js';
+import { DEFAULT_EXAM_DATE } from '../plan/plan.js';
 
 const DAY = 24 * 3600 * 1000;
 
@@ -65,6 +66,17 @@ export async function settingsScreen(ctx) {
               }
             },
           })))),
+      h('div', { class: 'card' },
+        h('h2', {}, 'Exam date'),
+        h('input', {
+          type: 'date', value: readLocal('examDate') || DEFAULT_EXAM_DATE,
+          onChange: (e) => {
+            if (!/^\d{4}-\d{2}-\d{2}$/.test(e.target.value)) return;
+            writeLocal('examDate', e.target.value);
+            writeLocal('examDateAt', String(Date.now()));
+            ctx.toast('Exam date saved.');
+          },
+        })),
       h('div', { class: 'card' },
         h('h2', {}, 'Data'),
         h('button', {

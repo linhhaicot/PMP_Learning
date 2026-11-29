@@ -3,6 +3,8 @@ import { go } from './router.js';
 import { flashcardsScreen } from './flashcards.js';
 import { learnScreen } from './learn.js';
 import { LEVEL_LABELS, levelCounts } from '../vocab/levels.js';
+import { vocabSummary } from '../logic/progress-summary.js';
+import { barRow } from './bars.js';
 import { filterWords, canLearn, DEFAULT_LEVELS, levelsParam, LEARN_MIN_WORDS } from '../vocab/deck.js';
 
 // #/vocab, #/vocab/flashcards/<levels>, #/vocab/learn/<levels>
@@ -32,11 +34,14 @@ export async function vocabScreen(ctx) {
 
   function draw() {
     const counts = levelCounts(words, progress);
+    const sum = vocabSummary(words, progress);
     const filtered = filterWords(words, progress, levels);
     const learnable = canLearn(words);
     mount(root,
       h('div', { class: 'card' },
         h('h2', {}, `Vocabulary (${words.length} words)`),
+        barRow('Mastered', sum.masteredPct, `${sum.masteredPct}% (${sum.counts[3]}/${sum.total})`),
+        barRow('Overall mastery', sum.masteryPct, `${sum.masteryPct}%`),
         h('div', { class: 'vbar' }, counts.map((n, i) => (n
           ? h('div', { class: `vseg level-${i}`, style: `flex:${n}`, title: `${LEVEL_LABELS[i]}: ${n}` })
           : null))),
