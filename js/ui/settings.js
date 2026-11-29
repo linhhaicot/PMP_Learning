@@ -19,6 +19,25 @@ function download(filename, text) {
 export async function settingsScreen(ctx) {
   const root = h('div', { class: 'screen' });
 
+  function syncCard() {
+    const sync = ctx.sync;
+    const st = sync?.status;
+    if (!st || st.state === 'off') {
+      return h('div', { class: 'card' }, h('h2', {}, 'Sync'),
+        h('span', { class: 'muted' }, 'Not configured. Add your Firebase config in js/sync/firebase-config.js to sync progress across devices.'));
+    }
+    const label = { 'signed-out': 'Signed out', idle: 'Up to date', syncing: 'Syncing…', error: 'Error' }[st.state];
+    return h('div', { class: 'card' },
+      h('h2', {}, 'Sync'),
+      h('span', {}, `${label}${st.user ? ` · ${st.user}` : ''}`),
+      st.lastSync ? h('span', { class: 'muted' }, `Last sync: ${new Date(st.lastSync).toLocaleString()}`) : null,
+      st.error ? h('span', { class: 'warn' }, st.error) : null,
+      h('div', { class: 'row' }, st.user
+        ? [h('button', { class: 'primary', onClick: () => sync.syncNow() }, 'Sync now'),
+          h('button', { onClick: () => sync.signOut() }, 'Sign out')]
+        : h('button', { class: 'primary', onClick: () => sync.signIn() }, 'Sign in with Google')));
+  }
+
   function draw() {
     const last = Number(readLocal('lastExportAt')) || 0;
     const stale = !last || Date.now() - last > EXPORT_REMINDER_DAYS * DAY;
@@ -74,15 +93,21 @@ export async function settingsScreen(ctx) {
             if (!/^\d{4}-\d{2}-\d{2}$/.test(e.target.value)) return;
             writeLocal('examDate', e.target.value);
             writeLocal('examDateAt', String(Date.now()));
+            ctx.sync?.schedule();
             ctx.toast('Exam date saved.');
           },
         })),
+      syncCard(),
       h('div', { class: 'card' },
         h('h2', {}, 'Data'),
         h('button', {
           onClick: async () => {
-            if (!confirm('Delete ALL progress and history? This cannot be undone.')) return;
+            const cloud = !!ctx.sync?.status.user;
+            if (!confirm(cloud
+              ? 'Delete ALL progress and history on this device AND in your cloud sync copy? This cannot be undone.'
+              : 'Delete ALL progress and history? This cannot be undone.')) return;
             try {
+              if (cloud) await ctx.sync.wipeRemote();
               await ctx.storage.clearAll();
               ctx.toast('All progress deleted.');
             } catch (e) {
@@ -98,6 +123,7 @@ export async function settingsScreen(ctx) {
         ...ctx.warnings.map((w) => h('span', { class: 'warn' }, w))));
   }
 
+  if (ctx.sync) ctx.cleanups.push(ctx.sync.onChange(draw));
   draw();
   return root;
 }

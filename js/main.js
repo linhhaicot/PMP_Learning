@@ -10,6 +10,8 @@ import { statsScreen } from './ui/stats.js';
 import { settingsScreen } from './ui/settings.js';
 import { vocabRoute } from './ui/vocab.js';
 import { setupPwa } from './pwa.js';
+import { createSync } from './sync/index.js';
+import { withSyncHooks } from './sync/engine.js';
 
 function toast(msg) {
   const t = h('div', { class: 'toast' }, msg);
@@ -34,7 +36,13 @@ const routes = {
 async function boot() {
   const root = document.getElementById('app');
   setupPwa({ onUpdate: showUpdate });
-  const { storage, persistent } = await createStorage();
+  const { storage: rawStorage, persistent } = await createStorage();
+  const refreshOnPulled = () => {
+    // Re-render only the overview screens; never interrupt a quiz or a flashcard session.
+    if (['', '#/', '#/stats', '#/vocab'].includes(location.hash)) window.dispatchEvent(new Event('hashchange'));
+  };
+  const sync = createSync({ storage: rawStorage, toast, onPulled: refreshOnPulled });
+  const storage = withSyncHooks(rawStorage, () => sync.schedule());
   navigator.storage?.persist?.()?.catch(() => {});
 
   let bank;
@@ -50,7 +58,7 @@ async function boot() {
   const vlinks = await loadVocabLinks(vocab.words, bank.questions); // optional, never throws
 
   const ctx = {
-    storage, persistent, toast, showUpdate,
+    storage, persistent, toast, showUpdate, sync,
     questions: bank.questions,
     byId: Object.fromEntries(bank.questions.map((q) => [q.id, q])),
     vocab: vocab.words,
@@ -61,6 +69,7 @@ async function boot() {
   };
   if (ctx.warnings.length) toast('Some data files failed to load (see Settings).');
   await startRouter(ctx, routes, root);
+  sync.start().catch(() => {}); // after the first screen; sync problems never block the app
 }
 
 boot();

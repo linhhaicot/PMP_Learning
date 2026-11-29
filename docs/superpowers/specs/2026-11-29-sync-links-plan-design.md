@@ -48,7 +48,7 @@ Hàm `planForToday({ today, examDate, vocab, questions, settings })` trả về 
 - SDK nạp muộn bằng `import()` từ CDN, chỉ khi đã đăng nhập; nạp lỗi chỉ báo "Sync unavailable". Service worker không đổi.
 - Dữ liệu `users/{uid}/…`: `vocab/{wordId}` `{level, correct, wrong, lastSeen}`; `stats/{questionId}`; `attempts/{id}` (chỉ thêm); `meta/settings` (ngày thi). Phiên đang làm dở không đồng bộ.
 - Gộp (`js/sync/merge.js`, thuần, có test): với từ và câu hỏi, bản có `lastSeen` mới hơn thắng; `attempts` là hợp theo `id`; settings theo `updatedAt`. Không bao giờ ghi đè toàn bộ.
-- Thời điểm: khi mở app, khi có mạng lại, và sau mỗi vòng học hoặc lượt làm đề (gộp lại, chờ vài giây). Thay đổi chưa đẩy được lưu thành tập "dirty" trong IndexedDB, nên không mất khi tắt app.
+- Thời điểm: khi mở app, khi có mạng lại, và sau mỗi vòng học hoặc lượt làm đề (gộp lại, chờ vài giây). Không cần tập "dirty": mỗi lần đồng bộ so sánh bản trên máy với bản trên cloud và chỉ đẩy phần mới hơn, nên không mất gì khi tắt app giữa chừng. Ngày thi lưu trong `localStorage` (`examDate`, `examDateAt`). Bản ghi từng câu trả lời (`answers`) không đồng bộ, nên "Accuracy by domain" chỉ phản ánh phiên làm trên máy đó.
 - Một quy tắc Firestore: mỗi người chỉ đọc/ghi `users/{uid}` của mình. Xuất/nhập file giữ làm bản sao lưu; nhập file đi qua cùng bước gộp.
 - `js/sync/adapter.js` bọc Firebase để phần logic test được bằng adapter giả.
 
