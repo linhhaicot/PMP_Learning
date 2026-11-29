@@ -1,13 +1,15 @@
 import { h, mount } from './dom.js';
 import { go } from './router.js';
 import { speakerButton } from './speak.js';
+import { linkLine } from './linkInfo.js';
+import { filterWordsByDomain } from '../vocab/links.js';
 import { filterWords, buildLearnRound, buildLearnQuestion, canLearn, parseLevels, LEARN_MIN_WORDS } from '../vocab/deck.js';
 import { applyLearnAnswer } from '../vocab/levels.js';
 import { createRound, currentId, answerRound, isRoundDone, roundSummary } from '../vocab/round.js';
 
 const LETTERS = 'ABCD';
 
-export async function learnScreen(ctx, levelsParamValue) {
+export async function learnScreen(ctx, levelsParamValue, domain) {
   const back = () => go('vocab');
   if (!canLearn(ctx.vocab)) {
     return h('div', { class: 'screen' },
@@ -39,7 +41,7 @@ export async function learnScreen(ctx, levelsParamValue) {
 
   // Returns false when nothing in the selected levels is left to learn.
   function startRound() {
-    const words = buildLearnRound(filterWords(ctx.vocab, progress, levels), progress);
+    const words = buildLearnRound(filterWords(filterWordsByDomain(ctx.vocab, ctx.links, domain), progress, levels), progress);
     if (!words.length) { round = null; return false; }
     round = createRound(words.map((w) => w.id));
     finished = false;
@@ -110,6 +112,7 @@ export async function learnScreen(ctx, levelsParamValue) {
       h('div', { class: 'options' }, options),
       answered ? h('div', { class: correct ? 'banner ok' : 'banner bad' },
         correct ? 'Correct' : `Incorrect — ${byId[question.wordId].meaning}`) : null,
+      answered ? linkLine(ctx, question.wordId) : null,
       answered ? h('button', { class: 'primary', onClick: onNext }, isRoundDone(round) ? 'Finish round' : 'Next') : null);
   }
 

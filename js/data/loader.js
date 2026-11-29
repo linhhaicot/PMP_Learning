@@ -1,5 +1,6 @@
 import { validateQuestion } from '../logic/validate.js';
 import { validateWord, normalizeText } from '../vocab/validate.js';
+import { validateLinks } from '../vocab/links.js';
 
 async function getJson(fetchFn, url) {
   const res = await fetchFn(url);
@@ -81,4 +82,24 @@ export async function loadVocab(fetchFn = (...a) => fetch(...a), base = 'data/')
     words.push({ id: w.id, term: w.term, meaning: w.meaning });
   }
   return { words, warnings, dataVersion: doc.dataVersion ?? null };
+}
+
+// Links between words, domains and question patterns are optional too: any problem means "no links".
+export async function loadVocabLinks(words, questions, fetchFn = (...a) => fetch(...a), base = 'data/') {
+  const none = (warning) => ({ links: { words: {}, patterns: [] }, warnings: warning ? [warning] : [] });
+  let file;
+  try {
+    file = (await getJson(fetchFn, base + 'manifest.json')).vocabLinks;
+  } catch (e) {
+    return none(`Vocabulary links unavailable: ${e.message}`);
+  }
+  if (!file) return none();
+  try {
+    const doc = await getJson(fetchFn, base + file);
+    const errs = validateLinks(doc, words.map((w) => w.id), questions.map((q) => q.id));
+    if (errs.length) return none(`Skipped ${file}: ${errs[0]}`);
+    return { links: { words: doc.words, patterns: doc.patterns }, warnings: [] };
+  } catch (e) {
+    return none(`Skipped ${file}: ${e.message}`);
+  }
 }

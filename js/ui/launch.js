@@ -33,3 +33,17 @@ export async function resumeSession(ctx, mode) {
   s.index = Math.min(s.index, s.questionIds.length - 1);
   return s;
 }
+
+// Start a practice session on specific questions (from vocabulary links). Confirms before discarding an unfinished session.
+export async function launchQuestions(ctx, ids) {
+  const valid = ids.filter((id) => ctx.byId[id]);
+  if (!valid.length) { ctx.toast('No linked questions for this selection.'); return; }
+  const active = await ctx.storage.getActiveSession();
+  if (active && !confirm('Discard your unfinished session and start a new one?')) return;
+  const session = createSession({
+    id: newId(), type: 'quick', mode: 'practice', filter: {},
+    questionIds: valid, startedAt: Date.now(), minutes: null,
+  });
+  await ctx.storage.saveActiveSession(session);
+  go('quiz');
+}

@@ -60,3 +60,37 @@ test('a vocab file whose words field is not an array is skipped with a warning',
   assert.deepEqual(r.words, []);
   assert.equal(r.warnings.length, 1);
 });
+
+import { loadVocabLinks } from '../js/data/loader.js';
+
+const linksFetch = (files) => async (url) => {
+  const name = url.replace('data/', '');
+  if (!(name in files)) return { ok: false, status: 404, json: async () => ({}) };
+  return { ok: true, status: 200, json: async () => files[name] };
+};
+const W = [{ id: 'w1', term: 't', meaning: 'm' }];
+const Q = [{ id: 'q1' }];
+
+test('loadVocabLinks returns links when the file is valid', async () => {
+  const files = {
+    'manifest.json': { vocabLinks: 'l.json' },
+    'l.json': { words: { w1: { domains: ['risk'], tags: [], questionIds: ['q1'] } }, patterns: [] },
+  };
+  const r = await loadVocabLinks(W, Q, linksFetch(files));
+  assert.deepEqual(r.warnings, []);
+  assert.deepEqual(r.links.words.w1.domains, ['risk']);
+});
+
+test('loadVocabLinks never throws: missing manifest entry, bad file or unknown ids give empty links', async () => {
+  const empty = { words: {}, patterns: [] };
+  assert.deepEqual((await loadVocabLinks(W, Q, linksFetch({}))).links, empty);
+  assert.deepEqual((await loadVocabLinks(W, Q, linksFetch({ 'manifest.json': {} }))).warnings, []);
+  const missing = await loadVocabLinks(W, Q, linksFetch({ 'manifest.json': { vocabLinks: 'l.json' } }));
+  assert.equal(missing.warnings.length, 1);
+  const bad = await loadVocabLinks(W, Q, linksFetch({
+    'manifest.json': { vocabLinks: 'l.json' },
+    'l.json': { words: { ghost: { domains: [], tags: [], questionIds: [] } }, patterns: [] },
+  }));
+  assert.deepEqual(bad.links, empty);
+  assert.equal(bad.warnings.length, 1);
+});

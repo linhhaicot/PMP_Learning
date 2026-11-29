@@ -1,0 +1,7001 @@
+{
+ "words": {
+  "vocab-0001": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "stakeholders-0044",
+    "resources-0111",
+    "schedule-0036",
+    "scope-0079",
+    "resources-0072"
+   ]
+  },
+  "vocab-0002": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "business-environment"
+   ],
+   "questionIds": [
+    "scope-0034",
+    "stakeholders-0087",
+    "scope-0013",
+    "scope-0068",
+    "governance-0041"
+   ]
+  },
+  "vocab-0003": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "communication",
+    "people"
+   ],
+   "questionIds": [
+    "stakeholders-0027",
+    "stakeholders-0107",
+    "stakeholders-0005",
+    "resources-0119",
+    "stakeholders-0063"
+   ]
+  },
+  "vocab-0004": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0144",
+    "stakeholders-0002",
+    "governance-0093",
+    "resources-0160",
+    "resources-0142"
+   ]
+  },
+  "vocab-0005": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "resources-0198",
+    "governance-0001",
+    "resources-0144",
+    "risk-0020",
+    "resources-0120"
+   ]
+  },
+  "vocab-0006": {
+   "domains": [
+    "risk",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "business-environment"
+   ],
+   "questionIds": [
+    "risk-0001",
+    "risk-0053",
+    "risk-0028",
+    "stakeholders-0072",
+    "risk-0050"
+   ]
+  },
+  "vocab-0007": {
+   "domains": [
+    "risk",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "people"
+   ],
+   "questionIds": [
+    "governance-0100",
+    "risk-0021",
+    "governance-0060",
+    "risk-0041",
+    "risk-0033"
+   ]
+  },
+  "vocab-0008": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "team"
+   ],
+   "questionIds": [
+    "scope-0027",
+    "stakeholders-0008",
+    "resources-0152",
+    "scope-0072",
+    "resources-0149"
+   ]
+  },
+  "vocab-0009": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "schedule-0002",
+    "risk-0021",
+    "finance-0015",
+    "scope-0043",
+    "scope-0067"
+   ]
+  },
+  "vocab-0010": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0043",
+    "scope-0043",
+    "scope-0019",
+    "resources-0155",
+    "scope-0076"
+   ]
+  },
+  "vocab-0011": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "scope",
+    "people"
+   ],
+   "questionIds": [
+    "risk-0040",
+    "governance-0084",
+    "governance-0012",
+    "resources-0080",
+    "stakeholders-0005"
+   ]
+  },
+  "vocab-0012": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "risk-0029",
+    "resources-0233",
+    "governance-0016",
+    "resources-0072",
+    "resources-0150"
+   ]
+  },
+  "vocab-0013": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "business-environment",
+    "risk",
+    "compliance"
+   ],
+   "questionIds": [
+    "governance-0017",
+    "governance-0047",
+    "governance-0065",
+    "risk-0022",
+    "governance-0014"
+   ]
+  },
+  "vocab-0014": {
+   "domains": [
+    "governance",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "stakeholders",
+    "business-environment"
+   ],
+   "questionIds": [
+    "stakeholders-0024",
+    "resources-0199",
+    "governance-0051",
+    "governance-0082",
+    "risk-0034"
+   ]
+  },
+  "vocab-0015": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "hybrid",
+    "process",
+    "agile"
+   ],
+   "questionIds": [
+    "resources-0169",
+    "resources-0195",
+    "resources-0183",
+    "schedule-0033",
+    "resources-0057"
+   ]
+  },
+  "vocab-0016": {
+   "domains": [
+    "governance",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "people"
+   ],
+   "questionIds": [
+    "stakeholders-0091",
+    "stakeholders-0117",
+    "schedule-0003",
+    "scope-0008",
+    "governance-0130"
+   ]
+  },
+  "vocab-0017": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "scope",
+    "people"
+   ],
+   "questionIds": [
+    "governance-0098",
+    "governance-0015",
+    "governance-0084",
+    "governance-0012",
+    "scope-0034"
+   ]
+  },
+  "vocab-0018": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "communication",
+    "people"
+   ],
+   "questionIds": [
+    "stakeholders-0019",
+    "resources-0205",
+    "risk-0007",
+    "stakeholders-0128",
+    "resources-0119"
+   ]
+  },
+  "vocab-0019": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "virtual-team"
+   ],
+   "questionIds": [
+    "resources-0137",
+    "resources-0023",
+    "resources-0226",
+    "resources-0090",
+    "resources-0113"
+   ]
+  },
+  "vocab-0020": {
+   "domains": [
+    "scope",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "scope",
+    "ethics"
+   ],
+   "questionIds": [
+    "scope-0001",
+    "governance-0099",
+    "scope-0073",
+    "scope-0023"
+   ]
+  },
+  "vocab-0022": {
+   "domains": [
+    "stakeholders",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "governance-0099",
+    "scope-0030",
+    "stakeholders-0046",
+    "scope-0048",
+    "scope-0023"
+   ]
+  },
+  "vocab-0024": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "quality"
+   ],
+   "questionIds": [
+    "governance-0041",
+    "stakeholders-0042",
+    "resources-0242",
+    "scope-0069",
+    "scope-0034"
+   ]
+  },
+  "vocab-0025": {
+   "domains": [
+    "stakeholders",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "stakeholders",
+    "people"
+   ],
+   "questionIds": [
+    "stakeholders-0005",
+    "scope-0003",
+    "stakeholders-0002",
+    "stakeholders-0044",
+    "stakeholders-0080"
+   ]
+  },
+  "vocab-0026": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0168",
+    "risk-0021",
+    "resources-0101",
+    "scope-0072",
+    "finance-0008"
+   ]
+  },
+  "vocab-0027": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0134",
+    "scope-0067",
+    "schedule-0006",
+    "resources-0154",
+    "resources-0060"
+   ]
+  },
+  "vocab-0028": {
+   "domains": [
+    "risk",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0087",
+    "risk-0008",
+    "stakeholders-0044",
+    "stakeholders-0003",
+    "risk-0041"
+   ]
+  },
+  "vocab-0029": {
+   "domains": [
+    "governance",
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "schedule"
+   ],
+   "questionIds": [
+    "scope-0075",
+    "scope-0023",
+    "schedule-0007",
+    "scope-0021",
+    "resources-0119"
+   ]
+  },
+  "vocab-0030": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0060",
+    "resources-0118",
+    "risk-0026",
+    "resources-0012",
+    "governance-0130"
+   ]
+  },
+  "vocab-0031": {
+   "domains": [
+    "stakeholders",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "stakeholders",
+    "people"
+   ],
+   "questionIds": [
+    "stakeholders-0007",
+    "stakeholders-0005",
+    "stakeholders-0002",
+    "risk-0008",
+    "stakeholders-0060"
+   ]
+  },
+  "vocab-0032": {
+   "domains": [
+    "risk",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "business-environment"
+   ],
+   "questionIds": [
+    "risk-0001",
+    "governance-0027",
+    "finance-0013",
+    "finance-0007",
+    "governance-0020"
+   ]
+  },
+  "vocab-0033": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "governance-0001",
+    "resources-0026",
+    "governance-0003",
+    "stakeholders-0037",
+    "governance-0094"
+   ]
+  },
+  "vocab-0034": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "resources-0119",
+    "stakeholders-0066",
+    "resources-0034",
+    "resources-0024",
+    "stakeholders-0084"
+   ]
+  },
+  "vocab-0035": {
+   "domains": [
+    "stakeholders",
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "stakeholders-0006",
+    "governance-0026",
+    "finance-0004",
+    "governance-0128",
+    "stakeholders-0129"
+   ]
+  },
+  "vocab-0036": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "agile"
+   ],
+   "questionIds": [
+    "stakeholders-0044",
+    "governance-0116",
+    "scope-0015",
+    "scope-0083",
+    "resources-0245"
+   ]
+  },
+  "vocab-0037": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "business-environment"
+   ],
+   "questionIds": [
+    "stakeholders-0002",
+    "governance-0003",
+    "governance-0059",
+    "risk-0040",
+    "scope-0076"
+   ]
+  },
+  "vocab-0038": {
+   "domains": [
+    "schedule",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "schedule",
+    "risk"
+   ],
+   "questionIds": [
+    "schedule-0001",
+    "schedule-0018",
+    "risk-0026",
+    "risk-0016",
+    "schedule-0031"
+   ]
+  },
+  "vocab-0039": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "scope-0057",
+    "resources-0139",
+    "resources-0032",
+    "scope-0006",
+    "stakeholders-0031"
+   ]
+  },
+  "vocab-0040": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "scope",
+    "business-environment"
+   ],
+   "questionIds": [
+    "scope-0034",
+    "governance-0001",
+    "scope-0003",
+    "risk-0008",
+    "governance-0072"
+   ]
+  },
+  "vocab-0041": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "resources-0221",
+    "stakeholders-0122",
+    "governance-0091",
+    "resources-0232",
+    "stakeholders-0022"
+   ]
+  },
+  "vocab-0042": {
+   "domains": [
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "scope"
+   ],
+   "questionIds": [
+    "scope-0023",
+    "scope-0021"
+   ]
+  },
+  "vocab-0043": {
+   "domains": [
+    "schedule",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "schedule",
+    "ethics"
+   ],
+   "questionIds": [
+    "scope-0001",
+    "schedule-0034",
+    "schedule-0003",
+    "schedule-0019"
+   ]
+  },
+  "vocab-0044": {
+   "domains": [
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "schedule"
+   ],
+   "questionIds": [
+    "schedule-0006"
+   ]
+  },
+  "vocab-0045": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0111",
+    "risk-0053",
+    "schedule-0031",
+    "finance-0012",
+    "resources-0089"
+   ]
+  },
+  "vocab-0046": {
+   "domains": [
+    "schedule",
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "risk-0029",
+    "schedule-0033",
+    "stakeholders-0076",
+    "schedule-0043",
+    "schedule-0041"
+   ]
+  },
+  "vocab-0047": {
+   "domains": [
+    "governance",
+    "stakeholders"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "governance-0119",
+    "stakeholders-0126",
+    "governance-0003",
+    "governance-0059",
+    "governance-0037"
+   ]
+  },
+  "vocab-0048": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "scope-0060",
+    "scope-0055",
+    "resources-0169",
+    "scope-0058",
+    "scope-0033"
+   ]
+  },
+  "vocab-0049": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "stakeholders",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0160",
+    "resources-0125",
+    "stakeholders-0101",
+    "stakeholders-0011",
+    "governance-0061"
+   ]
+  },
+  "vocab-0050": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0130",
+    "stakeholders-0044",
+    "resources-0120",
+    "scope-0032",
+    "resources-0098"
+   ]
+  },
+  "vocab-0051": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0243",
+    "resources-0179",
+    "schedule-0005",
+    "schedule-0036",
+    "resources-0177"
+   ]
+  },
+  "vocab-0052": {
+   "domains": [
+    "governance",
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "scope",
+    "risk"
+   ],
+   "questionIds": [
+    "governance-0081",
+    "resources-0142",
+    "governance-0050",
+    "risk-0005",
+    "schedule-0027"
+   ]
+  },
+  "vocab-0053": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "risk-0035",
+    "stakeholders-0125",
+    "resources-0132",
+    "governance-0007",
+    "stakeholders-0109"
+   ]
+  },
+  "vocab-0054": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "compliance"
+   ],
+   "questionIds": [
+    "governance-0118",
+    "governance-0093",
+    "governance-0079",
+    "governance-0047",
+    "schedule-0043"
+   ]
+  },
+  "vocab-0055": {
+   "domains": [
+    "scope"
+   ],
+   "tags": [
+    "adaptive-planning",
+    "hybrid",
+    "process"
+   ],
+   "questionIds": [
+    "scope-0035"
+   ]
+  },
+  "vocab-0056": {
+   "domains": [
+    "schedule",
+    "finance"
+   ],
+   "tags": [
+    "process",
+    "schedule",
+    "cost"
+   ],
+   "questionIds": [
+    "resources-0009",
+    "finance-0005",
+    "schedule-0008",
+    "schedule-0017",
+    "governance-0100"
+   ]
+  },
+  "vocab-0057": {
+   "domains": [
+    "risk",
+    "finance"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0060",
+    "schedule-0026",
+    "risk-0041",
+    "finance-0005",
+    "risk-0049"
+   ]
+  },
+  "vocab-0058": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "ground-rules"
+   ],
+   "questionIds": [
+    "resources-0023",
+    "resources-0140",
+    "resources-0201"
+   ]
+  },
+  "vocab-0059": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "lessons-learned",
+    "closing"
+   ],
+   "questionIds": [
+    "scope-0051",
+    "governance-0028",
+    "resources-0248",
+    "resources-0092",
+    "risk-0014"
+   ]
+  },
+  "vocab-0060": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0085",
+    "stakeholders-0065",
+    "resources-0139",
+    "stakeholders-0064",
+    "resources-0114"
+   ]
+  },
+  "vocab-0061": {
+   "domains": [
+    "stakeholders",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "stakeholders",
+    "people"
+   ],
+   "questionIds": [
+    "stakeholders-0005",
+    "stakeholders-0056",
+    "schedule-0011",
+    "stakeholders-0034",
+    "scope-0082"
+   ]
+  },
+  "vocab-0062": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "business-environment"
+   ],
+   "questionIds": [
+    "resources-0026",
+    "resources-0200",
+    "resources-0223",
+    "governance-0054",
+    "scope-0062"
+   ]
+  },
+  "vocab-0063": {
+   "domains": [
+    "resources",
+    "schedule"
+   ],
+   "tags": [
+    "schedule",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0142",
+    "schedule-0027",
+    "resources-0011",
+    "schedule-0004",
+    "scope-0018"
+   ]
+  },
+  "vocab-0064": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "communication"
+   ],
+   "questionIds": [
+    "stakeholders-0019",
+    "stakeholders-0047"
+   ]
+  },
+  "vocab-0065": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "cost",
+    "integration"
+   ],
+   "questionIds": [
+    "governance-0103",
+    "governance-0039"
+   ]
+  },
+  "vocab-0066": {
+   "domains": [
+    "scope",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "hybrid"
+   ],
+   "questionIds": [
+    "stakeholders-0016",
+    "scope-0009",
+    "schedule-0019",
+    "stakeholders-0129",
+    "scope-0047"
+   ]
+  },
+  "vocab-0067": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "artifacts"
+   ],
+   "questionIds": [
+    "scope-0033",
+    "governance-0023",
+    "stakeholders-0047"
+   ]
+  },
+  "vocab-0068": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "communication",
+    "people",
+    "hybrid"
+   ],
+   "questionIds": [
+    "stakeholders-0099",
+    "resources-0015"
+   ]
+  },
+  "vocab-0069": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "risk-0021",
+    "resources-0219",
+    "governance-0130",
+    "resources-0147",
+    "schedule-0024"
+   ]
+  },
+  "vocab-0070": {
+   "domains": [
+    "stakeholders",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "communication"
+   ],
+   "questionIds": [
+    "governance-0081",
+    "risk-0048",
+    "stakeholders-0003",
+    "governance-0118",
+    "resources-0122"
+   ]
+  },
+  "vocab-0071": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "agile"
+   ],
+   "questionIds": [
+    "scope-0041",
+    "stakeholders-0038",
+    "governance-0032",
+    "stakeholders-0124",
+    "stakeholders-0048"
+   ]
+  },
+  "vocab-0072": {
+   "domains": [
+    "stakeholders",
+    "governance"
+   ],
+   "tags": [
+    "stakeholders",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "risk-0041",
+    "governance-0044",
+    "stakeholders-0023",
+    "governance-0095",
+    "stakeholders-0118"
+   ]
+  },
+  "vocab-0073": {
+   "domains": [
+    "risk",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "business-environment"
+   ],
+   "questionIds": [
+    "governance-0018",
+    "scope-0084",
+    "resources-0198",
+    "scope-0063",
+    "risk-0055"
+   ]
+  },
+  "vocab-0074": {
+   "domains": [
+    "resources",
+    "schedule"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "agile"
+   ],
+   "questionIds": [
+    "schedule-0030",
+    "resources-0152",
+    "resources-0210",
+    "resources-0011",
+    "resources-0008"
+   ]
+  },
+  "vocab-0075": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "quality"
+   ],
+   "questionIds": [
+    "resources-0227",
+    "stakeholders-0108",
+    "resources-0027",
+    "resources-0242",
+    "resources-0112"
+   ]
+  },
+  "vocab-0076": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "quality"
+   ],
+   "questionIds": [
+    "resources-0005",
+    "governance-0081",
+    "risk-0003",
+    "resources-0027",
+    "resources-0193"
+   ]
+  },
+  "vocab-0077": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "risk-0021",
+    "resources-0072",
+    "schedule-0046",
+    "stakeholders-0064",
+    "resources-0197"
+   ]
+  },
+  "vocab-0078": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "closing"
+   ],
+   "questionIds": [
+    "governance-0020",
+    "resources-0130",
+    "resources-0146",
+    "risk-0027",
+    "resources-0162"
+   ]
+  },
+  "vocab-0079": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "agile"
+   ],
+   "questionIds": [
+    "scope-0056",
+    "governance-0066",
+    "governance-0014",
+    "governance-0101",
+    "resources-0014"
+   ]
+  },
+  "vocab-0080": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "communication",
+    "people",
+    "virtual-team"
+   ],
+   "questionIds": [
+    "resources-0207",
+    "resources-0018"
+   ]
+  },
+  "vocab-0081": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "agile"
+   ],
+   "questionIds": [
+    "scope-0029",
+    "resources-0095",
+    "scope-0011",
+    "governance-0020",
+    "resources-0250"
+   ]
+  },
+  "vocab-0082": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "procurement",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0066",
+    "resources-0173",
+    "resources-0107",
+    "resources-0086",
+    "risk-0013"
+   ]
+  },
+  "vocab-0083": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "agile"
+   ],
+   "questionIds": [
+    "governance-0126",
+    "resources-0220",
+    "stakeholders-0114",
+    "resources-0066",
+    "scope-0030"
+   ]
+  },
+  "vocab-0087": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "process"
+   ],
+   "questionIds": [
+    "stakeholders-0089",
+    "resources-0012",
+    "resources-0102"
+   ]
+  },
+  "vocab-0088": {
+   "domains": [
+    "scope",
+    "governance"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "business-environment"
+   ],
+   "questionIds": [
+    "scope-0076",
+    "governance-0071",
+    "scope-0026",
+    "scope-0074",
+    "governance-0073"
+   ]
+  },
+  "vocab-0089": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0030",
+    "resources-0034",
+    "stakeholders-0129",
+    "scope-0030",
+    "resources-0170"
+   ]
+  },
+  "vocab-0090": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "communication"
+   ],
+   "questionIds": [
+    "risk-0008",
+    "governance-0039",
+    "stakeholders-0072",
+    "governance-0084"
+   ]
+  },
+  "vocab-0091": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "business-environment"
+   ],
+   "questionIds": [
+    "governance-0113",
+    "governance-0034",
+    "governance-0052",
+    "resources-0080",
+    "governance-0128"
+   ]
+  },
+  "vocab-0092": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "business-environment"
+   ],
+   "questionIds": [
+    "resources-0195",
+    "resources-0227",
+    "governance-0068",
+    "scope-0020",
+    "governance-0055"
+   ]
+  },
+  "vocab-0093": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "risk-0010",
+    "stakeholders-0029",
+    "scope-0074",
+    "stakeholders-0037",
+    "scope-0041"
+   ]
+  },
+  "vocab-0094": {
+   "domains": [
+    "scope",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "hybrid"
+   ],
+   "questionIds": [
+    "governance-0022",
+    "scope-0029",
+    "governance-0062",
+    "scope-0005",
+    "stakeholders-0064"
+   ]
+  },
+  "vocab-0095": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "agile"
+   ],
+   "questionIds": [
+    "schedule-0021",
+    "resources-0002",
+    "resources-0026",
+    "resources-0088",
+    "resources-0237"
+   ]
+  },
+  "vocab-0096": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "closing",
+    "lessons-learned"
+   ],
+   "questionIds": [
+    "governance-0100",
+    "governance-0028",
+    "risk-0026",
+    "resources-0135",
+    "resources-0087"
+   ]
+  },
+  "vocab-0097": {
+   "domains": [
+    "risk",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "agile"
+   ],
+   "questionIds": [
+    "risk-0047",
+    "scope-0058",
+    "risk-0039",
+    "governance-0104",
+    "risk-0032"
+   ]
+  },
+  "vocab-0098": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "conflict"
+   ],
+   "questionIds": [
+    "resources-0054",
+    "resources-0058",
+    "resources-0065",
+    "resources-0115",
+    "resources-0190"
+   ]
+  },
+  "vocab-0099": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0082"
+   ]
+  },
+  "vocab-0100": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "procurement",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0136",
+    "stakeholders-0012",
+    "stakeholders-0054",
+    "resources-0052",
+    "resources-0055"
+   ]
+  },
+  "vocab-0101": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "hybrid"
+   ],
+   "questionIds": [
+    "governance-0064",
+    "resources-0200",
+    "governance-0068",
+    "governance-0104",
+    "resources-0140"
+   ]
+  },
+  "vocab-0102": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "agile"
+   ],
+   "questionIds": [
+    "resources-0113",
+    "resources-0041",
+    "risk-0029",
+    "resources-0053",
+    "resources-0047"
+   ]
+  },
+  "vocab-0103": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "business-environment"
+   ],
+   "questionIds": [
+    "resources-0098",
+    "stakeholders-0092",
+    "scope-0078",
+    "stakeholders-0052",
+    "governance-0124"
+   ]
+  },
+  "vocab-0104": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "definition-of-done"
+   ],
+   "questionIds": [
+    "scope-0060",
+    "resources-0136"
+   ]
+  },
+  "vocab-0108": {
+   "domains": [
+    "schedule",
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0166",
+    "schedule-0025",
+    "schedule-0005",
+    "stakeholders-0037",
+    "schedule-0013"
+   ]
+  },
+  "vocab-0109": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "agile"
+   ],
+   "questionIds": [
+    "stakeholders-0122",
+    "resources-0151",
+    "governance-0021",
+    "resources-0026",
+    "risk-0041"
+   ]
+  },
+  "vocab-0110": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "risk"
+   ],
+   "questionIds": [
+    "resources-0093",
+    "resources-0042",
+    "governance-0083",
+    "resources-0005",
+    "governance-0081"
+   ]
+  },
+  "vocab-0111": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0037",
+    "resources-0032",
+    "governance-0053",
+    "resources-0154",
+    "scope-0024"
+   ]
+  },
+  "vocab-0112": {
+   "domains": [
+    "schedule",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "schedule"
+   ],
+   "questionIds": [
+    "finance-0016",
+    "schedule-0002",
+    "scope-0057",
+    "schedule-0015",
+    "scope-0059"
+   ]
+  },
+  "vocab-0113": {
+   "domains": [
+    "resources",
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "quality"
+   ],
+   "questionIds": [
+    "resources-0027",
+    "schedule-0018"
+   ]
+  },
+  "vocab-0114": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "hybrid"
+   ],
+   "questionIds": [
+    "resources-0045",
+    "governance-0067",
+    "resources-0057",
+    "resources-0051",
+    "stakeholders-0010"
+   ]
+  },
+  "vocab-0115": {
+   "domains": [
+    "finance",
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0185",
+    "resources-0114",
+    "finance-0012",
+    "governance-0117",
+    "finance-0013"
+   ]
+  },
+  "vocab-0116": {
+   "domains": [
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0056"
+   ]
+  },
+  "vocab-0117": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "business-environment",
+    "value-driven-delivery",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "resources-0013",
+    "governance-0041",
+    "governance-0003",
+    "governance-0059",
+    "governance-0037"
+   ]
+  },
+  "vocab-0118": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "stakeholders",
+    "quality"
+   ],
+   "questionIds": [
+    "governance-0086",
+    "governance-0040",
+    "governance-0100"
+   ]
+  },
+  "vocab-0119": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0111",
+    "resources-0184",
+    "stakeholders-0065",
+    "resources-0139",
+    "resources-0116"
+   ]
+  },
+  "vocab-0120": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "conflict"
+   ],
+   "questionIds": [
+    "stakeholders-0066",
+    "scope-0064",
+    "resources-0181",
+    "governance-0044",
+    "scope-0080"
+   ]
+  },
+  "vocab-0121": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "quality"
+   ],
+   "questionIds": [
+    "resources-0238",
+    "governance-0065",
+    "governance-0055",
+    "governance-0006",
+    "scope-0050"
+   ]
+  },
+  "vocab-0122": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "procurement",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0156",
+    "resources-0074",
+    "resources-0087",
+    "stakeholders-0017",
+    "resources-0042"
+   ]
+  },
+  "vocab-0123": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "quality",
+    "procurement"
+   ],
+   "questionIds": [
+    "resources-0243",
+    "resources-0056",
+    "resources-0246",
+    "scope-0003",
+    "resources-0173"
+   ]
+  },
+  "vocab-0124": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "resources-0086",
+    "resources-0098",
+    "risk-0053",
+    "resources-0171",
+    "governance-0065"
+   ]
+  },
+  "vocab-0125": {
+   "domains": [
+    "finance",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "cost",
+    "business-environment"
+   ],
+   "questionIds": [
+    "finance-0002",
+    "schedule-0002",
+    "finance-0016",
+    "finance-0009",
+    "governance-0116"
+   ]
+  },
+  "vocab-0126": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "agile"
+   ],
+   "questionIds": [
+    "schedule-0002",
+    "resources-0005",
+    "schedule-0001",
+    "governance-0046",
+    "resources-0052"
+   ]
+  },
+  "vocab-0129": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0074",
+    "stakeholders-0001",
+    "stakeholders-0008",
+    "stakeholders-0048",
+    "governance-0125"
+   ]
+  },
+  "vocab-0130": {
+   "domains": [
+    "governance",
+    "finance"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "scope"
+   ],
+   "questionIds": [
+    "governance-0084",
+    "resources-0102",
+    "governance-0013",
+    "governance-0091",
+    "governance-0050"
+   ]
+  },
+  "vocab-0131": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "business-environment"
+   ],
+   "questionIds": [
+    "scope-0076",
+    "scope-0040",
+    "governance-0100",
+    "scope-0063",
+    "scope-0043"
+   ]
+  },
+  "vocab-0132": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0053",
+    "resources-0010",
+    "governance-0056",
+    "risk-0011",
+    "risk-0049"
+   ]
+  },
+  "vocab-0133": {
+   "domains": [
+    "scope",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "hybrid",
+    "agile"
+   ],
+   "questionIds": [
+    "scope-0007",
+    "scope-0006",
+    "scope-0011",
+    "stakeholders-0009",
+    "scope-0005"
+   ]
+  },
+  "vocab-0134": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "scope"
+   ],
+   "questionIds": [
+    "governance-0080"
+   ]
+  },
+  "vocab-0135": {
+   "domains": [
+    "scope",
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "schedule-0036",
+    "resources-0197",
+    "scope-0082",
+    "governance-0114",
+    "scope-0084"
+   ]
+  },
+  "vocab-0136": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "agile"
+   ],
+   "questionIds": [
+    "governance-0002",
+    "resources-0050",
+    "governance-0074",
+    "stakeholders-0116",
+    "governance-0127"
+   ]
+  },
+  "vocab-0137": {
+   "domains": [
+    "schedule",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "schedule"
+   ],
+   "questionIds": [
+    "schedule-0012",
+    "resources-0147",
+    "schedule-0022",
+    "scope-0018"
+   ]
+  },
+  "vocab-0138": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "business-environment"
+   ],
+   "questionIds": [
+    "resources-0051",
+    "governance-0008",
+    "resources-0087",
+    "governance-0089",
+    "governance-0075"
+   ]
+  },
+  "vocab-0139": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "procurement",
+    "closing"
+   ],
+   "questionIds": [
+    "resources-0131",
+    "stakeholders-0003",
+    "resources-0164",
+    "resources-0228",
+    "schedule-0027"
+   ]
+  },
+  "vocab-0140": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "quality",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0172",
+    "resources-0109",
+    "resources-0135",
+    "resources-0069",
+    "governance-0092"
+   ]
+  },
+  "vocab-0141": {
+   "domains": [
+    "scope",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "hybrid"
+   ],
+   "questionIds": [
+    "scope-0043",
+    "risk-0015",
+    "scope-0016",
+    "schedule-0012",
+    "scope-0018"
+   ]
+  },
+  "vocab-0142": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "risk"
+   ],
+   "questionIds": [
+    "resources-0043",
+    "resources-0177"
+   ]
+  },
+  "vocab-0143": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "stakeholders",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "stakeholders-0023",
+    "stakeholders-0104",
+    "stakeholders-0007",
+    "stakeholders-0081",
+    "stakeholders-0071"
+   ]
+  },
+  "vocab-0144": {
+   "domains": [
+    "resources",
+    "schedule"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0168",
+    "resources-0179",
+    "resources-0199",
+    "resources-0023",
+    "schedule-0016"
+   ]
+  },
+  "vocab-0145": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "business-environment"
+   ],
+   "questionIds": [
+    "stakeholders-0100",
+    "governance-0096",
+    "risk-0056",
+    "governance-0131",
+    "risk-0055"
+   ]
+  },
+  "vocab-0146": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0059",
+    "governance-0032",
+    "stakeholders-0124",
+    "risk-0015",
+    "resources-0032"
+   ]
+  },
+  "vocab-0150": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "virtual-team"
+   ],
+   "questionIds": [
+    "resources-0004",
+    "resources-0018",
+    "resources-0030",
+    "resources-0226",
+    "resources-0220"
+   ]
+  },
+  "vocab-0151": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "quality"
+   ],
+   "questionIds": [
+    "governance-0060",
+    "governance-0079",
+    "resources-0135",
+    "governance-0113",
+    "resources-0214"
+   ]
+  },
+  "vocab-0152": {
+   "domains": [
+    "governance",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "stakeholders",
+    "agile"
+   ],
+   "questionIds": [
+    "schedule-0045",
+    "governance-0003",
+    "stakeholders-0016",
+    "resources-0132",
+    "governance-0068"
+   ]
+  },
+  "vocab-0153": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "conflict",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0001",
+    "resources-0184",
+    "resources-0083",
+    "resources-0116",
+    "resources-0166"
+   ]
+  },
+  "vocab-0154": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "procurement"
+   ],
+   "questionIds": [
+    "resources-0164",
+    "resources-0094"
+   ]
+  },
+  "vocab-0155": {
+   "domains": [
+    "resources",
+    "schedule"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0023",
+    "scope-0002",
+    "resources-0184",
+    "schedule-0033",
+    "resources-0067"
+   ]
+  },
+  "vocab-0156": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "quality",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0246",
+    "resources-0005",
+    "resources-0057",
+    "resources-0056",
+    "schedule-0031"
+   ]
+  },
+  "vocab-0157": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0207",
+    "resources-0018",
+    "resources-0132",
+    "scope-0065",
+    "resources-0222"
+   ]
+  },
+  "vocab-0158": {
+   "domains": [
+    "scope",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "business-environment"
+   ],
+   "questionIds": [
+    "schedule-0014",
+    "governance-0110",
+    "scope-0072",
+    "scope-0074"
+   ]
+  },
+  "vocab-0159": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0145",
+    "resources-0019",
+    "governance-0106",
+    "stakeholders-0126",
+    "resources-0195"
+   ]
+  },
+  "vocab-0160": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "change-control",
+    "integration"
+   ],
+   "questionIds": [
+    "governance-0111",
+    "stakeholders-0121",
+    "resources-0141",
+    "governance-0104"
+   ]
+  },
+  "vocab-0161": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "procurement"
+   ],
+   "questionIds": [
+    "resources-0248",
+    "resources-0092"
+   ]
+  },
+  "vocab-0162": {
+   "domains": [
+    "resources",
+    "schedule"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "training"
+   ],
+   "questionIds": [
+    "resources-0040",
+    "schedule-0022"
+   ]
+  },
+  "vocab-0163": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "hybrid",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0127",
+    "governance-0086"
+   ]
+  },
+  "vocab-0164": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "communication",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0113",
+    "stakeholders-0040"
+   ]
+  },
+  "vocab-0165": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "risk"
+   ],
+   "questionIds": [
+    "governance-0013",
+    "risk-0031",
+    "governance-0024",
+    "resources-0079",
+    "governance-0047"
+   ]
+  },
+  "vocab-0166": {
+   "domains": [
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "scope"
+   ],
+   "questionIds": [
+    "scope-0052"
+   ]
+  },
+  "vocab-0167": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "quality",
+    "agile"
+   ],
+   "questionIds": [
+    "governance-0079",
+    "resources-0056",
+    "scope-0084",
+    "scope-0036",
+    "scope-0064"
+   ]
+  },
+  "vocab-0171": {
+   "domains": [
+    "scope",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0065",
+    "scope-0041",
+    "stakeholders-0130",
+    "scope-0083",
+    "resources-0057"
+   ]
+  },
+  "vocab-0172": {
+   "domains": [
+    "schedule",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "kanban"
+   ],
+   "questionIds": [
+    "resources-0060",
+    "scope-0057",
+    "schedule-0008",
+    "scope-0007",
+    "schedule-0038"
+   ]
+  },
+  "vocab-0173": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "conflict"
+   ],
+   "questionIds": [
+    "resources-0119",
+    "resources-0083",
+    "resources-0062",
+    "resources-0098"
+   ]
+  },
+  "vocab-0174": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "conflict"
+   ],
+   "questionIds": [
+    "resources-0184",
+    "resources-0189",
+    "resources-0016"
+   ]
+  },
+  "vocab-0175": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "stakeholders",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0085",
+    "resources-0207",
+    "stakeholders-0061",
+    "resources-0059",
+    "stakeholders-0029"
+   ]
+  },
+  "vocab-0176": {
+   "domains": [
+    "schedule",
+    "finance"
+   ],
+   "tags": [
+    "process",
+    "schedule",
+    "agile"
+   ],
+   "questionIds": [
+    "schedule-0002",
+    "schedule-0010",
+    "schedule-0040",
+    "finance-0003",
+    "resources-0048"
+   ]
+  },
+  "vocab-0177": {
+   "domains": [
+    "governance",
+    "schedule"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "agile"
+   ],
+   "questionIds": [
+    "schedule-0038",
+    "stakeholders-0062",
+    "governance-0097",
+    "governance-0018"
+   ]
+  },
+  "vocab-0178": {
+   "domains": [
+    "stakeholders",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "stakeholders",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0133",
+    "stakeholders-0094",
+    "governance-0025",
+    "stakeholders-0023",
+    "stakeholders-0057"
+   ]
+  },
+  "vocab-0179": {
+   "domains": [
+    "schedule",
+    "finance"
+   ],
+   "tags": [
+    "process",
+    "cost",
+    "schedule"
+   ],
+   "questionIds": [
+    "finance-0001",
+    "schedule-0002",
+    "finance-0009",
+    "schedule-0010",
+    "schedule-0040"
+   ]
+  },
+  "vocab-0180": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "governance-0086"
+   ]
+  },
+  "vocab-0181": {
+   "domains": [
+    "schedule"
+   ],
+   "tags": [
+    "adaptive-planning",
+    "process"
+   ],
+   "questionIds": [
+    "schedule-0021"
+   ]
+  },
+  "vocab-0182": {
+   "domains": [
+    "scope"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "value-driven-delivery"
+   ],
+   "questionIds": [
+    "scope-0045"
+   ]
+  },
+  "vocab-0183": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "closing",
+    "integration"
+   ],
+   "questionIds": [
+    "schedule-0026",
+    "governance-0093",
+    "stakeholders-0006",
+    "resources-0092",
+    "governance-0089"
+   ]
+  },
+  "vocab-0184": {
+   "domains": [
+    "stakeholders",
+    "governance"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "communication"
+   ],
+   "questionIds": [
+    "stakeholders-0070",
+    "stakeholders-0068",
+    "stakeholders-0084",
+    "risk-0006",
+    "governance-0109"
+   ]
+  },
+  "vocab-0185": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0031",
+    "resources-0043",
+    "resources-0245",
+    "governance-0034",
+    "stakeholders-0107"
+   ]
+  },
+  "vocab-0186": {
+   "domains": [
+    "resources",
+    "finance"
+   ],
+   "tags": [
+    "process",
+    "communication",
+    "people"
+   ],
+   "questionIds": [
+    "finance-0009",
+    "resources-0086",
+    "resources-0204",
+    "stakeholders-0120",
+    "resources-0234"
+   ]
+  },
+  "vocab-0187": {
+   "domains": [
+    "risk",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "business-environment"
+   ],
+   "questionIds": [
+    "risk-0048",
+    "scope-0059",
+    "governance-0087",
+    "risk-0044",
+    "schedule-0014"
+   ]
+  },
+  "vocab-0188": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "scope"
+   ],
+   "questionIds": [
+    "scope-0053",
+    "resources-0057",
+    "scope-0060",
+    "scope-0017"
+   ]
+  },
+  "vocab-0192": {
+   "domains": [
+    "risk",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "communication",
+    "people"
+   ],
+   "questionIds": [
+    "governance-0018",
+    "risk-0026",
+    "resources-0205",
+    "stakeholders-0101",
+    "risk-0044"
+   ]
+  },
+  "vocab-0193": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0054",
+    "resources-0192",
+    "stakeholders-0050",
+    "resources-0104",
+    "stakeholders-0040"
+   ]
+  },
+  "vocab-0194": {
+   "domains": [
+    "finance",
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "schedule-0013",
+    "resources-0023",
+    "resources-0024",
+    "finance-0001",
+    "finance-0009"
+   ]
+  },
+  "vocab-0195": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "scope"
+   ],
+   "questionIds": [
+    "governance-0084",
+    "risk-0030"
+   ]
+  },
+  "vocab-0196": {
+   "domains": [
+    "finance",
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "cost",
+    "schedule"
+   ],
+   "questionIds": [
+    "schedule-0003",
+    "finance-0006"
+   ]
+  },
+  "vocab-0197": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "scope-0037",
+    "governance-0047",
+    "stakeholders-0023",
+    "stakeholders-0112",
+    "risk-0050"
+   ]
+  },
+  "vocab-0198": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0135",
+    "stakeholders-0008",
+    "resources-0008",
+    "resources-0059",
+    "resources-0061"
+   ]
+  },
+  "vocab-0199": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "communication",
+    "people",
+    "agile"
+   ],
+   "questionIds": [
+    "stakeholders-0010",
+    "resources-0091",
+    "stakeholders-0009",
+    "scope-0069"
+   ]
+  },
+  "vocab-0200": {
+   "domains": [
+    "scope",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "scope-0043",
+    "scope-0041",
+    "scope-0017",
+    "scope-0061",
+    "risk-0028"
+   ]
+  },
+  "vocab-0201": {
+   "domains": [
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0016"
+   ]
+  },
+  "vocab-0202": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "adaptive-planning"
+   ],
+   "questionIds": [
+    "resources-0062",
+    "resources-0150",
+    "scope-0008"
+   ]
+  },
+  "vocab-0203": {
+   "domains": [
+    "schedule",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "burndown"
+   ],
+   "questionIds": [
+    "schedule-0025",
+    "scope-0015",
+    "risk-0028",
+    "schedule-0015"
+   ]
+  },
+  "vocab-0204": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "change-management",
+    "process"
+   ],
+   "questionIds": [
+    "governance-0057",
+    "governance-0021"
+   ]
+  },
+  "vocab-0205": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "communication",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0148",
+    "resources-0143"
+   ]
+  },
+  "vocab-0206": {
+   "domains": [
+    "scope",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "governance-0019",
+    "scope-0068",
+    "scope-0053",
+    "scope-0027",
+    "scope-0017"
+   ]
+  },
+  "vocab-0207": {
+   "domains": [
+    "finance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "procurement",
+    "agile"
+   ],
+   "questionIds": [
+    "risk-0008",
+    "finance-0012",
+    "resources-0003",
+    "finance-0007"
+   ]
+  },
+  "vocab-0208": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "risk"
+   ],
+   "questionIds": [
+    "scope-0011",
+    "risk-0050",
+    "resources-0014",
+    "governance-0080",
+    "stakeholders-0123"
+   ]
+  },
+  "vocab-0209": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "benefits"
+   ],
+   "questionIds": [
+    "stakeholders-0087",
+    "resources-0050",
+    "governance-0026"
+   ]
+  },
+  "vocab-0212": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0006"
+   ]
+  },
+  "vocab-0213": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "quality"
+   ],
+   "questionIds": [
+    "scope-0036",
+    "governance-0036"
+   ]
+  },
+  "vocab-0214": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "business-case",
+    "change-control"
+   ],
+   "questionIds": [
+    "governance-0084",
+    "resources-0102",
+    "governance-0091",
+    "governance-0114"
+   ]
+  },
+  "vocab-0215": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "resources-0162",
+    "resources-0145",
+    "stakeholders-0011"
+   ]
+  },
+  "vocab-0216": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "stakeholders",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0189",
+    "stakeholders-0094",
+    "stakeholders-0025",
+    "stakeholders-0100"
+   ]
+  },
+  "vocab-0217": {
+   "domains": [
+    "governance",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "communication",
+    "business-environment"
+   ],
+   "questionIds": [
+    "stakeholders-0102",
+    "risk-0014",
+    "governance-0029",
+    "stakeholders-0094",
+    "schedule-0019"
+   ]
+  },
+  "vocab-0219": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "scope",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "governance-0098",
+    "governance-0084"
+   ]
+  },
+  "vocab-0220": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "resources",
+    "training"
+   ],
+   "questionIds": [
+    "resources-0040",
+    "resources-0063"
+   ]
+  },
+  "vocab-0221": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "governance-0049",
+    "risk-0032",
+    "governance-0076",
+    "governance-0045"
+   ]
+  },
+  "vocab-0222": {
+   "domains": [
+    "scope",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "adaptive-planning",
+    "business-environment"
+   ],
+   "questionIds": [
+    "scope-0047",
+    "scope-0035",
+    "stakeholders-0074",
+    "scope-0037",
+    "scope-0073"
+   ]
+  },
+  "vocab-0223": {
+   "domains": [
+    "risk",
+    "governance"
+   ],
+   "tags": [
+    "risk",
+    "process",
+    "business-environment"
+   ],
+   "questionIds": [
+    "finance-0013",
+    "governance-0027",
+    "governance-0047",
+    "risk-0055",
+    "risk-0004"
+   ]
+  },
+  "vocab-0224": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "procurement",
+    "quality"
+   ],
+   "questionIds": [
+    "risk-0036",
+    "resources-0025"
+   ]
+  },
+  "vocab-0225": {
+   "domains": [
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "quality",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0010",
+    "risk-0036"
+   ]
+  },
+  "vocab-0226": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "quality"
+   ],
+   "questionIds": [
+    "resources-0135",
+    "resources-0009"
+   ]
+  },
+  "vocab-0227": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "risk",
+    "business-environment",
+    "business-value"
+   ],
+   "questionIds": [
+    "risk-0015",
+    "governance-0071",
+    "resources-0040"
+   ]
+  },
+  "vocab-0228": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0046",
+    "resources-0016",
+    "resources-0073"
+   ]
+  },
+  "vocab-0229": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0125",
+    "resources-0008",
+    "resources-0184",
+    "resources-0189",
+    "resources-0024"
+   ]
+  },
+  "vocab-0230": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "agile"
+   ],
+   "questionIds": [
+    "stakeholders-0104",
+    "resources-0085",
+    "resources-0027",
+    "resources-0172",
+    "schedule-0016"
+   ]
+  },
+  "vocab-0231": {
+   "domains": [
+    "finance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "cost",
+    "risk"
+   ],
+   "questionIds": [
+    "finance-0016",
+    "finance-0011",
+    "schedule-0010",
+    "risk-0005"
+   ]
+  },
+  "vocab-0232": {
+   "domains": [
+    "finance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "cost",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0005",
+    "finance-0004"
+   ]
+  },
+  "vocab-0234": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "business-environment",
+    "people",
+    "adaptive-planning"
+   ],
+   "questionIds": [
+    "scope-0037",
+    "stakeholders-0127",
+    "resources-0059"
+   ]
+  },
+  "vocab-0235": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "business-environment"
+   ],
+   "questionIds": [
+    "governance-0089",
+    "governance-0128",
+    "governance-0126",
+    "resources-0239",
+    "resources-0124"
+   ]
+  },
+  "vocab-0236": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "closing"
+   ],
+   "questionIds": [
+    "resources-0112",
+    "scope-0013",
+    "governance-0074"
+   ]
+  },
+  "vocab-0237": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0146"
+   ]
+  },
+  "vocab-0238": {
+   "domains": [
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0040",
+    "risk-0007",
+    "risk-0024"
+   ]
+  },
+  "vocab-0239": {
+   "domains": [
+    "governance",
+    "schedule"
+   ],
+   "tags": [
+    "agile",
+    "business-environment",
+    "process"
+   ],
+   "questionIds": [
+    "governance-0013",
+    "schedule-0015",
+    "scope-0050"
+   ]
+  },
+  "vocab-0240": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "conflict"
+   ],
+   "questionIds": [
+    "stakeholders-0129",
+    "scope-0055",
+    "resources-0148",
+    "resources-0239",
+    "scope-0060"
+   ]
+  },
+  "vocab-0241": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "lessons-learned"
+   ],
+   "questionIds": [
+    "stakeholders-0086",
+    "governance-0016",
+    "risk-0023"
+   ]
+  },
+  "vocab-0242": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "quality",
+    "people"
+   ],
+   "questionIds": [
+    "scope-0075",
+    "resources-0167",
+    "scope-0003",
+    "governance-0046",
+    "resources-0159"
+   ]
+  },
+  "vocab-0244": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "communication",
+    "people",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0064"
+   ]
+  },
+  "vocab-0245": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "conflict",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0064"
+   ]
+  },
+  "vocab-0246": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "agile"
+   ],
+   "questionIds": [
+    "scope-0019",
+    "governance-0039",
+    "stakeholders-0050",
+    "scope-0032",
+    "governance-0131"
+   ]
+  },
+  "vocab-0247": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "adaptive-planning",
+    "business-environment",
+    "hybrid"
+   ],
+   "questionIds": [
+    "resources-0047",
+    "scope-0010"
+   ]
+  },
+  "vocab-0248": {
+   "domains": [
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0037"
+   ]
+  },
+  "vocab-0249": {
+   "domains": [
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "business-environment"
+   ],
+   "questionIds": [
+    "risk-0045",
+    "risk-0009",
+    "risk-0043"
+   ]
+  },
+  "vocab-0250": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0084",
+    "stakeholders-0022",
+    "governance-0062",
+    "resources-0048"
+   ]
+  },
+  "vocab-0251": {
+   "domains": [
+    "schedule",
+    "finance"
+   ],
+   "tags": [
+    "process",
+    "cost",
+    "schedule"
+   ],
+   "questionIds": [
+    "resources-0005",
+    "schedule-0011",
+    "finance-0003",
+    "schedule-0014"
+   ]
+  },
+  "vocab-0255": {
+   "domains": [
+    "scope"
+   ],
+   "tags": [
+    "ethics",
+    "predictive",
+    "process"
+   ],
+   "questionIds": [
+    "scope-0051",
+    "scope-0001"
+   ]
+  },
+  "vocab-0256": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "scope",
+    "business-environment"
+   ],
+   "questionIds": [
+    "scope-0023",
+    "scope-0034",
+    "stakeholders-0087",
+    "scope-0003",
+    "governance-0095"
+   ]
+  },
+  "vocab-0257": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "agile"
+   ],
+   "questionIds": [
+    "resources-0062",
+    "scope-0029",
+    "resources-0124",
+    "resources-0040",
+    "resources-0001"
+   ]
+  },
+  "vocab-0258": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0069",
+    "scope-0025",
+    "schedule-0016",
+    "stakeholders-0058",
+    "scope-0040"
+   ]
+  },
+  "vocab-0259": {
+   "domains": [
+    "stakeholders",
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "schedule-0005",
+    "stakeholders-0032",
+    "governance-0066",
+    "stakeholders-0110",
+    "schedule-0046"
+   ]
+  },
+  "vocab-0260": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "communication",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0063",
+    "stakeholders-0032",
+    "stakeholders-0025",
+    "stakeholders-0020"
+   ]
+  },
+  "vocab-0261": {
+   "domains": [
+    "resources",
+    "schedule"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0139",
+    "resources-0039",
+    "schedule-0008",
+    "resources-0031"
+   ]
+  },
+  "vocab-0262": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "agile"
+   ],
+   "questionIds": [
+    "resources-0106",
+    "resources-0113",
+    "resources-0122",
+    "stakeholders-0106",
+    "governance-0051"
+   ]
+  },
+  "vocab-0263": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "business-environment",
+    "communication",
+    "governance"
+   ],
+   "questionIds": [
+    "resources-0106",
+    "stakeholders-0040",
+    "governance-0128"
+   ]
+  },
+  "vocab-0264": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "procurement"
+   ],
+   "questionIds": [
+    "resources-0248",
+    "resources-0092",
+    "resources-0196",
+    "resources-0163"
+   ]
+  },
+  "vocab-0265": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "emotional-intelligence"
+   ],
+   "questionIds": [
+    "resources-0074",
+    "stakeholders-0130",
+    "resources-0065"
+   ]
+  },
+  "vocab-0266": {
+   "domains": [
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "schedule"
+   ],
+   "questionIds": [
+    "schedule-0014"
+   ]
+  },
+  "vocab-0267": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0060",
+    "resources-0250",
+    "resources-0177",
+    "scope-0004",
+    "resources-0185"
+   ]
+  },
+  "vocab-0268": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "quality",
+    "business-environment"
+   ],
+   "questionIds": [
+    "governance-0026",
+    "schedule-0042",
+    "governance-0089",
+    "scope-0034",
+    "scope-0013"
+   ]
+  },
+  "vocab-0269": {
+   "domains": [
+    "scope",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "agile"
+   ],
+   "questionIds": [
+    "stakeholders-0091",
+    "resources-0017",
+    "governance-0102",
+    "scope-0008",
+    "governance-0025"
+   ]
+  },
+  "vocab-0270": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "business-environment"
+   ],
+   "questionIds": [
+    "scope-0036",
+    "governance-0060",
+    "risk-0040",
+    "stakeholders-0039",
+    "governance-0079"
+   ]
+  },
+  "vocab-0271": {
+   "domains": [
+    "resources",
+    "schedule"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "agile"
+   ],
+   "questionIds": [
+    "resources-0097",
+    "schedule-0016",
+    "stakeholders-0031"
+   ]
+  },
+  "vocab-0272": {
+   "domains": [
+    "finance",
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "cost",
+    "business-environment"
+   ],
+   "questionIds": [
+    "finance-0002",
+    "finance-0011",
+    "finance-0005",
+    "schedule-0010",
+    "schedule-0011"
+   ]
+  },
+  "vocab-0274": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "communication",
+    "process"
+   ],
+   "questionIds": [
+    "governance-0035"
+   ]
+  },
+  "vocab-0275": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "quality"
+   ],
+   "questionIds": [
+    "scope-0003",
+    "resources-0056"
+   ]
+  },
+  "vocab-0276": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "communication",
+    "framework"
+   ],
+   "questionIds": [
+    "governance-0038",
+    "governance-0043"
+   ]
+  },
+  "vocab-0277": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "adaptive-planning",
+    "agile",
+    "hybrid"
+   ],
+   "questionIds": [
+    "resources-0174",
+    "scope-0005"
+   ]
+  },
+  "vocab-0278": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0137",
+    "stakeholders-0122",
+    "stakeholders-0070",
+    "risk-0028"
+   ]
+  },
+  "vocab-0279": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "business-environment",
+    "communication",
+    "people"
+   ],
+   "questionIds": [
+    "stakeholders-0014",
+    "stakeholders-0009"
+   ]
+  },
+  "vocab-0280": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "procurement",
+    "agile"
+   ],
+   "questionIds": [
+    "scope-0036",
+    "resources-0003",
+    "schedule-0017",
+    "governance-0131",
+    "governance-0091"
+   ]
+  },
+  "vocab-0281": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "agile"
+   ],
+   "questionIds": [
+    "resources-0060",
+    "scope-0033",
+    "stakeholders-0028",
+    "resources-0033",
+    "stakeholders-0057"
+   ]
+  },
+  "vocab-0282": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "business-environment"
+   ],
+   "questionIds": [
+    "schedule-0042",
+    "stakeholders-0002",
+    "governance-0003",
+    "governance-0059",
+    "risk-0040"
+   ]
+  },
+  "vocab-0283": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "business-environment"
+   ],
+   "questionIds": [
+    "governance-0035",
+    "stakeholders-0079",
+    "governance-0122",
+    "resources-0065"
+   ]
+  },
+  "vocab-0285": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0139",
+    "stakeholders-0007",
+    "stakeholders-0023",
+    "resources-0117",
+    "resources-0011"
+   ]
+  },
+  "vocab-0286": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "communication"
+   ],
+   "questionIds": [
+    "governance-0079",
+    "resources-0248",
+    "stakeholders-0105",
+    "resources-0092",
+    "schedule-0022"
+   ]
+  },
+  "vocab-0287": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "value-driven-delivery",
+    "process"
+   ],
+   "questionIds": [
+    "governance-0064",
+    "governance-0068",
+    "governance-0059",
+    "governance-0033",
+    "governance-0129"
+   ]
+  },
+  "vocab-0288": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0093"
+   ]
+  },
+  "vocab-0289": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "procurement",
+    "business-environment"
+   ],
+   "questionIds": [
+    "governance-0110",
+    "resources-0163",
+    "resources-0248",
+    "resources-0092",
+    "governance-0077"
+   ]
+  },
+  "vocab-0290": {
+   "domains": [
+    "stakeholders",
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "communication",
+    "process"
+   ],
+   "questionIds": [
+    "governance-0039",
+    "stakeholders-0040",
+    "stakeholders-0013",
+    "risk-0002"
+   ]
+  },
+  "vocab-0291": {
+   "domains": [
+    "governance",
+    "stakeholders"
+   ],
+   "tags": [
+    "business-environment",
+    "communication",
+    "process"
+   ],
+   "questionIds": [
+    "stakeholders-0077",
+    "governance-0002"
+   ]
+  },
+  "vocab-0293": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "governance",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "governance-0044",
+    "governance-0129"
+   ]
+  },
+  "vocab-0294": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "quality",
+    "agile"
+   ],
+   "questionIds": [
+    "governance-0100",
+    "resources-0217",
+    "resources-0240",
+    "resources-0242"
+   ]
+  },
+  "vocab-0297": {
+   "domains": [
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "schedule"
+   ],
+   "questionIds": [
+    "schedule-0004"
+   ]
+  },
+  "vocab-0298": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "business-environment"
+   ],
+   "questionIds": [
+    "stakeholders-0062",
+    "scope-0012",
+    "resources-0093"
+   ]
+  },
+  "vocab-0300": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "risk"
+   ],
+   "questionIds": [
+    "governance-0096"
+   ]
+  },
+  "vocab-0301": {
+   "domains": [
+    "governance",
+    "stakeholders"
+   ],
+   "tags": [
+    "hybrid",
+    "process",
+    "communication"
+   ],
+   "questionIds": [
+    "stakeholders-0073",
+    "governance-0022"
+   ]
+  },
+  "vocab-0302": {
+   "domains": [
+    "stakeholders",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "stakeholders",
+    "agile"
+   ],
+   "questionIds": [
+    "stakeholders-0002",
+    "stakeholders-0041",
+    "governance-0095"
+   ]
+  },
+  "vocab-0303": {
+   "domains": [
+    "stakeholders",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "governance-0029",
+    "stakeholders-0005",
+    "stakeholders-0052",
+    "stakeholders-0096",
+    "governance-0089"
+   ]
+  },
+  "vocab-0304": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "scope"
+   ],
+   "questionIds": [
+    "governance-0081"
+   ]
+  },
+  "vocab-0305": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "risk",
+    "business-environment",
+    "cost"
+   ],
+   "questionIds": [
+    "risk-0002",
+    "resources-0014"
+   ]
+  },
+  "vocab-0306": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "business-environment"
+   ],
+   "questionIds": [
+    "governance-0090",
+    "governance-0054",
+    "stakeholders-0095",
+    "scope-0077"
+   ]
+  },
+  "vocab-0307": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "framework",
+    "hybrid",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0136",
+    "scope-0009"
+   ]
+  },
+  "vocab-0308": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "communication",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "stakeholders-0097",
+    "stakeholders-0113"
+   ]
+  },
+  "vocab-0309": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "communication",
+    "people"
+   ],
+   "questionIds": [
+    "stakeholders-0048"
+   ]
+  },
+  "vocab-0310": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "procurement",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0108",
+    "resources-0042",
+    "resources-0244"
+   ]
+  },
+  "vocab-0311": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "business-environment",
+    "risk",
+    "process"
+   ],
+   "questionIds": [
+    "risk-0002",
+    "scope-0020",
+    "governance-0096",
+    "scope-0074",
+    "governance-0071"
+   ]
+  },
+  "vocab-0312": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "agile",
+    "process"
+   ],
+   "questionIds": [
+    "governance-0118",
+    "governance-0056"
+   ]
+  },
+  "vocab-0313": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "business-environment",
+    "compliance",
+    "process"
+   ],
+   "questionIds": [
+    "governance-0054",
+    "risk-0022"
+   ]
+  },
+  "vocab-0314": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "change-control",
+    "risk"
+   ],
+   "questionIds": [
+    "governance-0111",
+    "risk-0035"
+   ]
+  },
+  "vocab-0318": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0110",
+    "resources-0166",
+    "resources-0049",
+    "stakeholders-0129"
+   ]
+  },
+  "vocab-0320": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "emotional-intelligence",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0065",
+    "stakeholders-0045"
+   ]
+  },
+  "vocab-0321": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "quality"
+   ],
+   "questionIds": [
+    "resources-0009"
+   ]
+  },
+  "vocab-0322": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "business-environment"
+   ],
+   "questionIds": [
+    "governance-0027",
+    "finance-0013",
+    "resources-0088",
+    "resources-0056",
+    "governance-0047"
+   ]
+  },
+  "vocab-0324": {
+   "domains": [
+    "schedule",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "adaptive-planning"
+   ],
+   "questionIds": [
+    "scope-0039",
+    "schedule-0008"
+   ]
+  },
+  "vocab-0325": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "change-management",
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "governance-0027"
+   ]
+  },
+  "vocab-0326": {
+   "domains": [
+    "finance",
+    "schedule"
+   ],
+   "tags": [
+    "cost",
+    "process",
+    "business-environment"
+   ],
+   "questionIds": [
+    "finance-0002",
+    "schedule-0011",
+    "finance-0003",
+    "finance-0004"
+   ]
+  },
+  "vocab-0327": {
+   "domains": [
+    "schedule",
+    "resources"
+   ],
+   "tags": [
+    "schedule",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0005",
+    "schedule-0001",
+    "schedule-0018",
+    "schedule-0040",
+    "schedule-0037"
+   ]
+  },
+  "vocab-0328": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "business-environment",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0189",
+    "scope-0050",
+    "stakeholders-0094",
+    "governance-0021",
+    "governance-0124"
+   ]
+  },
+  "vocab-0329": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "virtual-team"
+   ],
+   "questionIds": [
+    "stakeholders-0080",
+    "resources-0162",
+    "stakeholders-0027",
+    "resources-0234"
+   ]
+  },
+  "vocab-0330": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0162"
+   ]
+  },
+  "vocab-0331": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0016",
+    "resources-0162"
+   ]
+  },
+  "vocab-0332": {
+   "domains": [
+    "governance",
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "schedule"
+   ],
+   "questionIds": [
+    "resources-0152",
+    "scope-0044",
+    "governance-0111",
+    "schedule-0039",
+    "governance-0065"
+   ]
+  },
+  "vocab-0333": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "stakeholders",
+    "process"
+   ],
+   "questionIds": [
+    "scope-0030",
+    "stakeholders-0122",
+    "resources-0192",
+    "resources-0017",
+    "resources-0046"
+   ]
+  },
+  "vocab-0334": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0048",
+    "stakeholders-0102",
+    "risk-0015",
+    "risk-0026",
+    "resources-0101"
+   ]
+  },
+  "vocab-0335": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "adaptive-planning",
+    "business-environment"
+   ],
+   "questionIds": [
+    "risk-0015",
+    "schedule-0020",
+    "governance-0048"
+   ]
+  },
+  "vocab-0339": {
+   "domains": [
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0056"
+   ]
+  },
+  "vocab-0340": {
+   "domains": [
+    "scope",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "adaptive-planning"
+   ],
+   "questionIds": [
+    "governance-0036",
+    "scope-0042",
+    "scope-0037"
+   ]
+  },
+  "vocab-0341": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "communication"
+   ],
+   "questionIds": [
+    "stakeholders-0063",
+    "resources-0119",
+    "resources-0139",
+    "governance-0028",
+    "resources-0185"
+   ]
+  },
+  "vocab-0342": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0011",
+    "scope-0031"
+   ]
+  },
+  "vocab-0343": {
+   "domains": [
+    "schedule",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "schedule",
+    "agile"
+   ],
+   "questionIds": [
+    "schedule-0034",
+    "schedule-0007",
+    "risk-0028",
+    "schedule-0015",
+    "schedule-0003"
+   ]
+  },
+  "vocab-0344": {
+   "domains": [
+    "finance",
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "cost",
+    "business-environment"
+   ],
+   "questionIds": [
+    "finance-0002",
+    "finance-0016",
+    "schedule-0002",
+    "governance-0116",
+    "finance-0011"
+   ]
+  },
+  "vocab-0345": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "adaptive-planning",
+    "integration"
+   ],
+   "questionIds": [
+    "governance-0088",
+    "risk-0028",
+    "governance-0106",
+    "schedule-0021"
+   ]
+  },
+  "vocab-0346": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0126",
+    "resources-0051",
+    "resources-0150",
+    "resources-0191",
+    "resources-0017"
+   ]
+  },
+  "vocab-0347": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "agile"
+   ],
+   "questionIds": [
+    "stakeholders-0062",
+    "resources-0157",
+    "resources-0193",
+    "resources-0004",
+    "stakeholders-0106"
+   ]
+  },
+  "vocab-0348": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "scope-0016",
+    "resources-0006"
+   ]
+  },
+  "vocab-0349": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0049"
+   ]
+  },
+  "vocab-0350": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "closing"
+   ],
+   "questionIds": [
+    "governance-0033",
+    "governance-0100",
+    "governance-0039",
+    "governance-0089"
+   ]
+  },
+  "vocab-0351": {
+   "domains": [
+    "governance",
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "schedule",
+    "business-environment"
+   ],
+   "questionIds": [
+    "governance-0105",
+    "governance-0049",
+    "scope-0021",
+    "schedule-0029",
+    "schedule-0019"
+   ]
+  },
+  "vocab-0352": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "hybrid"
+   ],
+   "questionIds": [
+    "resources-0091",
+    "resources-0127"
+   ]
+  },
+  "vocab-0353": {
+   "domains": [
+    "stakeholders",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "business-environment"
+   ],
+   "questionIds": [
+    "risk-0005",
+    "stakeholders-0128",
+    "governance-0096",
+    "stakeholders-0047"
+   ]
+  },
+  "vocab-0354": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "leadership",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0083",
+    "resources-0029"
+   ]
+  },
+  "vocab-0355": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "scope-0064",
+    "resources-0101",
+    "governance-0112",
+    "stakeholders-0051",
+    "scope-0066"
+   ]
+  },
+  "vocab-0356": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "adaptive-planning",
+    "agile"
+   ],
+   "questionIds": [
+    "scope-0046",
+    "stakeholders-0018",
+    "resources-0123"
+   ]
+  },
+  "vocab-0360": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "governance",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0002",
+    "governance-0105"
+   ]
+  },
+  "vocab-0361": {
+   "domains": [
+    "scope"
+   ],
+   "tags": [
+    "ethics",
+    "predictive",
+    "process"
+   ],
+   "questionIds": [
+    "scope-0001",
+    "scope-0049"
+   ]
+  },
+  "vocab-0362": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "agile",
+    "business-value"
+   ],
+   "questionIds": [
+    "governance-0013",
+    "governance-0087"
+   ]
+  },
+  "vocab-0363": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "acceptance-criteria"
+   ],
+   "questionIds": [
+    "resources-0168",
+    "scope-0058"
+   ]
+  },
+  "vocab-0365": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "agile",
+    "compliance"
+   ],
+   "questionIds": [
+    "governance-0070",
+    "governance-0063",
+    "governance-0124"
+   ]
+  },
+  "vocab-0366": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0084"
+   ]
+  },
+  "vocab-0367": {
+   "domains": [
+    "schedule"
+   ],
+   "tags": [
+    "adaptive-planning",
+    "process"
+   ],
+   "questionIds": [
+    "schedule-0020"
+   ]
+  },
+  "vocab-0368": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "emotional-intelligence"
+   ],
+   "questionIds": [
+    "resources-0065",
+    "risk-0038"
+   ]
+  },
+  "vocab-0369": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0019"
+   ]
+  },
+  "vocab-0370": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0035",
+    "resources-0194",
+    "risk-0006",
+    "resources-0102"
+   ]
+  },
+  "vocab-0371": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "procurement",
+    "agile"
+   ],
+   "questionIds": [
+    "resources-0196",
+    "resources-0163",
+    "resources-0153"
+   ]
+  },
+  "vocab-0372": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "change-control",
+    "process"
+   ],
+   "questionIds": [
+    "governance-0015"
+   ]
+  },
+  "vocab-0374": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "procurement"
+   ],
+   "questionIds": [
+    "stakeholders-0012",
+    "governance-0100",
+    "governance-0099",
+    "risk-0020",
+    "governance-0094"
+   ]
+  },
+  "vocab-0375": {
+   "domains": [
+    "risk",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0126",
+    "risk-0041",
+    "risk-0018",
+    "resources-0124",
+    "risk-0014"
+   ]
+  },
+  "vocab-0376": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "business-environment"
+   ],
+   "questionIds": [
+    "resources-0207",
+    "governance-0037",
+    "scope-0032",
+    "governance-0043",
+    "resources-0225"
+   ]
+  },
+  "vocab-0377": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0047"
+   ]
+  },
+  "vocab-0378": {
+   "domains": [
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "scope-0019"
+   ]
+  },
+  "vocab-0381": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "communication",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "stakeholders-0010",
+    "stakeholders-0009",
+    "stakeholders-0026"
+   ]
+  },
+  "vocab-0382": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "stakeholders",
+    "conflict"
+   ],
+   "questionIds": [
+    "stakeholders-0008",
+    "resources-0176",
+    "stakeholders-0094"
+   ]
+  },
+  "vocab-0383": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "procurement"
+   ],
+   "questionIds": [
+    "resources-0158"
+   ]
+  },
+  "vocab-0384": {
+   "domains": [
+    "stakeholders",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "stakeholders",
+    "people"
+   ],
+   "questionIds": [
+    "stakeholders-0108",
+    "stakeholders-0071",
+    "scope-0046",
+    "stakeholders-0100",
+    "stakeholders-0016"
+   ]
+  },
+  "vocab-0385": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "communication"
+   ],
+   "questionIds": [
+    "scope-0028",
+    "resources-0139"
+   ]
+  },
+  "vocab-0386": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "conflict",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0068"
+   ]
+  },
+  "vocab-0387": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0114",
+    "governance-0040",
+    "resources-0157",
+    "risk-0038"
+   ]
+  },
+  "vocab-0388": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "closing",
+    "knowledge-transfer"
+   ],
+   "questionIds": [
+    "scope-0052",
+    "resources-0026",
+    "governance-0092"
+   ]
+  },
+  "vocab-0389": {
+   "domains": [
+    "risk",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "business-environment"
+   ],
+   "questionIds": [
+    "risk-0003",
+    "risk-0052",
+    "scope-0034",
+    "resources-0158"
+   ]
+  },
+  "vocab-0390": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "hybrid",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0195"
+   ]
+  },
+  "vocab-0391": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "process"
+   ],
+   "questionIds": [
+    "governance-0118",
+    "resources-0241",
+    "schedule-0024",
+    "scope-0048",
+    "resources-0050"
+   ]
+  },
+  "vocab-0394": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "communication",
+    "people"
+   ],
+   "questionIds": [
+    "scope-0068",
+    "resources-0031"
+   ]
+  },
+  "vocab-0395": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "resources-0211",
+    "resources-0177",
+    "risk-0035",
+    "risk-0009",
+    "resources-0091"
+   ]
+  },
+  "vocab-0396": {
+   "domains": [
+    "scope"
+   ],
+   "tags": [
+    "framework",
+    "hybrid",
+    "process"
+   ],
+   "questionIds": [
+    "scope-0009"
+   ]
+  },
+  "vocab-0397": {
+   "domains": [
+    "resources",
+    "schedule"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "agile"
+   ],
+   "questionIds": [
+    "resources-0013",
+    "schedule-0022",
+    "resources-0233",
+    "resources-0177",
+    "resources-0145"
+   ]
+  },
+  "vocab-0398": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "risk-0008",
+    "governance-0059",
+    "governance-0086",
+    "governance-0042",
+    "governance-0095"
+   ]
+  },
+  "vocab-0401": {
+   "domains": [
+    "risk",
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "risk",
+    "agile"
+   ],
+   "questionIds": [
+    "risk-0001",
+    "governance-0110",
+    "risk-0011",
+    "stakeholders-0045"
+   ]
+  },
+  "vocab-0402": {
+   "domains": [
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "schedule"
+   ],
+   "questionIds": [
+    "schedule-0028",
+    "schedule-0009"
+   ]
+  },
+  "vocab-0403": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "change-management"
+   ],
+   "questionIds": [
+    "resources-0114",
+    "resources-0050"
+   ]
+  },
+  "vocab-0404": {
+   "domains": [
+    "stakeholders",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "communication"
+   ],
+   "questionIds": [
+    "stakeholders-0111",
+    "risk-0039",
+    "schedule-0011",
+    "scope-0078",
+    "resources-0035"
+   ]
+  },
+  "vocab-0405": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "closing",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0013",
+    "governance-0020"
+   ]
+  },
+  "vocab-0406": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0088",
+    "scope-0061",
+    "schedule-0013",
+    "stakeholders-0075",
+    "scope-0047"
+   ]
+  },
+  "vocab-0407": {
+   "domains": [
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0042"
+   ]
+  },
+  "vocab-0408": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "lessons-learned",
+    "people"
+   ],
+   "questionIds": [
+    "governance-0016",
+    "risk-0040",
+    "resources-0230",
+    "stakeholders-0023",
+    "governance-0088"
+   ]
+  },
+  "vocab-0409": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "procurement"
+   ],
+   "questionIds": [
+    "resources-0107"
+   ]
+  },
+  "vocab-0410": {
+   "domains": [
+    "scope",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "framework",
+    "hybrid"
+   ],
+   "questionIds": [
+    "stakeholders-0088",
+    "scope-0011"
+   ]
+  },
+  "vocab-0411": {
+   "domains": [
+    "finance",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "cost",
+    "integration"
+   ],
+   "questionIds": [
+    "governance-0107",
+    "finance-0010",
+    "finance-0004"
+   ]
+  },
+  "vocab-0412": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0066",
+    "stakeholders-0016",
+    "risk-0016",
+    "resources-0108",
+    "risk-0050"
+   ]
+  },
+  "vocab-0413": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "resources-0152",
+    "stakeholders-0020"
+   ]
+  },
+  "vocab-0414": {
+   "domains": [
+    "governance",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "communication",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0005",
+    "governance-0011"
+   ]
+  },
+  "vocab-0415": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "communication",
+    "people",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0110",
+    "resources-0016"
+   ]
+  },
+  "vocab-0416": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "hybrid"
+   ],
+   "questionIds": [
+    "governance-0036",
+    "scope-0018"
+   ]
+  },
+  "vocab-0417": {
+   "domains": [
+    "schedule",
+    "finance"
+   ],
+   "tags": [
+    "process",
+    "cost",
+    "schedule"
+   ],
+   "questionIds": [
+    "schedule-0002",
+    "finance-0011",
+    "schedule-0010",
+    "finance-0008",
+    "schedule-0011"
+   ]
+  },
+  "vocab-0418": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "business-environment",
+    "agile",
+    "business-value"
+   ],
+   "questionIds": [
+    "governance-0013",
+    "governance-0073",
+    "resources-0249",
+    "governance-0007",
+    "resources-0038"
+   ]
+  },
+  "vocab-0419": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "business-environment"
+   ],
+   "questionIds": [
+    "scope-0053",
+    "stakeholders-0037",
+    "resources-0116",
+    "scope-0056",
+    "risk-0052"
+   ]
+  },
+  "vocab-0423": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "procurement"
+   ],
+   "questionIds": [
+    "resources-0087",
+    "resources-0025"
+   ]
+  },
+  "vocab-0424": {
+   "domains": [
+    "resources",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "people",
+    "communication"
+   ],
+   "questionIds": [
+    "risk-0027",
+    "resources-0089",
+    "governance-0038",
+    "stakeholders-0128",
+    "stakeholders-0047"
+   ]
+  },
+  "vocab-0425": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "communication",
+    "conflict"
+   ],
+   "questionIds": [
+    "resources-0089",
+    "stakeholders-0128",
+    "stakeholders-0047",
+    "resources-0191",
+    "governance-0043"
+   ]
+  },
+  "vocab-0426": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "business-environment"
+   ],
+   "questionIds": [
+    "governance-0016",
+    "resources-0087",
+    "governance-0116"
+   ]
+  },
+  "vocab-0427": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "communication",
+    "process",
+    "virtual-team"
+   ],
+   "questionIds": [
+    "stakeholders-0027"
+   ]
+  },
+  "vocab-0428": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "cost",
+    "people",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "governance-0008"
+   ]
+  },
+  "vocab-0429": {
+   "domains": [
+    "resources",
+    "risk"
+   ],
+   "tags": [
+    "process",
+    "communication",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0135",
+    "stakeholders-0066",
+    "risk-0037"
+   ]
+  },
+  "vocab-0430": {
+   "domains": [
+    "risk",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "agile"
+   ],
+   "questionIds": [
+    "resources-0142",
+    "scope-0019",
+    "risk-0036",
+    "risk-0024"
+   ]
+  },
+  "vocab-0431": {
+   "domains": [
+    "finance"
+   ],
+   "tags": [
+    "process",
+    "procurement"
+   ],
+   "questionIds": [
+    "finance-0007"
+   ]
+  },
+  "vocab-0432": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "communication"
+   ],
+   "questionIds": [
+    "resources-0013",
+    "resources-0118",
+    "resources-0045"
+   ]
+  },
+  "vocab-0433": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "agile"
+   ],
+   "questionIds": [
+    "governance-0018",
+    "scope-0011",
+    "scope-0050",
+    "governance-0130",
+    "resources-0234"
+   ]
+  },
+  "vocab-0434": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "business-environment",
+    "risk"
+   ],
+   "questionIds": [
+    "governance-0075"
+   ]
+  },
+  "vocab-0436": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "scope-0036",
+    "resources-0134",
+    "scope-0075",
+    "resources-0116",
+    "scope-0076"
+   ]
+  },
+  "vocab-0437": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "hybrid"
+   ],
+   "questionIds": [
+    "resources-0160",
+    "resources-0223"
+   ]
+  },
+  "vocab-0438": {
+   "domains": [
+    "risk"
+   ],
+   "tags": [
+    "business-environment",
+    "process",
+    "procurement"
+   ],
+   "questionIds": [
+    "risk-0025",
+    "risk-0032"
+   ]
+  },
+  "vocab-0439": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "ethics",
+    "people",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0156"
+   ]
+  },
+  "vocab-0440": {
+   "domains": [
+    "scope",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "benefits"
+   ],
+   "questionIds": [
+    "scope-0014",
+    "scope-0030",
+    "governance-0108",
+    "resources-0002"
+   ]
+  },
+  "vocab-0444": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "closing",
+    "quality"
+   ],
+   "questionIds": [
+    "governance-0003",
+    "scope-0032",
+    "resources-0159",
+    "governance-0085",
+    "governance-0089"
+   ]
+  },
+  "vocab-0445": {
+   "domains": [
+    "scope",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "business-environment"
+   ],
+   "questionIds": [
+    "resources-0173",
+    "scope-0030",
+    "scope-0015",
+    "governance-0058"
+   ]
+  },
+  "vocab-0446": {
+   "domains": [
+    "scope",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "acceptance-criteria",
+    "agile"
+   ],
+   "questionIds": [
+    "scope-0058",
+    "stakeholders-0094"
+   ]
+  },
+  "vocab-0447": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "agile"
+   ],
+   "questionIds": [
+    "resources-0161",
+    "resources-0156",
+    "resources-0168",
+    "resources-0195",
+    "scope-0027"
+   ]
+  },
+  "vocab-0448": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "agile",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0055",
+    "resources-0097",
+    "resources-0236"
+   ]
+  },
+  "vocab-0449": {
+   "domains": [
+    "resources",
+    "schedule"
+   ],
+   "tags": [
+    "process",
+    "cost",
+    "issue"
+   ],
+   "questionIds": [
+    "schedule-0001",
+    "resources-0020",
+    "resources-0089",
+    "schedule-0037"
+   ]
+  },
+  "vocab-0450": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0168"
+   ]
+  },
+  "vocab-0451": {
+   "domains": [
+    "risk",
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "agile"
+   ],
+   "questionIds": [
+    "risk-0045",
+    "stakeholders-0072",
+    "scope-0003",
+    "resources-0005",
+    "governance-0099"
+   ]
+  },
+  "vocab-0452": {
+   "domains": [
+    "risk",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "business-environment"
+   ],
+   "questionIds": [
+    "risk-0007",
+    "risk-0045",
+    "stakeholders-0072",
+    "risk-0050"
+   ]
+  },
+  "vocab-0453": {
+   "domains": [
+    "risk",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "agile"
+   ],
+   "questionIds": [
+    "risk-0010",
+    "scope-0019",
+    "risk-0028"
+   ]
+  },
+  "vocab-0454": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "communication",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0018",
+    "resources-0061",
+    "resources-0004"
+   ]
+  },
+  "vocab-0455": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "quality"
+   ],
+   "questionIds": [
+    "scope-0032",
+    "resources-0159"
+   ]
+  },
+  "vocab-0456": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "conflict",
+    "people"
+   ],
+   "questionIds": [
+    "resources-0035"
+   ]
+  },
+  "vocab-0457": {
+   "domains": [
+    "schedule",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "schedule",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "schedule-0026",
+    "stakeholders-0051"
+   ]
+  },
+  "vocab-0458": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "stakeholders",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0145",
+    "stakeholders-0030"
+   ]
+  },
+  "vocab-0459": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "hybrid"
+   ],
+   "questionIds": [
+    "resources-0122",
+    "governance-0052"
+   ]
+  },
+  "vocab-0460": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "process",
+    "agile"
+   ],
+   "questionIds": [
+    "resources-0007",
+    "resources-0012",
+    "resources-0028"
+   ]
+  },
+  "vocab-0461": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "people",
+    "process"
+   ],
+   "questionIds": [
+    "resources-0114",
+    "scope-0025",
+    "schedule-0016",
+    "resources-0219",
+    "scope-0059"
+   ]
+  },
+  "vocab-0462": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "procurement"
+   ],
+   "questionIds": [
+    "resources-0094"
+   ]
+  },
+  "vocab-0464": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "procurement"
+   ],
+   "questionIds": [
+    "resources-0163"
+   ]
+  },
+  "vocab-0465": {
+   "domains": [
+    "scope"
+   ],
+   "tags": [
+    "agile",
+    "process"
+   ],
+   "questionIds": [
+    "scope-0042"
+   ]
+  },
+  "vocab-0466": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "agile",
+    "process",
+    "people"
+   ],
+   "questionIds": [
+    "scope-0072",
+    "scope-0025",
+    "stakeholders-0076",
+    "resources-0024",
+    "resources-0219"
+   ]
+  },
+  "vocab-0468": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "people",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0161"
+   ]
+  },
+  "vocab-0469": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "adaptive-planning",
+    "business-environment"
+   ],
+   "questionIds": [
+    "resources-0240",
+    "scope-0010"
+   ]
+  },
+  "vocab-0470": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "communication"
+   ],
+   "questionIds": [
+    "governance-0116",
+    "governance-0093",
+    "governance-0044",
+    "governance-0011",
+    "governance-0019"
+   ]
+  },
+  "vocab-0471": {
+   "domains": [
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "stakeholders-0050"
+   ]
+  },
+  "vocab-0472": {
+   "domains": [
+    "risk",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "risk",
+    "people"
+   ],
+   "questionIds": [
+    "risk-0001",
+    "risk-0021",
+    "resources-0211",
+    "risk-0048",
+    "resources-0177"
+   ]
+  },
+  "vocab-0473": {
+   "domains": [
+    "risk",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "business-environment",
+    "risk"
+   ],
+   "questionIds": [
+    "risk-0034",
+    "scope-0045"
+   ]
+  },
+  "vocab-0474": {
+   "domains": [
+    "governance",
+    "stakeholders"
+   ],
+   "tags": [
+    "process",
+    "scope",
+    "stakeholders"
+   ],
+   "questionIds": [
+    "governance-0085",
+    "stakeholders-0051"
+   ]
+  },
+  "vocab-0475": {
+   "domains": [
+    "governance",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "business-environment"
+   ],
+   "questionIds": [
+    "scope-0061",
+    "resources-0021",
+    "governance-0036"
+   ]
+  },
+  "vocab-0476": {
+   "domains": [
+    "scope",
+    "resources"
+   ],
+   "tags": [
+    "process",
+    "agile",
+    "people"
+   ],
+   "questionIds": [
+    "schedule-0036",
+    "resources-0197",
+    "risk-0002",
+    "scope-0082",
+    "governance-0114"
+   ]
+  },
+  "vocab-0477": {
+   "domains": [
+    "resources"
+   ],
+   "tags": [
+    "hybrid",
+    "people",
+    "team"
+   ],
+   "questionIds": [
+    "resources-0127"
+   ]
+  },
+  "vocab-0478": {
+   "domains": [
+    "resources",
+    "stakeholders"
+   ],
+   "tags": [
+    "people",
+    "procurement",
+    "process"
+   ],
+   "questionIds": [
+    "stakeholders-0012",
+    "resources-0052",
+    "resources-0109",
+    "stakeholders-0050",
+    "resources-0042"
+   ]
+  },
+  "vocab-0479": {
+   "domains": [
+    "governance",
+    "scope"
+   ],
+   "tags": [
+    "process",
+    "artifacts",
+    "business-environment"
+   ],
+   "questionIds": [
+    "stakeholders-0018",
+    "scope-0021",
+    "governance-0021"
+   ]
+  },
+  "vocab-0480": {
+   "domains": [
+    "governance"
+   ],
+   "tags": [
+    "closing",
+    "process"
+   ],
+   "questionIds": [
+    "governance-0089"
+   ]
+  },
+  "vocab-0481": {
+   "domains": [
+    "scope"
+   ],
+   "tags": [
+    "adaptive-planning",
+    "business-environment",
+    "hybrid"
+   ],
+   "questionIds": [
+    "scope-0010"
+   ]
+  },
+  "vocab-0482": {
+   "domains": [
+    "resources",
+    "scope"
+   ],
+   "tags": [
+    "people",
+    "team",
+    "agile"
+   ],
+   "questionIds": [
+    "scope-0060",
+    "resources-0104",
+    "resources-0102"
+   ]
+  }
+ },
+ "patterns": [
+  {
+   "id": "do-first",
+   "pattern": "What should the project manager do FIRST?",
+   "vi": "Người quản lý dự án nên làm gì ĐẦU TIÊN?",
+   "tip": "Choose the earliest step in the process: assess, analyze or gather information before acting or escalating.",
+   "questionIds": [
+    "governance-0003",
+    "governance-0037",
+    "governance-0044",
+    "governance-0060",
+    "governance-0063"
+   ]
+  },
+  {
+   "id": "do-next",
+   "pattern": "What should the project manager do NEXT?",
+   "vi": "Bước tiếp theo nên làm là gì?",
+   "tip": "Follow the process order: the answer is the step that directly follows what has already happened.",
+   "questionIds": [
+    "governance-0013",
+    "governance-0014",
+    "governance-0018",
+    "governance-0029",
+    "governance-0032"
+   ]
+  },
+  {
+   "id": "best",
+   "pattern": "What is the BEST action / approach?",
+   "vi": "Hành động / cách tiếp cận TỐT NHẤT là gì?",
+   "tip": "Several options may work. Prefer the proactive, collaborative, PMI-aligned one.",
+   "questionIds": [
+    "governance-0080",
+    "resources-0125",
+    "resources-0127",
+    "resources-0133",
+    "resources-0174"
+   ]
+  },
+  {
+   "id": "most-likely",
+   "pattern": "What is MOST likely the cause / outcome?",
+   "vi": "Nguyên nhân / kết quả KHẢ NĂNG NHẤT là gì?",
+   "tip": "Use the facts in the scenario only; do not invent extra information.",
+   "questionIds": [
+    "stakeholders-0093"
+   ]
+  },
+  {
+   "id": "most-appropriate",
+   "pattern": "Which is the MOST appropriate / effective response?",
+   "vi": "Phản ứng PHÙ HỢP / HIỆU QUẢ NHẤT là gì?",
+   "tip": "Compare the options against the current project situation and approach (predictive, agile or hybrid).",
+   "questionIds": [
+    "governance-0021",
+    "governance-0106",
+    "governance-0119",
+    "resources-0039",
+    "schedule-0016"
+   ]
+  },
+  {
+   "id": "least-except",
+   "pattern": "Which is LEAST likely / EXCEPT …?",
+   "vi": "Điều nào ÍT KHẢ NĂNG NHẤT / NGOẠI TRỪ …?",
+   "tip": "Reverse question: judge every option as true or false first, then pick the odd one out.",
+   "questionIds": [
+    "resources-0102",
+    "scope-0045",
+    "scope-0055"
+   ]
+  },
+  {
+   "id": "agile-context",
+   "pattern": "Agile team scenario",
+   "vi": "Tình huống đội agile",
+   "tip": "Favor servant leadership, a self-organizing team, collaboration and delivering value early.",
+   "questionIds": [
+    "finance-0008",
+    "finance-0010",
+    "finance-0014",
+    "finance-0015",
+    "governance-0016"
+   ]
+  },
+  {
+   "id": "conflict",
+   "pattern": "Conflict between team members or stakeholders",
+   "vi": "Xung đột giữa các thành viên hoặc bên liên quan",
+   "tip": "Prefer collaborating / problem solving. The project manager facilitates; escalate last.",
+   "questionIds": [
+    "governance-0042",
+    "governance-0046",
+    "resources-0001",
+    "resources-0011",
+    "resources-0016"
+   ]
+  },
+  {
+   "id": "change-request",
+   "pattern": "A change is requested during the project",
+   "vi": "Có yêu cầu thay đổi trong dự án",
+   "tip": "Assess the impact, then follow integrated change control. Never implement the change first.",
+   "questionIds": [
+    "governance-0001",
+    "governance-0012",
+    "governance-0015",
+    "governance-0029",
+    "governance-0084"
+   ]
+  },
+  {
+   "id": "stakeholder-resistance",
+   "pattern": "A stakeholder resists or is disengaged",
+   "vi": "Bên liên quan phản đối hoặc thiếu tham gia",
+   "tip": "Engage and understand their concerns first; communicate before escalating.",
+   "questionIds": [
+    "governance-0037",
+    "governance-0090",
+    "resources-0011",
+    "resources-0100",
+    "scope-0083"
+   ]
+  }
+ ]
+}

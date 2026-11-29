@@ -1,5 +1,5 @@
 import { createStorage } from './storage/index.js';
-import { loadBank, loadVocab } from './data/loader.js';
+import { loadBank, loadVocab, loadVocabLinks } from './data/loader.js';
 import { h, mount } from './ui/dom.js';
 import { startRouter } from './ui/router.js';
 import { homeScreen } from './ui/home.js';
@@ -47,12 +47,15 @@ async function boot() {
 
   const vocab = await loadVocab(); // never throws: problems come back as warnings
 
+  const vlinks = await loadVocabLinks(vocab.words, bank.questions); // optional, never throws
+
   const ctx = {
     storage, persistent, toast, showUpdate,
     questions: bank.questions,
     byId: Object.fromEntries(bank.questions.map((q) => [q.id, q])),
     vocab: vocab.words,
-    warnings: [...bank.warnings, ...vocab.warnings],
+    links: vlinks.links,
+    warnings: [...bank.warnings, ...vocab.warnings, ...vlinks.warnings],
     dataVersion: bank.dataVersion,
     cleanups: [],
   };

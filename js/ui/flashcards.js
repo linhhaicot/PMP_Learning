@@ -1,11 +1,13 @@
 import { h, mount } from './dom.js';
 import { go } from './router.js';
 import { speakerButton } from './speak.js';
+import { linkLine } from './linkInfo.js';
+import { filterWordsByDomain } from '../vocab/links.js';
 import { shuffle } from '../logic/selector.js';
 import { filterWords, parseLevels } from '../vocab/deck.js';
 import { applyFlashcardAnswer } from '../vocab/levels.js';
 
-export async function flashcardsScreen(ctx, levelsParamValue) {
+export async function flashcardsScreen(ctx, levelsParamValue, domain) {
   let progress = {};
   try {
     progress = await ctx.storage.getVocabProgress();
@@ -13,7 +15,7 @@ export async function flashcardsScreen(ctx, levelsParamValue) {
     ctx.toast('Could not read vocabulary progress.');
   }
 
-  let deck = shuffle(filterWords(ctx.vocab, progress, parseLevels(levelsParamValue)));
+  let deck = shuffle(filterWords(filterWordsByDomain(ctx.vocab, ctx.links, domain), progress, parseLevels(levelsParamValue)));
   if (!deck.length) {
     return h('div', { class: 'screen' },
       h('div', { class: 'card' },
@@ -83,7 +85,8 @@ export async function flashcardsScreen(ctx, levelsParamValue) {
       },
       h('div', { class: flipped ? 'flash-term small' : 'flash-term' }, word.term),
       speakerButton(word.term),
-      flipped ? h('div', { class: 'flash-meaning' }, word.meaning) : h('div', { class: 'muted' }, 'Tap the card to see the meaning')),
+      flipped ? h('div', { class: 'flash-meaning' }, word.meaning) : h('div', { class: 'muted' }, 'Tap the card to see the meaning'),
+      flipped ? linkLine(ctx, word.id) : null),
       flipped ? h('div', { class: 'row' },
         h('button', { class: 'primary', onClick: () => answer(true) }, 'Know'),
         h('button', { onClick: () => answer(false) }, 'Still learning')) : null);
