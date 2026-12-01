@@ -85,7 +85,7 @@ test('doneToday sums todays attempts and words seen today', () => {
     attempts: [{ finishedAt: at(11, 29, 8), total: 10 }, { finishedAt: at(11, 29, 12), total: 5 }, { finishedAt: at(11, 28, 12), total: 99 }],
     vocabProgress: { a: { lastSeen: at(11, 29, 7) }, b: { lastSeen: at(11, 28, 7) }, c: { lastSeen: 0 } },
   });
-  assert.deepEqual(done, { questions: 15, vocab: 1 });
+  assert.deepEqual(done, { questions: 15, vocab: 1, keywords: 0 });
 });
 
 test('key word goal is 5-15 a day, capped by how many exist, and counted from words seen today', () => {
