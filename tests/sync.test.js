@@ -139,3 +139,28 @@ test('withSyncHooks calls onWrite after syncable writes only and survives a thro
   assert.equal(n, 3);
   assert.equal((await s.getVocabProgress()).w.level, 1);
 });
+
+import { finalizeAttempt } from '../js/logic/progress.js';
+import { createSession, answer } from '../js/logic/session.js';
+import { questionSummary } from '../js/logic/progress-summary.js';
+import { domainAccuracyFromAttempts } from '../js/logic/stats.js';
+
+test('a finished practice session shows up on the other device: stats, attempt and domain accuracy', async () => {
+  const qs = { q1: { id: 'q1', domain: 'risk', answer: 'A' }, q2: { id: 'q2', domain: 'scope', answer: 'B' } };
+  const A = createMemoryStorage();
+  const B = createMemoryStorage();
+  const remote = fakeRemote();
+  let s = createSession({ id: 's1', type: 'quick', mode: 'practice', questionIds: ['q1', 'q2'], startedAt: 1000 });
+  s = answer(answer(s, 'q1', 'A'), 'q2', 'C');
+  await finalizeAttempt(A, s, qs, 2000);
+  await runSync({ storage: A, remote, settings: memSettings() });
+  await runSync({ storage: B, remote, settings: memSettings() });
+
+  const attempts = await B.listAttempts();
+  assert.equal(attempts.length, 1);
+  assert.equal(attempts[0].correct, 1);
+  const sum = questionSummary(Object.values(qs), await B.getStats());
+  assert.equal(sum.seen, 2);
+  assert.deepEqual(domainAccuracyFromAttempts(attempts).risk, { total: 1, correct: 1, percent: 100 });
+  assert.deepEqual(domainAccuracyFromAttempts(attempts).scope, { total: 1, correct: 0, percent: 0 });
+});

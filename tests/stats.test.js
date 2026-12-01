@@ -60,3 +60,16 @@ test('weeklyAccuracy skips attempts without a finite finishedAt', () => {
   ], now);
   assert.equal(r.reduce((n, b) => n + b.total, 0), 2);
 });
+
+import { domainAccuracyFromAttempts } from '../js/logic/stats.js';
+
+test('domainAccuracyFromAttempts sums the per-domain results of every attempt', () => {
+  const acc = domainAccuracyFromAttempts([
+    { byDomain: { risk: { total: 10, correct: 7 }, scope: { total: 4, correct: 1 } } },
+    { byDomain: { risk: { total: 10, correct: 3 } } },
+    {},
+  ]);
+  assert.deepEqual(acc.risk, { total: 20, correct: 10, percent: 50 });
+  assert.deepEqual(acc.scope, { total: 4, correct: 1, percent: 25 });
+  assert.deepEqual(domainAccuracyFromAttempts([]), {});
+});

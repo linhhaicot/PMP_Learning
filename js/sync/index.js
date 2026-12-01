@@ -20,7 +20,7 @@ export const examDateSettings = {
 // Everything is best effort: failures only change `state`/`error`, they never throw into the app.
 export function createSync({ storage, toast = () => {}, config = firebaseConfig, loadAdapter, settings = examDateSettings, onPulled = () => {} }) {
   const listeners = new Set();
-  const status = { state: config ? 'signed-out' : 'off', error: null, user: null, lastSync: null };
+  const status = { state: config ? 'signed-out' : 'off', error: null, user: null, lastSync: null, lastResult: null };
   let remote = null;
 
   const set = (patch) => { Object.assign(status, patch); listeners.forEach((fn) => fn(status)); };
@@ -30,7 +30,7 @@ export function createSync({ storage, toast = () => {}, config = firebaseConfig,
     if (!remote || !remote.user()) return;
     set({ state: 'syncing', error: null });
     const r = await runSync({ storage, remote, settings });
-    set({ state: 'idle', lastSync: Date.now() });
+    set({ state: 'idle', lastSync: Date.now(), lastResult: r });
     if (r.pulled) onPulled(r);
   }
   const scheduler = createScheduler(perform, {
@@ -60,6 +60,9 @@ export function createSync({ storage, toast = () => {}, config = firebaseConfig,
     async start() {
       if (config && readLocal(ON_KEY) === '1') await connect();
       window.addEventListener('online', () => this.schedule());
+      // Another device may have studied meanwhile: sync when the app comes back to the foreground and every 2 minutes while it is open.
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) this.schedule(); });
+      setInterval(() => { if (!document.hidden) this.schedule(); }, 120000);
     },
     async signIn() {
       await connect();

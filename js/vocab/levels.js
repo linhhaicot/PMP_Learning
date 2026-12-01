@@ -3,7 +3,8 @@ export const LEVEL_LABELS = ['New', 'Learning', 'Familiar', 'Mastered'];
 const MAX_LEVEL = 3;
 
 const base = (prev) => prev ?? { level: 0, correct: 0, wrong: 0, lastSeen: 0 };
-const up = (level) => Math.min(MAX_LEVEL, level + 1);
+// A word that was never answered needs only two correct answers to be Mastered (New -> Familiar -> Mastered).
+const up = (level) => (level === 0 ? 2 : Math.min(MAX_LEVEL, level + 1));
 const down = (level) => Math.max(1, level - 1);
 
 export function applyFlashcardAnswer(prev, known, now) {

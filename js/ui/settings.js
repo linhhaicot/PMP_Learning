@@ -30,7 +30,7 @@ export async function settingsScreen(ctx) {
     return h('div', { class: 'card' },
       h('h2', {}, 'Sync'),
       h('span', {}, `${label}${st.user ? ` · ${st.user}` : ''}`),
-      st.lastSync ? h('span', { class: 'muted' }, `Last sync: ${new Date(st.lastSync).toLocaleString()}`) : null,
+      st.lastSync ? h('span', { class: 'muted' }, `Last sync: ${new Date(st.lastSync).toLocaleString()}${st.lastResult ? ` · sent ${st.lastResult.pushed}, received ${st.lastResult.pulled}` : ''}`) : null,
       st.error ? h('span', { class: 'warn' }, st.error) : null,
       h('div', { class: 'row' }, st.user
         ? [h('button', { class: 'primary', onClick: () => sync.syncNow() }, 'Sync now'),

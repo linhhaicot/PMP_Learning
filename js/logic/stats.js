@@ -11,6 +11,20 @@ export function domainAccuracy(answers) {
   return out;
 }
 
+// Per-domain accuracy summed from the attempts' own byDomain, so it also covers sessions synced from other devices.
+export function domainAccuracyFromAttempts(attempts) {
+  const out = {};
+  for (const a of attempts) {
+    for (const [domain, v] of Object.entries(a.byDomain ?? {})) {
+      const d = (out[domain] ??= { total: 0, correct: 0, percent: 0 });
+      d.total += v.total ?? 0;
+      d.correct += v.correct ?? 0;
+    }
+  }
+  for (const d of Object.values(out)) d.percent = pct(d.correct, d.total);
+  return out;
+}
+
 export function dayKey(ts) {
   const d = new Date(ts);
   const p = (n) => String(n).padStart(2, '0');

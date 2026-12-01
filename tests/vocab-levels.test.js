@@ -8,8 +8,9 @@ test('four named levels', () => {
   assert.deepEqual(LEVEL_LABELS, ['New', 'Learning', 'Familiar', 'Mastered']);
 });
 
-test('flashcard Know moves up one level, capped at Mastered', () => {
-  assert.deepEqual(applyFlashcardAnswer(undefined, true, 10), { level: 1, correct: 1, wrong: 0, lastSeen: 10 });
+test('flashcard Know: a New word jumps to Familiar, then Mastered (two correct answers), capped at Mastered', () => {
+  assert.deepEqual(applyFlashcardAnswer(undefined, true, 10), { level: 2, correct: 1, wrong: 0, lastSeen: 10 });
+  assert.equal(applyFlashcardAnswer(p(1), true, 10).level, 2);
   assert.equal(applyFlashcardAnswer(p(2), true, 10).level, 3);
   assert.equal(applyFlashcardAnswer(p(3), true, 10).level, 3);
 });

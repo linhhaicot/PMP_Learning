@@ -39,7 +39,7 @@ async function boot() {
   const { storage: rawStorage, persistent } = await createStorage();
   const refreshOnPulled = () => {
     // Re-render only the overview screens; never interrupt a quiz or a flashcard session.
-    if (['', '#/', '#/stats', '#/vocab'].includes(location.hash)) window.dispatchEvent(new Event('hashchange'));
+    if (['', '#/', '#/home', '#/stats', '#/vocab'].includes(location.hash)) window.dispatchEvent(new Event('hashchange'));
   };
   const sync = createSync({ storage: rawStorage, toast, onPulled: refreshOnPulled });
   const storage = withSyncHooks(rawStorage, () => sync.schedule());
