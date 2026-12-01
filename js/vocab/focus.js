@@ -39,12 +39,12 @@ export function termsInQuestion(q, words, progress, limit = 8) {
 }
 
 // Not-yet-mastered words that appear in questions the learner still gets wrong, most frequent first.
-export function focusWords(words, questions, stats, progress, limit = 60) {
+export function focusWords(words, questions, stats, progress, limit = 60, maxLevel = 3) {
   const wrong = questions.filter((q) => needsReview(stats?.[q.id]));
   const score = new Map();
   for (const q of wrong) {
     for (const t of termsInQuestion(q, words, progress, Infinity)) {
-      if (t.level >= 3) continue;
+      if (t.level >= maxLevel) continue;
       score.set(t.word.id, (score.get(t.word.id) ?? 0) + 1);
     }
   }

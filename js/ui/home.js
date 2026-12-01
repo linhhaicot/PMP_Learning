@@ -11,6 +11,7 @@ import { todayCard, progressBars } from './today.js';
 import { vocabSummary, questionSummary } from '../logic/progress-summary.js';
 import { planForToday, doneToday, DEFAULT_EXAM_DATE } from '../plan/plan.js';
 import { readLocal } from './local.js';
+import { focusWords } from '../vocab/focus.js';
 
 const TYPE_ORDER = ['quick', 'medium', 'long', 'mock'];
 
@@ -46,8 +47,16 @@ export async function homeScreen(ctx) {
   }
 
   const examDate = readLocal('examDate') || DEFAULT_EXAM_DATE;
-  const plan = planForToday({ today: now, examDate, vocab: ctx.vocab, questions: ctx.questions, vocabProgress, stats });
-  const done = doneToday({ attempts, vocabProgress, now });
+  // Words met in wrong questions; ones mastered today still count so the goal does not vanish as you learn.
+  let focusIds = [];
+  let focusTotal = 0;
+  try {
+    focusIds = focusWords(ctx.vocab, ctx.questions, stats, vocabProgress, Infinity, 4).map((w) => w.id);
+    const seenToday = (id) => vocabProgress[id]?.lastSeen && dayKey(vocabProgress[id].lastSeen) === dayKey(now);
+    focusTotal = focusIds.filter((id) => (vocabProgress[id]?.level ?? 0) < 3 || seenToday(id)).length;
+  } catch { /* the plan still works without key words */ }
+  const plan = planForToday({ today: now, examDate, vocab: ctx.vocab, questions: ctx.questions, vocabProgress, stats, focusTotal });
+  const done = doneToday({ attempts, vocabProgress, now, focusIds });
   const vSum = vocabSummary(ctx.vocab, vocabProgress);
   const qSum = questionSummary(ctx.questions, stats);
 

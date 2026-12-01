@@ -3,6 +3,7 @@ import { dayKey } from '../logic/stats.js';
 export const DEFAULT_EXAM_DATE = '2026-12-23';
 export const MAX_DAILY_QUESTIONS = 60;
 export const MAX_DAILY_WORDS = 25;
+const KEYWORDS = { min: 5, max: 15 };
 const MOCK_DAYS_LEFT = [10, 3];
 const FINAL_CAP = { questions: 30, vocab: 20 };
 
@@ -24,10 +25,10 @@ export function phaseFor(daysLeft) {
 }
 
 // Daily targets recomputed from what is still left, so a skipped day raises the next day's goal.
-export function planForToday({ today, examDate, vocab, questions, vocabProgress, stats }) {
+export function planForToday({ today, examDate, vocab, questions, vocabProgress, stats, focusTotal = 0 }) {
   const daysLeft = daysUntil(examDate, today);
   const phase = phaseFor(daysLeft);
-  const empty = { daysLeft, phase, targets: { vocab: 0, questions: 0, mock: false }, warnings: [] };
+  const empty = { daysLeft, phase, targets: { vocab: 0, questions: 0, mock: false, keywords: 0 }, warnings: [] };
   if (phase === 'past' || phase === 'exam') return empty;
 
   const unmasteredWords = vocab.filter((w) => (vocabProgress[w.id]?.level ?? 0) < 3).length;
@@ -46,12 +47,15 @@ export function planForToday({ today, examDate, vocab, questions, vocabProgress,
     if (questionTarget > MAX_DAILY_QUESTIONS) warnings.push(`Daily goal is ${questionTarget} questions: more than ${MAX_DAILY_QUESTIONS}. Consider moving the exam date or studying more now.`);
     if (vocabTarget > MAX_DAILY_WORDS) warnings.push(`Daily goal is ${vocabTarget} words: more than ${MAX_DAILY_WORDS}.`);
   }
-  return { daysLeft, phase, targets: { vocab: vocabTarget, questions: questionTarget, mock: MOCK_DAYS_LEFT.includes(daysLeft) }, warnings };
+  // Key words from mistakes: spread over the days left, between 5 and 15 a day, never more than exist.
+  const keywords = Math.min(focusTotal, Math.min(KEYWORDS.max, Math.max(KEYWORDS.min, Math.ceil(focusTotal / Math.max(1, daysLeft - 1)))));
+  return { daysLeft, phase, targets: { vocab: vocabTarget, questions: questionTarget, mock: MOCK_DAYS_LEFT.includes(daysLeft), keywords }, warnings };
 }
 
-export function doneToday({ attempts, vocabProgress, now }) {
+export function doneToday({ attempts, vocabProgress, now, focusIds = [] }) {
   const key = dayKey(now);
   const questions = attempts.filter((a) => dayKey(a.finishedAt) === key).reduce((n, a) => n + a.total, 0);
   const vocab = Object.values(vocabProgress).filter((p) => p.lastSeen && dayKey(p.lastSeen) === key).length;
-  return { questions, vocab };
+  const keywords = focusIds.filter((id) => vocabProgress[id]?.lastSeen && dayKey(vocabProgress[id].lastSeen) === key).length;
+  return { questions, vocab, keywords };
 }

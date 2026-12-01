@@ -30,6 +30,7 @@ export function todayCard({ plan, done, launchWith }) {
     h('span', { class: 'muted' }, PHASE_LABEL[phase]),
     phase === 'past' || phase === 'exam' ? null : h('div', {},
       goal('Words', done.vocab, targets.vocab, () => go('vocab/learn/0-1-2'), 'Learn'),
+      goal('Key words from mistakes', done.keywords ?? 0, targets.keywords ?? 0, () => go('vocab/learn/0-1-2/focus'), 'Learn'),
       goal('Questions', done.questions, targets.questions, questionAction, 'Practise'),
       targets.mock ? h('div', { class: 'row' }, h('span', {}, 'Mock exam suggested today'),
         h('button', { onClick: () => launchWith({ type: 'mock' }) }, 'Start mock')) : null),

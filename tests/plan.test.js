@@ -67,7 +67,7 @@ test('final phase has no new words: only weak words are reviewed, capped', () =>
 });
 
 test('exam day and past days have no targets', () => {
-  assert.deepEqual(planForToday({ ...base, today: at(12, 23) }).targets, { vocab: 0, questions: 0, mock: false });
+  assert.deepEqual(planForToday({ ...base, today: at(12, 23) }).targets, { vocab: 0, questions: 0, mock: false, keywords: 0 });
   assert.equal(planForToday({ ...base, today: at(12, 30) }).phase, 'past');
 });
 
@@ -86,4 +86,15 @@ test('doneToday sums todays attempts and words seen today', () => {
     vocabProgress: { a: { lastSeen: at(11, 29, 7) }, b: { lastSeen: at(11, 28, 7) }, c: { lastSeen: 0 } },
   });
   assert.deepEqual(done, { questions: 15, vocab: 1 });
+});
+
+test('key word goal is 5-15 a day, capped by how many exist, and counted from words seen today', () => {
+  const t = (focusTotal, d = at(11, 29)) => planForToday({ ...base, today: d, focusTotal }).targets.keywords;
+  assert.equal(t(0), 0);
+  assert.equal(t(3), 3);
+  assert.equal(t(40), 5);   // 40 / 23 days -> raised to the 5 minimum
+  assert.equal(t(1000), 15);
+  const now = at(11, 29);
+  const done = doneToday({ attempts: [], vocabProgress: { a: { lastSeen: now }, b: { lastSeen: 1 } }, now, focusIds: ['a', 'b', 'c'] });
+  assert.equal(done.keywords, 1);
 });
