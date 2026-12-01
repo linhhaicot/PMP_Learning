@@ -1,6 +1,7 @@
 import { h, mount } from './dom.js';
 import { go } from './router.js';
 import { renderQuestion } from './questionView.js';
+import { keyTermsFor } from './keyTerms.js';
 import { DOMAINS, DOMAIN_LABELS, SESSION_TYPES } from '../config.js';
 
 const pad = (n) => String(n).padStart(2, '0');
@@ -13,6 +14,7 @@ export async function resultScreen(ctx, [attemptId]) {
     return h('div', { class: 'screen' }, h('p', {}, 'Result not found.'), h('button', { onClick: () => go('') }, 'Home'));
   }
   const rows = (await ctx.storage.listAnswers()).filter((r) => r.attemptId === attemptId);
+  const termsOf = await keyTermsFor(ctx);
   const list = h('div', { class: 'screen', style: 'padding:0' });
 
   function drawList(onlyWrong) {
@@ -22,7 +24,7 @@ export async function resultScreen(ctx, [attemptId]) {
       const title = q.question.length > 90 ? q.question.slice(0, 90) + '…' : q.question;
       return h('details', { class: 'item' },
         h('summary', {}, `${r.correct ? '✓' : '✗'} ${title}`),
-        renderQuestion({ q, chosen: r.chosen, reveal: true }));
+        renderQuestion({ q, chosen: r.chosen, reveal: true, terms: termsOf(q) }));
     }));
     if (!items.length) mount(list, h('p', { class: 'muted' }, 'Nothing to show.'));
   }

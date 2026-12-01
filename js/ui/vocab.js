@@ -8,6 +8,8 @@ import { barRow } from './bars.js';
 import { launchQuestions } from './launch.js';
 import { DOMAINS, DOMAIN_LABELS } from '../config.js';
 import { filterWordsByDomain, weakQuestionIds } from '../vocab/links.js';
+import { focusWords } from '../vocab/focus.js';
+import { FOCUS } from './keyTerms.js';
 import { filterWords, canLearn, DEFAULT_LEVELS, levelsParam, LEARN_MIN_WORDS } from '../vocab/deck.js';
 
 // #/vocab, #/vocab/flashcards/<levels>[/<domain>], #/vocab/learn/<levels>[/<domain>]
@@ -26,7 +28,9 @@ export async function vocabScreen(ctx) {
   }
 
   let progress = {};
+  let stats = {};
   try {
+    stats = await ctx.storage.getStats();
     progress = await ctx.storage.getVocabProgress();
   } catch {
     ctx.toast('Could not read vocabulary progress.');
@@ -46,6 +50,7 @@ export async function vocabScreen(ctx) {
     const weakIds = hasLinks ? weakQuestionIds(words, ctx.links, progress) : [];
     const patterns = (ctx.links?.patterns ?? []).filter((p) => p.questionIds.length);
     const learnable = canLearn(scoped);
+    const focus = focusWords(words, ctx.questions, stats, progress, 60);
     mount(root,
       h('div', { class: 'card' },
         h('h2', {}, `Vocabulary (${words.length} words)`),
@@ -72,6 +77,14 @@ export async function vocabScreen(ctx) {
         onClick: () => go(`vocab/learn/${levelsParam(levels)}${domain ? '/' + domain : ''}`),
       }, 'Learn'),
       learnable ? null : h('p', { class: 'muted' }, `Learn needs at least ${LEARN_MIN_WORDS} words with different meanings.`),
+      h('div', { class: 'card' },
+        h('h2', {}, 'Key words from my mistakes'),
+        h('p', { class: 'muted' }, focus.length
+          ? `${focus.length} word(s) you keep meeting in questions you got wrong, most frequent first: ${focus.slice(0, 5).map((w) => w.term).join(', ')}…`
+          : 'Answer some questions first; words from the ones you miss will appear here.'),
+        h('div', { class: 'row' },
+          h('button', { class: 'primary', disabled: focus.length === 0, onClick: () => go(`vocab/flashcards/0-1-2/${FOCUS}`) }, 'Flashcards'),
+          h('button', { disabled: focus.length < 1 || !canLearn(ctx.vocab), onClick: () => go(`vocab/learn/0-1-2/${FOCUS}`) }, 'Learn'))),
       hasLinks ? h('div', { class: 'card' },
         h('h2', {}, 'Link to practice'),
         h('button', {

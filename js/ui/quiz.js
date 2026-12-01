@@ -4,10 +4,12 @@ import { renderQuestion } from './questionView.js';
 import { resumeSession } from './launch.js';
 import { answer, next, progress } from '../logic/session.js';
 import { finalizeAttempt } from '../logic/progress.js';
+import { keyTermsFor } from './keyTerms.js';
 
 export async function quizScreen(ctx) {
   let session = await resumeSession(ctx, 'practice');
   if (!session) { go(''); return h('div'); }
+  const termsOf = await keyTermsFor(ctx);
   const root = h('div', { class: 'screen' });
   const save = () => ctx.storage.saveActiveSession(session);
 
@@ -48,7 +50,7 @@ export async function quizScreen(ctx) {
         h('span', {}, `${session.index + 1} / ${session.questionIds.length}`)),
       h('progress', { max: session.questionIds.length, value: progress(session).answered }),
       renderQuestion({
-        q, chosen, reveal: answered,
+        q, chosen, reveal: answered, terms: answered ? termsOf(q) : null,
         onChoose: async (key) => { session = answer(session, qid, key); await save(); draw(); },
       }),
       answered ? h('button', { class: 'primary', onClick: onNext }, last ? 'Finish' : 'Next') : null);

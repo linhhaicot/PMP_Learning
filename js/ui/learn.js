@@ -2,7 +2,7 @@ import { h, mount } from './dom.js';
 import { go } from './router.js';
 import { speakerButton } from './speak.js';
 import { linkLine } from './linkInfo.js';
-import { filterWordsByDomain } from '../vocab/links.js';
+import { scopedWords } from './keyTerms.js';
 import { filterWords, buildLearnRound, buildLearnQuestion, canLearn, parseLevels, LEARN_MIN_WORDS } from '../vocab/deck.js';
 import { applyLearnAnswer } from '../vocab/levels.js';
 import { createRound, currentId, answerRound, isRoundDone, roundSummary } from '../vocab/round.js';
@@ -26,6 +26,7 @@ export async function learnScreen(ctx, levelsParamValue, domain) {
   }
 
   const levels = parseLevels(levelsParamValue);
+  const scope = await scopedWords(ctx, domain);
   const byId = Object.fromEntries(ctx.vocab.map((w) => [w.id, w]));
   const root = h('div', { class: 'screen' });
   let round = null;
@@ -41,7 +42,7 @@ export async function learnScreen(ctx, levelsParamValue, domain) {
 
   // Returns false when nothing in the selected levels is left to learn.
   function startRound() {
-    const words = buildLearnRound(filterWords(filterWordsByDomain(ctx.vocab, ctx.links, domain), progress, levels), progress);
+    const words = buildLearnRound(filterWords(scope, progress, levels), progress);
     if (!words.length) { round = null; return false; }
     round = createRound(words.map((w) => w.id));
     finished = false;

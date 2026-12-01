@@ -1,12 +1,15 @@
 import { h } from './dom.js';
+import { keyTermsBox } from './keyTerms.js';
 
-function renderExplanation(q, chosen) {
+function renderExplanation(q, chosen, terms) {
   const ok = chosen === q.answer;
   const box = h('div', { class: 'explain' });
   box.append(h('div', { class: ok ? 'banner ok' : 'banner bad' },
     chosen == null ? `Not answered — correct answer: ${q.answer}`
       : ok ? 'Correct' : `Incorrect — correct answer: ${q.answer}`));
   box.append(h('h3', {}, 'Translation'), h('p', {}, q.question_vi));
+  const kt = keyTermsBox(terms);
+  if (kt) box.append(kt);
   for (const o of q.options) {
     const tag = o.key === q.answer ? 'Correct' : o.key === chosen ? 'Your choice (wrong)' : 'Wrong';
     box.append(h('div', { class: 'opt-explain' },
@@ -18,7 +21,7 @@ function renderExplanation(q, chosen) {
   return box;
 }
 
-export function renderQuestion({ q, chosen, reveal, onChoose }) {
+export function renderQuestion({ q, chosen, reveal, onChoose, terms }) {
   const wrap = h('div', { class: 'question' });
   wrap.append(h('p', { class: 'q-text' }, q.question));
   const list = h('div', { class: 'options' });
@@ -34,6 +37,6 @@ export function renderQuestion({ q, chosen, reveal, onChoose }) {
     }, h('span', { class: 'key' }, o.key), h('span', {}, o.text)));
   }
   wrap.append(list);
-  if (reveal) wrap.append(renderExplanation(q, chosen));
+  if (reveal) wrap.append(renderExplanation(q, chosen, terms));
   return wrap;
 }

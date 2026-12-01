@@ -2,7 +2,7 @@ import { h, mount } from './dom.js';
 import { go } from './router.js';
 import { speakerButton } from './speak.js';
 import { linkLine } from './linkInfo.js';
-import { filterWordsByDomain } from '../vocab/links.js';
+import { scopedWords } from './keyTerms.js';
 import { shuffle } from '../logic/selector.js';
 import { filterWords, parseLevels } from '../vocab/deck.js';
 import { applyFlashcardAnswer } from '../vocab/levels.js';
@@ -15,7 +15,7 @@ export async function flashcardsScreen(ctx, levelsParamValue, domain) {
     ctx.toast('Could not read vocabulary progress.');
   }
 
-  let deck = shuffle(filterWords(filterWordsByDomain(ctx.vocab, ctx.links, domain), progress, parseLevels(levelsParamValue)));
+  let deck = shuffle(filterWords(await scopedWords(ctx, domain), progress, parseLevels(levelsParamValue)));
   if (!deck.length) {
     return h('div', { class: 'screen' },
       h('div', { class: 'card' },
