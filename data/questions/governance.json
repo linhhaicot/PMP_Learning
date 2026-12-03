@@ -6447,5 +6447,247 @@
     "answer": "A",
     "pmi_reasoning": "Để xác định các thành phần giá trị cùng stakeholder và đo giá trị, dùng value breakdown structure; EMV là công cụ phân tích rủi ro.",
     "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "governance-0164",
+    "domain": "governance",
+    "tags": [
+      "process",
+      "compliance",
+      "business-environment",
+      "integration"
+    ],
+    "question": "A project manager is initiating a project to implement a new medical data platform. New regulatory, security, and sustainability requirements affect design and hosting decisions. Some stakeholders assume compliance will be addressed later. The project manager realizes early integration is critical to avoid rework and delays. What should the project manager do?",
+    "question_vi": "Một project manager đang khởi động dự án triển khai một nền tảng dữ liệu y tế mới. Các yêu cầu mới về quy định, bảo mật và bền vững ảnh hưởng đến các quyết định thiết kế và hosting. Một số stakeholder cho rằng việc tuân thủ có thể xử lý sau. Project manager nhận ra rằng tích hợp sớm là then chốt để tránh làm lại và chậm trễ. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask the compliance department to perform a final review at the end of the project and provide remediation options.",
+        "text_vi": "Yêu cầu bộ phận tuân thủ thực hiện một đợt review cuối vào cuối dự án và đưa ra các phương án khắc phục.",
+        "why": "Sai: phát hiện vấn đề quá muộn và tốn kém."
+      },
+      {
+        "key": "B",
+        "text": "Proceed with technical design first and schedule a separate compliance workstream after development is complete.",
+        "text_vi": "Tiến hành thiết kế kỹ thuật trước và lên lịch một workstream tuân thủ riêng sau khi phát triển hoàn tất.",
+        "why": "Sai: gây ra đúng điều cần tránh là làm lại."
+      },
+      {
+        "key": "C",
+        "text": "Document that compliance is the responsibility of functional experts and exclude it from the core project planning.",
+        "text_vi": "Ghi nhận rằng tuân thủ là trách nhiệm của các chuyên gia chức năng và loại nó khỏi kế hoạch cốt lõi của dự án.",
+        "why": "Sai: PM vẫn chịu trách nhiệm tích hợp yêu cầu tuân thủ vào kế hoạch."
+      },
+      {
+        "key": "D",
+        "text": "Identify applicable compliance requirements early and integrate them into project plans and activities.",
+        "text_vi": "Xác định sớm các yêu cầu tuân thủ áp dụng và tích hợp chúng vào kế hoạch cùng các hoạt động của dự án.",
+        "why": "Đúng: xác định yêu cầu tuân thủ sớm và đưa vào kế hoạch và hoạt động để tránh làm lại."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Yêu cầu tuân thủ phải được xác định sớm và tích hợp vào kế hoạch ngay từ đầu để tránh làm lại và chậm trễ.",
+    "source": "LMS QuizPMA 10cau 2026-12-03"
+  },
+  {
+    "id": "governance-0165",
+    "domain": "governance",
+    "tags": [
+      "process",
+      "lessons-learned",
+      "retrospective",
+      "knowledge-management"
+    ],
+    "question": "At a global technology company, a project manager is executing a project to improve internal product support processes. Retrospectives identify useful improvements, but lessons learned are only captured at project closure. Mid-project insights rarely influence ongoing work. The sponsor wants continuous improvement to be visible while the project is still in flight. What should the project manager do?",
+    "question_vi": "Tại một công ty công nghệ toàn cầu, project manager đang thực hiện dự án cải tiến các quy trình hỗ trợ sản phẩm nội bộ. Các retrospective chỉ ra những cải tiến hữu ích, nhưng bài học kinh nghiệm chỉ được ghi nhận khi đóng dự án. Những hiểu biết giữa dự án hiếm khi ảnh hưởng đến công việc đang diễn ra. Sponsor muốn việc cải tiến liên tục được nhìn thấy khi dự án vẫn đang thực hiện. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Continue capturing lessons learned for a final report at closure without altering current processes.",
+        "text_vi": "Tiếp tục ghi nhận bài học kinh nghiệm cho báo cáo cuối khi đóng dự án mà không thay đổi các quy trình hiện tại.",
+        "why": "Sai: đúng là điều mà đề bài đang phàn nàn."
+      },
+      {
+        "key": "B",
+        "text": "Designate a team member to maintain a lessons learned log, but postpone any changes until the next project.",
+        "text_vi": "Chỉ định một thành viên duy trì nhật ký bài học kinh nghiệm, nhưng hoãn mọi thay đổi đến dự án tiếp theo.",
+        "why": "Sai: vẫn không dùng bài học trong lúc thực hiện."
+      },
+      {
+        "key": "C",
+        "text": "Share improvement ideas informally and leave it to individuals to decide whether to adjust their work.",
+        "text_vi": "Chia sẻ các ý tưởng cải tiến một cách không chính thức và để mỗi cá nhân tự quyết định có điều chỉnh công việc của mình hay không.",
+        "why": "Sai: thiếu nhất quán và không bền vững."
+      },
+      {
+        "key": "D",
+        "text": "Apply lessons learned during execution by incorporating agreed improvements into current ways of working.",
+        "text_vi": "Áp dụng bài học kinh nghiệm ngay trong lúc thực hiện bằng cách đưa các cải tiến đã thống nhất vào cách làm việc hiện tại.",
+        "why": "Đúng: áp dụng bài học ngay trong lúc thực hiện bằng cách đưa các cải tiến đã thống nhất vào cách làm hiện tại."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Bài học kinh nghiệm phải được áp dụng ngay trong dự án thông qua các cải tiến đã thống nhất, không để dành đến lúc đóng dự án.",
+    "source": "LMS QuizPMA 10cau 2026-12-03"
+  },
+  {
+    "id": "governance-0166",
+    "domain": "governance",
+    "tags": [
+      "integration",
+      "change-control",
+      "schedule"
+    ],
+    "question": "Case Study 7: Navigating Delivery During a Post‑Merger Transformation\nA large retail organization is navigating a complex transformation following a merger that brings together various portfolios, delivery methods, and leadership styles. While some strategic projects are already underway, additional initiatives have been started to consolidate systems, harmonize processes, and develop shared services. Executives are expected to maintain consistent delivery, ensure operational stability, and demonstrate early value to both internal and external stakeholders.\nPortfolio realignment leads to shifts in morale, changes in reporting lines, and role adjustments. Team members either seek clarity or resist changes due to concerns about autonomy and influence. Shared critical skills create resource contention and force tough prioritization decisions. Stakeholders disagree on delivery speed, scope, and risk tolerance.\nThe delivery landscape is divided among legacy organizations, each bringing its own governance style, approval steps, and approach to risk. While some teams rely on well-established predictive methods ideal for strict compliance, others prefer flexible strategies that emphasize speed and experimentation. Roles and decision-making rights are recorded, yet decisions frequently stall due to overlapping responsibilities, unclear priorities, and hesitation to commit, especially when these choices may contradict changing directions.\nCommunication adds complexity. Communications are interpreted differently across teams, with some requesting clearer guidance and others feeling overloaded by frequent, vague updates. Inconsistent understanding of priorities increases the risk of misaligned decisions.\nTeams often make local plan changes to address changing priorities and resource limits. Project dependencies are less clear, resources are stretched thin, and decisions about delivery sequencing can cause issues in other areas. What should the project manager do?",
+    "question_vi": "Case Study 7: Điều hành việc triển khai trong quá trình chuyển đổi sau sáp nhập\nMột tổ chức bán lẻ lớn đang trải qua một cuộc chuyển đổi phức tạp sau sáp nhập, gộp nhiều portfolio, phương pháp triển khai và phong cách lãnh đạo khác nhau. Một số dự án chiến lược đã được triển khai, đồng thời các sáng kiến bổ sung được khởi động để hợp nhất hệ thống, đồng bộ quy trình và phát triển các dịch vụ dùng chung. Ban điều hành được kỳ vọng duy trì việc giao hàng nhất quán, bảo đảm sự ổn định vận hành và chứng minh giá trị sớm cho các stakeholder cả bên trong lẫn bên ngoài.\nViệc điều chỉnh lại portfolio làm thay đổi tinh thần làm việc, đường báo cáo và vai trò. Các thành viên team hoặc cần được làm rõ, hoặc chống lại thay đổi vì lo ngại về quyền tự chủ và ảnh hưởng. Các kỹ năng quan trọng dùng chung gây tranh chấp nguồn lực và buộc phải đưa ra những quyết định ưu tiên khó khăn. Các stakeholder bất đồng về tốc độ giao hàng, phạm vi và mức chấp nhận rủi ro.\nBối cảnh triển khai bị chia cắt giữa các tổ chức cũ, mỗi nơi có phong cách governance, các bước phê duyệt và cách tiếp cận rủi ro riêng. Một số team dựa vào các phương pháp predictive đã được thiết lập vững chắc, phù hợp với yêu cầu tuân thủ nghiêm ngặt, trong khi các team khác ưa chuộng các chiến lược linh hoạt nhấn mạnh tốc độ và thử nghiệm. Vai trò và quyền ra quyết định đã được ghi lại, nhưng các quyết định thường bị kẹt do trách nhiệm chồng chéo, ưu tiên không rõ ràng và sự do dự không dám cam kết, nhất là khi các lựa chọn này có thể mâu thuẫn với những định hướng đang thay đổi.\nTruyền thông làm mọi thứ phức tạp thêm. Các thông tin được các team hiểu khác nhau: một số yêu cầu hướng dẫn rõ ràng hơn, số khác cảm thấy quá tải vì những cập nhật thường xuyên nhưng mơ hồ. Việc hiểu không nhất quán về các ưu tiên làm tăng nguy cơ ra quyết định lệch hướng.\nCác team thường tự thay đổi kế hoạch cục bộ để đáp ứng các ưu tiên thay đổi và giới hạn nguồn lực. Các phụ thuộc giữa dự án kém rõ ràng, nguồn lực bị kéo căng và các quyết định về thứ tự giao hàng có thể gây ra vấn đề ở những khu vực khác. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Allow ongoing local plan modifications, and utilize established coordination forums to identify and address new cross-project impacts as they arise.",
+        "text_vi": "Cho phép tiếp tục sửa đổi kế hoạch cục bộ và dùng các diễn đàn phối hợp sẵn có để xác định và xử lý các tác động chéo giữa các dự án khi chúng phát sinh.",
+        "why": "Sai: chỉ phản ứng sau khi sự việc xảy ra nên rủi ro lệch hướng lan rộng."
+      },
+      {
+        "key": "B",
+        "text": "Maintain temporary stability of plans and restrict modifications to designated checkpoints to minimize disruption and optimize resource allocation.",
+        "text_vi": "Giữ kế hoạch ổn định tạm thời và chỉ cho sửa đổi ở các điểm kiểm tra đã định để giảm thiểu gián đoạn và tối ưu việc phân bổ nguồn lực.",
+        "why": "Sai: cứng nhắc trong một môi trường đang liên tục thay đổi."
+      },
+      {
+        "key": "C",
+        "text": "Emphasize using integrated planning as the main tool for coordination and incorporate approved local adjustments to ensure overall system consistency.",
+        "text_vi": "Nhấn mạnh việc dùng lập kế hoạch tích hợp làm công cụ phối hợp chính và đưa các điều chỉnh cục bộ đã được duyệt vào để bảo đảm sự nhất quán của toàn hệ thống.",
+        "why": "Đúng: kế hoạch tích hợp là công cụ phối hợp chính, và chỉ các điều chỉnh cục bộ đã được duyệt mới được đưa vào để giữ nhất quán."
+      },
+      {
+        "key": "D",
+        "text": "Defer significant planning and tradeoff decisions to sponsors until organizational priorities and structures are more clearly defined.",
+        "text_vi": "Hoãn các quyết định lập kế hoạch và đánh đổi quan trọng cho sponsor cho đến khi các ưu tiên và cơ cấu tổ chức rõ ràng hơn.",
+        "why": "Sai: thụ động, dự án sẽ bị trôi."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi có nhiều thay đổi cục bộ và phụ thuộc chéo giữa các dự án, kế hoạch tích hợp là trung tâm phối hợp và chỉ các thay đổi đã được duyệt mới được đưa vào.",
+    "source": "LMS QuizPMA CaseStudy7 2026-12-02"
+  },
+  {
+    "id": "governance-0167",
+    "domain": "governance",
+    "tags": [
+      "compliance",
+      "process",
+      "artifacts"
+    ],
+    "question": "At a regional healthcare network, a project manager is planning a new patient scheduling platform that must meet regulatory reporting needs and organizational sustainability commitments. Leaders request clarity on what data must be tracked to support regulatory, sustainability, and delivery decisions. Different stakeholders emphasize different information needs. The project manager sees that unclear requirements could lead to inconsistent data and weak decisions. What should the project manager do?",
+    "question_vi": "Tại một mạng lưới y tế khu vực, project manager đang lập kế hoạch cho một nền tảng đặt lịch bệnh nhân mới phải đáp ứng các yêu cầu báo cáo theo quy định và cam kết bền vững của tổ chức. Các lãnh đạo yêu cầu làm rõ cần theo dõi những dữ liệu nào để hỗ trợ các quyết định về quy định, bền vững và giao hàng. Các stakeholder khác nhau nhấn mạnh những nhu cầu thông tin khác nhau. Project manager thấy rằng yêu cầu không rõ ràng có thể dẫn đến dữ liệu không nhất quán và các quyết định yếu kém. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask each functional team to decide independently what sustainability information they will track for their work.",
+        "text_vi": "Yêu cầu từng functional team tự quyết định thông tin bền vững nào họ sẽ theo dõi cho công việc của mình.",
+        "why": "Sai: dữ liệu sẽ không nhất quán giữa các team."
+      },
+      {
+        "key": "B",
+        "text": "Proceed with selecting suppliers based on cost and schedule only, and add sustainability tracking later if needed.",
+        "text_vi": "Tiến hành chọn nhà cung cấp chỉ dựa trên chi phí và lịch trình, và bổ sung việc theo dõi bền vững sau nếu cần.",
+        "why": "Sai: bỏ qua cam kết bền vững của tổ chức."
+      },
+      {
+        "key": "C",
+        "text": "Limit information requirements to regulatory compliance metrics and exclude broader sustainability indicators.",
+        "text_vi": "Giới hạn yêu cầu thông tin ở các chỉ số tuân thủ quy định và loại bỏ các chỉ số bền vững rộng hơn.",
+        "why": "Sai: bỏ qua cam kết bền vững của tổ chức."
+      },
+      {
+        "key": "D",
+        "text": "Identify and document the critical data and reporting requirements needed to support sustainability-related decisions.",
+        "text_vi": "Xác định và ghi lại các yêu cầu dữ liệu và báo cáo quan trọng cần thiết để hỗ trợ các quyết định liên quan đến bền vững.",
+        "why": "Đúng: xác định và ghi lại yêu cầu dữ liệu cốt lõi một cách thống nhất để hỗ trợ cả quy định, bền vững và giao hàng."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi yêu cầu về dữ liệu chưa rõ, project manager xác định và ghi lại các yêu cầu dữ liệu và báo cáo cốt lõi, bao gồm cả các cam kết bền vững.",
+    "source": "LMS QuizPMA CaseStudy7 2026-12-02"
+  },
+  {
+    "id": "governance-0168",
+    "domain": "governance",
+    "tags": [
+      "closing",
+      "process",
+      "compliance"
+    ],
+    "question": "At a national healthcare provider, a project manager is wrapping up an electronic health record enhancement project. Most deliverables are complete, but several departments have not formally confirmed acceptance. Procurement and finance also require confirmation before closing contracts. The sponsor wants a definitive decision on project completion. What should the project manager do?",
+    "question_vi": "Tại một nhà cung cấp dịch vụ y tế quốc gia, project manager đang kết thúc một dự án nâng cấp hồ sơ sức khỏe điện tử. Hầu hết các deliverable đã hoàn thành, nhưng một số phòng ban chưa xác nhận nghiệm thu chính thức. Bộ phận procurement và finance cũng cần xác nhận trước khi đóng các hợp đồng. Sponsor muốn có quyết định dứt khoát về việc hoàn thành dự án. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Proceed with project closure based on the sponsor’s verbal indication that objectives appear to be met.",
+        "text_vi": "Tiến hành đóng dự án dựa trên chỉ dẫn bằng lời của sponsor rằng các mục tiêu dường như đã đạt được.",
+        "why": "Sai: không có bằng chứng chính thức."
+      },
+      {
+        "key": "B",
+        "text": "Obtain formal confirmation from stakeholders that acceptance criteria have been met for final deliverables.",
+        "text_vi": "Lấy xác nhận chính thức từ các stakeholder rằng các tiêu chí chấp nhận đã được đáp ứng đối với các deliverable cuối cùng.",
+        "why": "Đúng: việc đóng dự án phải dựa trên xác nhận chính thức về tiêu chí chấp nhận."
+      },
+      {
+        "key": "C",
+        "text": "Close contracts and release resources, assuming that lack of complaints implies acceptance.",
+        "text_vi": "Đóng các hợp đồng và giải phóng nguồn lực, giả định rằng không có khiếu nại nghĩa là đã chấp nhận.",
+        "why": "Sai: dựa vào giả định thay vì xác nhận."
+      },
+      {
+        "key": "D",
+        "text": "Archive project documents and move the team to new work without formal acceptance.",
+        "text_vi": "Lưu trữ tài liệu dự án và chuyển team sang công việc mới mà không có nghiệm thu chính thức.",
+        "why": "Sai: bỏ qua bước nghiệm thu."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi đóng dự án, phải có xác nhận chính thức rằng tiêu chí chấp nhận đã được đáp ứng, không dựa vào lời nói hay giả định.",
+    "source": "LMS QuizPMA CaseStudy7 2026-12-02"
+  },
+  {
+    "id": "governance-0169",
+    "domain": "governance",
+    "tags": [
+      "governance",
+      "framework",
+      "integration"
+    ],
+    "question": "At a global consumer goods company, a project manager is initiating a project to implement a new product lifecycle management platform across multiple regions. During kickoff, stakeholders express confusion about approvals, reporting expectations, and escalation paths. The sponsor stresses the need for clear governance before execution begins. The project manager sees a risk of stalled decisions if governance is unclear. What should the project manager do?",
+    "question_vi": "Tại một công ty hàng tiêu dùng toàn cầu, project manager đang khởi động một dự án triển khai nền tảng quản lý vòng đời sản phẩm mới tại nhiều khu vực. Trong buổi kickoff, các stakeholder bày tỏ sự nhầm lẫn về việc phê duyệt, kỳ vọng báo cáo và đường escalate. Sponsor nhấn mạnh cần có governance rõ ràng trước khi bắt đầu thực hiện. Project manager thấy có rủi ro quyết định bị kẹt nếu governance không rõ ràng. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask each functional director to define their own reporting preferences and escalation rules for their teams.",
+        "text_vi": "Yêu cầu từng giám đốc chức năng tự xác định sở thích báo cáo và quy tắc escalate cho team của họ.",
+        "why": "Sai: dẫn đến sự không nhất quán."
+      },
+      {
+        "key": "B",
+        "text": "Rely on the existing organizational hierarchy for decisions and proceed without additional governance definition.",
+        "text_vi": "Dựa vào cơ cấu phân cấp tổ chức hiện có để ra quyết định và tiến hành mà không định nghĩa thêm governance.",
+        "why": "Sai: không giải quyết được sự nhầm lẫn."
+      },
+      {
+        "key": "C",
+        "text": "Define and document a governance framework that clarifies decision authority, reporting expectations, and escalation paths.",
+        "text_vi": "Xác định và ghi lại một khung governance làm rõ thẩm quyền quyết định, kỳ vọng báo cáo và đường escalate.",
+        "why": "Đúng: ghi lại khung governance làm rõ thẩm quyền, báo cáo và đường escalate ngay từ đầu để tránh quyết định bị kẹt."
+      },
+      {
+        "key": "D",
+        "text": "Begin detailed scheduling work and adjust governance informally as issues arise.",
+        "text_vi": "Bắt đầu công việc lập lịch chi tiết và điều chỉnh governance một cách không chính thức khi phát sinh vấn đề.",
+        "why": "Sai: làm trước khi có nền tảng cần thiết."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Khi quyết định có nguy cơ bị kẹt vì governance không rõ, hãy định nghĩa và ghi lại khung governance về thẩm quyền, báo cáo và escalate ngay từ đầu.",
+    "source": "LMS QuizPMA CaseStudy7 2026-12-02"
   }
 ]

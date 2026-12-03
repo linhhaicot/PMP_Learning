@@ -906,5 +906,45 @@
     "answer": "D",
     "pmi_reasoning": "Khi nhu cầu vốn vượt contingency và thẩm quyền của PM, PM leo thang lên steering committee để xin hướng dẫn hoặc kinh phí.",
     "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "finance-0024",
+    "domain": "finance",
+    "tags": [
+      "process",
+      "cost",
+      "compliance"
+    ],
+    "question": "A project manager is planning a multi-campus learning platform upgrade that includes state-funded enhancements, a donor-funded analytics module, and a grant-funded accessibility component. Each funding source has unique rules, deadlines, and restrictions that cannot be mixed. The sponsor asks whether the combined financial plan is realistic and compliant. What should the project manager do?",
+    "question_vi": "Một project manager đang lập kế hoạch nâng cấp nền tảng học tập đa cơ sở, gồm các phần cải tiến do nhà nước tài trợ, một mô-đun phân tích do nhà tài trợ cung cấp vốn và một thành phần về khả năng tiếp cận do quỹ tài trợ. Mỗi nguồn vốn có quy định, hạn chót và hạn chế riêng, không được trộn lẫn. Sponsor hỏi liệu kế hoạch tài chính tổng thể có thực tế và tuân thủ hay không. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Assess financial needs and constraints across all upgrades, matching budget and timing to each source’s limits.",
+        "text_vi": "Đánh giá nhu cầu tài chính và các ràng buộc trên toàn bộ các hạng mục nâng cấp, khớp ngân sách và thời điểm với giới hạn của từng nguồn vốn.",
+        "why": "Đúng: đánh giá toàn bộ nhu cầu và ràng buộc rồi khớp ngân sách và thời điểm với giới hạn của từng nguồn."
+      },
+      {
+        "key": "B",
+        "text": "Ask each workstream lead to prepare separate budgets and hope they fit within the existing funding constraints.",
+        "text_vi": "Yêu cầu từng workstream lead lập ngân sách riêng và hy vọng chúng khớp với các ràng buộc tài trợ hiện có.",
+        "why": "Sai: không kiểm soát được bức tranh tổng thể."
+      },
+      {
+        "key": "C",
+        "text": "Request that the project sponsor secure additional flexible funding before finalizing any financial plans.",
+        "text_vi": "Yêu cầu sponsor dự án tìm thêm nguồn vốn linh hoạt trước khi hoàn tất bất kỳ kế hoạch tài chính nào.",
+        "why": "Sai: đẩy việc đi chỗ khác thay vì xử lý các ràng buộc hiện có."
+      },
+      {
+        "key": "D",
+        "text": "Reduce the scope in the most constrained component without reviewing cross-component financial needs.",
+        "text_vi": "Cắt giảm phạm vi ở thành phần bị ràng buộc nhất mà không xem xét nhu cầu tài chính giữa các thành phần.",
+        "why": "Sai: quyết định thiếu cơ sở vì chưa xem nhu cầu tổng thể."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi có nhiều nguồn vốn với ràng buộc riêng, hãy đánh giá nhu cầu tổng thể và khớp ngân sách cũng như thời điểm với giới hạn của từng nguồn.",
+    "source": "LMS QuizPMA 10cau 2026-12-03"
   }
 ]

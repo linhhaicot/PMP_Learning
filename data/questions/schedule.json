@@ -1964,5 +1964,46 @@
     "answer": "B",
     "pmi_reasoning": "Câu hỏi về tiến độ dùng SV hoặc SPI; câu hỏi về chi phí dùng CV hoặc CPI.",
     "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "schedule-0051",
+    "domain": "schedule",
+    "tags": [
+      "process",
+      "hybrid",
+      "predictive",
+      "schedule"
+    ],
+    "question": "A project manager is planning a customer onboarding transformation that includes fixed-sequence integration work and a series of iterative experience enhancements. Some work has strict dependencies, while other elements will evolve based on feedback. What should the project manager do?",
+    "question_vi": "Một project manager đang lập kế hoạch cho chương trình chuyển đổi onboarding khách hàng, gồm công việc tích hợp có trình tự cố định và một loạt cải tiến trải nghiệm theo kiểu lặp. Một số công việc có phụ thuộc chặt chẽ, trong khi các phần khác sẽ thay đổi dựa trên phản hồi. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Require that all work be incorporated into a single detailed predictive schedule regardless of uncertainty.",
+        "text_vi": "Yêu cầu đưa toàn bộ công việc vào một lịch predictive chi tiết duy nhất bất kể mức độ bất định.",
+        "why": "Sai: bỏ qua yếu tố bất định của các phần còn thay đổi."
+      },
+      {
+        "key": "B",
+        "text": "Use predictive sequencing for stable tasks and time-boxed iterations for components that are still evolving.",
+        "text_vi": "Dùng trình tự predictive cho các công việc ổn định và các iteration có time-box cho những thành phần vẫn đang thay đổi.",
+        "why": "Đúng: hybrid, mỗi phần dùng cách tiếp cận phù hợp với bản chất của nó."
+      },
+      {
+        "key": "C",
+        "text": "Keep only a high-level roadmap for the entire project and avoid specifying any detailed sequencing.",
+        "text_vi": "Chỉ giữ một roadmap cấp cao cho toàn dự án và tránh xác định bất kỳ trình tự chi tiết nào.",
+        "why": "Sai: bỏ qua phần công việc có phụ thuộc chặt cần trình tự rõ ràng."
+      },
+      {
+        "key": "D",
+        "text": "Plan all work using fully adaptive iterations without defining any fixed dates or dependencies.",
+        "text_vi": "Lập kế hoạch toàn bộ công việc bằng các iteration thích ứng hoàn toàn mà không xác định ngày cố định hay phụ thuộc nào.",
+        "why": "Sai: bỏ qua phần công việc có ràng buộc cố định."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Một phần công việc ổn định và một phần thay đổi theo phản hồi thì dùng hybrid, mỗi phần một cách tiếp cận hợp với bản chất của nó.",
+    "source": "LMS QuizPMA 10cau 2026-12-03"
   }
 ]

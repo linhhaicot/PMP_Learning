@@ -2517,5 +2517,45 @@
     "answer": "D",
     "pmi_reasoning": "Khi lỗi đã xuất hiện và chưa rõ mức độ ảnh hưởng, PM dùng kiểm tra và lấy mẫu thống kê để đánh giá trước khi sửa quy trình cho tương lai; lỗi đã xảy ra là issue chứ không phải risk.",
     "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "risk-0062",
+    "domain": "risk",
+    "tags": [
+      "process",
+      "issue",
+      "risk"
+    ],
+    "question": "A project manager is leading a project to optimize cross-border shipment routing. A customs clearance bottleneck is delaying critical shipments. The team has identified both short-term workarounds and longer-term redesign options. The sponsor wants the issue resolved without unnecessary disruption or cost. What should the project manager do?",
+    "question_vi": "Một project manager đang dẫn dắt dự án tối ưu định tuyến vận chuyển xuyên biên giới. Một điểm nghẽn thông quan đang làm chậm các lô hàng quan trọng. Đội đã xác định được cả các giải pháp tạm thời ngắn hạn lẫn các phương án thiết kế lại dài hạn. Sponsor muốn vấn đề được giải quyết mà không gây gián đoạn hay chi phí không cần thiết. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Immediately implement the most comprehensive long-term solution option, regardless of current impact, to avoid future problems.",
+        "text_vi": "Triển khai ngay phương án dài hạn toàn diện nhất, bất kể tác động hiện tại, để tránh các vấn đề trong tương lai.",
+        "why": "Sai: tốn kém và gây gián đoạn không cần thiết."
+      },
+      {
+        "key": "B",
+        "text": "Choose the quickest workaround without evaluating longer-term consequences or recurrence risk.",
+        "text_vi": "Chọn giải pháp tạm nhanh nhất mà không đánh giá hệ quả dài hạn hay rủi ro tái diễn.",
+        "why": "Sai: bỏ qua nguy cơ vấn đề lặp lại."
+      },
+      {
+        "key": "C",
+        "text": "Apply an intervention strategy that is proportionate to the impediment’s impact, using workarounds or structural changes as needed.",
+        "text_vi": "Áp dụng chiến lược can thiệp tương xứng với tác động của vật cản, dùng giải pháp tạm hoặc thay đổi cấu trúc tùy theo nhu cầu.",
+        "why": "Đúng: can thiệp tương xứng với tác động của vật cản, dùng giải pháp tạm hay thay đổi cấu trúc tùy mức độ."
+      },
+      {
+        "key": "D",
+        "text": "Escalate the issue to senior leadership and suspend related project work until they decide on a solution.",
+        "text_vi": "Escalate vấn đề lên lãnh đạo cấp cao và tạm dừng các công việc liên quan của dự án cho đến khi họ quyết định giải pháp.",
+        "why": "Sai: escalate quá sớm và gây gián đoạn."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Với vật cản đang xảy ra, hãy phản ứng tương xứng với tác động, không làm quá tay cũng không né tránh.",
+    "source": "LMS QuizPMA 10cau 2026-12-03"
   }
 ]

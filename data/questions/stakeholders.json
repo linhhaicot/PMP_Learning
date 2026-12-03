@@ -5359,5 +5359,245 @@
     "answer": "A",
     "pmi_reasoning": "Khi nhà đầu tư cần thêm thông tin trước khi đầu tư, PM cung cấp thông tin đầy đủ: phân tích thị trường, business plan và các chiến lược quản lý rủi ro.",
     "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "stakeholders-0137",
+    "domain": "stakeholders",
+    "tags": [
+      "people",
+      "stakeholders",
+      "communication"
+    ],
+    "question": "At a global manufacturing company, a project manager updates the stakeholder register for a production line modernization project and identifies a wide range of stakeholders. Stakeholders differ significantly in influence, interest, and expectations. Some are highly impacted but lack authority, while others hold decision power with limited involvement. The project manager realizes a one-size-fits-all engagement approach will not work. What should the project manager do?",
+    "question_vi": "Tại một công ty sản xuất toàn cầu, project manager cập nhật stakeholder register cho dự án hiện đại hóa dây chuyền sản xuất và xác định được nhiều loại stakeholder. Các stakeholder khác nhau đáng kể về mức ảnh hưởng, mức quan tâm và kỳ vọng. Một số người bị tác động mạnh nhưng không có thẩm quyền, trong khi những người khác nắm quyền quyết định nhưng ít tham gia. Project manager nhận ra rằng một cách tiếp cận cho tất cả sẽ không hiệu quả. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Analyze stakeholder interests, influence, and expectations to determine tailored engagement strategies for each group.",
+        "text_vi": "Phân tích mối quan tâm, mức ảnh hưởng và kỳ vọng của stakeholder để xác định chiến lược tiếp cận riêng cho từng nhóm.",
+        "why": "Đúng: phân tích để xây dựng chiến lược engagement riêng cho từng nhóm stakeholder."
+      },
+      {
+        "key": "B",
+        "text": "Invite all stakeholders to every project meeting to ensure complete transparency and equal participation.",
+        "text_vi": "Mời tất cả stakeholder tham dự mọi cuộc họp dự án để đảm bảo minh bạch hoàn toàn và tham gia bình đẳng.",
+        "why": "Sai: gây quá tải cho mọi người và không hiệu quả."
+      },
+      {
+        "key": "C",
+        "text": "Focus engagement only on stakeholders with high authority, assuming others will adapt to decisions that are made.",
+        "text_vi": "Chỉ tập trung tiếp cận các stakeholder có thẩm quyền cao, giả định những người khác sẽ thích nghi với các quyết định được đưa ra.",
+        "why": "Sai: bỏ qua nhóm bị tác động và có rủi ro bị phản đối."
+      },
+      {
+        "key": "D",
+        "text": "Send the same standard communication package to all stakeholders on a fixed schedule.",
+        "text_vi": "Gửi cùng một gói thông tin tiêu chuẩn cho tất cả stakeholder theo lịch cố định.",
+        "why": "Sai: đây chính là cách tiếp cận một cho tất cả mà đề bài nói là không hiệu quả."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi stakeholder khác nhau về ảnh hưởng, quan tâm và kỳ vọng, hãy phân tích rồi xây dựng cách tiếp cận có điều chỉnh cho từng nhóm thay vì dùng một cách cho tất cả.",
+    "source": "LMS QuizPMA 10cau 2026-12-03"
+  },
+  {
+    "id": "stakeholders-0138",
+    "domain": "stakeholders",
+    "tags": [
+      "people",
+      "stakeholders",
+      "value-driven-delivery"
+    ],
+    "question": "Early in the execution of a platform upgrade, a project manager notices that internal operations teams and external customers express different expectations about how quickly value should be realized. These differences have not yet affected decisions. What should the project manager do?",
+    "question_vi": "Đầu giai đoạn thực hiện một dự án nâng cấp nền tảng, project manager nhận thấy các đội vận hành nội bộ và khách hàng bên ngoài có kỳ vọng khác nhau về tốc độ giá trị cần được hiện thực hóa. Những khác biệt này chưa ảnh hưởng đến các quyết định. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Prioritize internal expectations exclusively to ensure operational readiness before addressing external expectations.",
+        "text_vi": "Chỉ ưu tiên kỳ vọng nội bộ để đảm bảo sẵn sàng vận hành trước khi xử lý kỳ vọng bên ngoài.",
+        "why": "Sai: bỏ qua khách hàng bên ngoài."
+      },
+      {
+        "key": "B",
+        "text": "Focus only on external customer demands to maintain market perception, assuming internal teams will adapt.",
+        "text_vi": "Chỉ tập trung vào yêu cầu của khách hàng bên ngoài để giữ hình ảnh trên thị trường, giả định các đội nội bộ sẽ thích nghi.",
+        "why": "Sai: bỏ qua đội nội bộ và giả định họ sẽ tự thích nghi."
+      },
+      {
+        "key": "C",
+        "text": "Proceed with the existing plan without discussing expectations unless a conflict arises.",
+        "text_vi": "Tiếp tục theo kế hoạch hiện tại mà không thảo luận về kỳ vọng trừ khi có xung đột xảy ra.",
+        "why": "Sai: phản ứng chậm và bỏ lỡ cơ hội xử lý sớm."
+      },
+      {
+        "key": "D",
+        "text": "Clarify expectations through targeted conversations to establish a common understanding of value and timelines.",
+        "text_vi": "Làm rõ kỳ vọng thông qua các cuộc trao đổi có chủ đích để xây dựng hiểu biết chung về giá trị và thời gian.",
+        "why": "Đúng: trao đổi có chủ đích để có hiểu biết chung về giá trị và thời gian trước khi lệch kỳ vọng thành xung đột."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Phát hiện lệch kỳ vọng sớm thì phải chủ động trao đổi để thống nhất về giá trị và thời gian, không chờ đến khi thành xung đột.",
+    "source": "LMS QuizPMA 10cau 2026-12-03"
+  },
+  {
+    "id": "stakeholders-0139",
+    "domain": "stakeholders",
+    "tags": [
+      "stakeholders",
+      "conflict",
+      "communication"
+    ],
+    "question": "Case Study 7: Navigating Delivery During a Post‑Merger Transformation\nA large retail organization is navigating a complex transformation following a merger that brings together various portfolios, delivery methods, and leadership styles. While some strategic projects are already underway, additional initiatives have been started to consolidate systems, harmonize processes, and develop shared services. Executives are expected to maintain consistent delivery, ensure operational stability, and demonstrate early value to both internal and external stakeholders.\nPortfolio realignment leads to shifts in morale, changes in reporting lines, and role adjustments. Team members either seek clarity or resist changes due to concerns about autonomy and influence. Shared critical skills create resource contention and force tough prioritization decisions. Stakeholders disagree on delivery speed, scope, and risk tolerance.\nThe delivery landscape is divided among legacy organizations, each bringing its own governance style, approval steps, and approach to risk. While some teams rely on well-established predictive methods ideal for strict compliance, others prefer flexible strategies that emphasize speed and experimentation. Roles and decision-making rights are recorded, yet decisions frequently stall due to overlapping responsibilities, unclear priorities, and hesitation to commit, especially when these choices may contradict changing directions.\nCommunication adds complexity. Communications are interpreted differently across teams, with some requesting clearer guidance and others feeling overloaded by frequent, vague updates. Inconsistent understanding of priorities increases the risk of misaligned decisions.\nAs the portfolio adjusts after the merger, stakeholders from the old organizations bring conflicting priorities. These disagreements are slowing decisions, creating tension, and confusing delivery teams in steering meetings. What should the project manager do?",
+    "question_vi": "Case Study 7: Điều hành việc triển khai trong quá trình chuyển đổi sau sáp nhập\nMột tổ chức bán lẻ lớn đang trải qua một cuộc chuyển đổi phức tạp sau sáp nhập, gộp nhiều portfolio, phương pháp triển khai và phong cách lãnh đạo khác nhau. Một số dự án chiến lược đã được triển khai, đồng thời các sáng kiến bổ sung được khởi động để hợp nhất hệ thống, đồng bộ quy trình và phát triển các dịch vụ dùng chung. Ban điều hành được kỳ vọng duy trì việc giao hàng nhất quán, bảo đảm sự ổn định vận hành và chứng minh giá trị sớm cho các stakeholder cả bên trong lẫn bên ngoài.\nViệc điều chỉnh lại portfolio làm thay đổi tinh thần làm việc, đường báo cáo và vai trò. Các thành viên team hoặc cần được làm rõ, hoặc chống lại thay đổi vì lo ngại về quyền tự chủ và ảnh hưởng. Các kỹ năng quan trọng dùng chung gây tranh chấp nguồn lực và buộc phải đưa ra những quyết định ưu tiên khó khăn. Các stakeholder bất đồng về tốc độ giao hàng, phạm vi và mức chấp nhận rủi ro.\nBối cảnh triển khai bị chia cắt giữa các tổ chức cũ, mỗi nơi có phong cách governance, các bước phê duyệt và cách tiếp cận rủi ro riêng. Một số team dựa vào các phương pháp predictive đã được thiết lập vững chắc, phù hợp với yêu cầu tuân thủ nghiêm ngặt, trong khi các team khác ưa chuộng các chiến lược linh hoạt nhấn mạnh tốc độ và thử nghiệm. Vai trò và quyền ra quyết định đã được ghi lại, nhưng các quyết định thường bị kẹt do trách nhiệm chồng chéo, ưu tiên không rõ ràng và sự do dự không dám cam kết, nhất là khi các lựa chọn này có thể mâu thuẫn với những định hướng đang thay đổi.\nTruyền thông làm mọi thứ phức tạp thêm. Các thông tin được các team hiểu khác nhau: một số yêu cầu hướng dẫn rõ ràng hơn, số khác cảm thấy quá tải vì những cập nhật thường xuyên nhưng mơ hồ. Việc hiểu không nhất quán về các ưu tiên làm tăng nguy cơ ra quyết định lệch hướng.\nKhi portfolio được điều chỉnh sau sáp nhập, các stakeholder từ các tổ chức cũ mang đến những ưu tiên mâu thuẫn nhau. Những bất đồng này làm chậm quyết định, gây căng thẳng và khiến các team triển khai bối rối trong các cuộc họp steering. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lead structured discussions to clarify expectations, identify tradeoffs, and align stakeholders on priorities and success criteria.",
+        "text_vi": "Dẫn dắt các cuộc thảo luận có cấu trúc để làm rõ kỳ vọng, xác định các đánh đổi và thống nhất các stakeholder về ưu tiên và tiêu chí thành công.",
+        "why": "Đúng: project manager facilitate thảo luận có cấu trúc để các bên thấy đánh đổi và thống nhất tiêu chí thành công."
+      },
+      {
+        "key": "B",
+        "text": "Align with conservative stakeholder expectations to limit risk and prevent disruption during organizational change.",
+        "text_vi": "Thống nhất theo kỳ vọng của các stakeholder bảo thủ để hạn chế rủi ro và tránh gián đoạn trong thời kỳ thay đổi tổ chức.",
+        "why": "Sai: chọn phe và bỏ qua kỳ vọng của các bên còn lại."
+      },
+      {
+        "key": "C",
+        "text": "Permit each project to manage stakeholder expectations autonomously, taking into account local context and delivery constraints.",
+        "text_vi": "Cho phép mỗi dự án tự quản lý kỳ vọng của stakeholder, có xét đến bối cảnh địa phương và các ràng buộc giao hàng.",
+        "why": "Sai: làm phân mảnh và tăng nguy cơ lệch hướng giữa các dự án."
+      },
+      {
+        "key": "D",
+        "text": "Escalate conflicting stakeholder expectations to executive leadership and seek a definitive resolution to ensure alignment.",
+        "text_vi": "Escalate các kỳ vọng mâu thuẫn của stakeholder lên lãnh đạo cấp cao và tìm một giải pháp dứt khoát để bảo đảm sự thống nhất.",
+        "why": "Sai: bỏ qua bước facilitate, quyết định áp đặt sẽ thiếu cam kết."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi các stakeholder có ưu tiên mâu thuẫn, project manager facilitate thảo luận có cấu trúc về đánh đổi và tiêu chí thành công thay vì escalate ngay hay chọn phe.",
+    "source": "LMS QuizPMA CaseStudy7 2026-12-02"
+  },
+  {
+    "id": "stakeholders-0140",
+    "domain": "stakeholders",
+    "tags": [
+      "communication",
+      "process",
+      "stakeholders"
+    ],
+    "question": "Case Study 7: Navigating Delivery During a Post‑Merger Transformation\nA large retail organization is navigating a complex transformation following a merger that brings together various portfolios, delivery methods, and leadership styles. While some strategic projects are already underway, additional initiatives have been started to consolidate systems, harmonize processes, and develop shared services. Executives are expected to maintain consistent delivery, ensure operational stability, and demonstrate early value to both internal and external stakeholders.\nPortfolio realignment leads to shifts in morale, changes in reporting lines, and role adjustments. Team members either seek clarity or resist changes due to concerns about autonomy and influence. Shared critical skills create resource contention and force tough prioritization decisions. Stakeholders disagree on delivery speed, scope, and risk tolerance.\nThe delivery landscape is divided among legacy organizations, each bringing its own governance style, approval steps, and approach to risk. While some teams rely on well-established predictive methods ideal for strict compliance, others prefer flexible strategies that emphasize speed and experimentation. Roles and decision-making rights are recorded, yet decisions frequently stall due to overlapping responsibilities, unclear priorities, and hesitation to commit, especially when these choices may contradict changing directions.\nCommunication adds complexity. Communications are interpreted differently across teams, with some requesting clearer guidance and others feeling overloaded by frequent, vague updates. Inconsistent understanding of priorities increases the risk of misaligned decisions.\nMessages are interpreted differently by teams, leading some to seek frequent, detailed guidance, while others experience overload without clear decision rationale. This causes inconsistent priorities and success criteria, impacting delivery choices. What should the project manager do?",
+    "question_vi": "Case Study 7: Điều hành việc triển khai trong quá trình chuyển đổi sau sáp nhập\nMột tổ chức bán lẻ lớn đang trải qua một cuộc chuyển đổi phức tạp sau sáp nhập, gộp nhiều portfolio, phương pháp triển khai và phong cách lãnh đạo khác nhau. Một số dự án chiến lược đã được triển khai, đồng thời các sáng kiến bổ sung được khởi động để hợp nhất hệ thống, đồng bộ quy trình và phát triển các dịch vụ dùng chung. Ban điều hành được kỳ vọng duy trì việc giao hàng nhất quán, bảo đảm sự ổn định vận hành và chứng minh giá trị sớm cho các stakeholder cả bên trong lẫn bên ngoài.\nViệc điều chỉnh lại portfolio làm thay đổi tinh thần làm việc, đường báo cáo và vai trò. Các thành viên team hoặc cần được làm rõ, hoặc chống lại thay đổi vì lo ngại về quyền tự chủ và ảnh hưởng. Các kỹ năng quan trọng dùng chung gây tranh chấp nguồn lực và buộc phải đưa ra những quyết định ưu tiên khó khăn. Các stakeholder bất đồng về tốc độ giao hàng, phạm vi và mức chấp nhận rủi ro.\nBối cảnh triển khai bị chia cắt giữa các tổ chức cũ, mỗi nơi có phong cách governance, các bước phê duyệt và cách tiếp cận rủi ro riêng. Một số team dựa vào các phương pháp predictive đã được thiết lập vững chắc, phù hợp với yêu cầu tuân thủ nghiêm ngặt, trong khi các team khác ưa chuộng các chiến lược linh hoạt nhấn mạnh tốc độ và thử nghiệm. Vai trò và quyền ra quyết định đã được ghi lại, nhưng các quyết định thường bị kẹt do trách nhiệm chồng chéo, ưu tiên không rõ ràng và sự do dự không dám cam kết, nhất là khi các lựa chọn này có thể mâu thuẫn với những định hướng đang thay đổi.\nTruyền thông làm mọi thứ phức tạp thêm. Các thông tin được các team hiểu khác nhau: một số yêu cầu hướng dẫn rõ ràng hơn, số khác cảm thấy quá tải vì những cập nhật thường xuyên nhưng mơ hồ. Việc hiểu không nhất quán về các ưu tiên làm tăng nguy cơ ra quyết định lệch hướng.\nCác thông điệp được các team hiểu khác nhau, khiến một số team tìm kiếm hướng dẫn chi tiết và thường xuyên, trong khi số khác bị quá tải mà không có lý do quyết định rõ ràng. Điều này gây ra các ưu tiên và tiêu chí thành công không nhất quán, ảnh hưởng đến các lựa chọn giao hàng. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Provide leadership messages more often and consistently to reinforce organizational priorities.",
+        "text_vi": "Gửi các thông điệp của lãnh đạo thường xuyên và nhất quán hơn để củng cố các ưu tiên của tổ chức.",
+        "why": "Sai: tăng tần suất chỉ làm quá tải thêm nhóm đang ngập thông tin."
+      },
+      {
+        "key": "B",
+        "text": "Develop a clear communication plan outlining decision intent, audience needs, and feedback channels.",
+        "text_vi": "Xây dựng một kế hoạch truyền thông rõ ràng nêu mục đích của quyết định, nhu cầu của từng nhóm đối tượng và các kênh phản hồi.",
+        "why": "Đúng: kế hoạch truyền thông xác định mục đích quyết định, nhu cầu từng nhóm và kênh phản hồi nên giải quyết cả tình trạng thiếu lẫn thừa thông tin."
+      },
+      {
+        "key": "C",
+        "text": "Centralize communication approvals to keep messages consistent and limit potential misinterpretation.",
+        "text_vi": "Tập trung việc phê duyệt truyền thông để giữ thông điệp nhất quán và hạn chế khả năng hiểu sai.",
+        "why": "Sai: tạo nút thắt và gây chậm trễ."
+      },
+      {
+        "key": "D",
+        "text": "Allow teams to interpret leadership messages based on local circumstances and decision urgency.",
+        "text_vi": "Cho phép các team tự diễn giải thông điệp của lãnh đạo dựa trên hoàn cảnh địa phương và mức độ khẩn cấp của quyết định.",
+        "why": "Sai: làm tình trạng không nhất quán nặng thêm."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi thông điệp bị hiểu khác nhau, hãy xây dựng kế hoạch truyền thông có ý định quyết định, nhu cầu đối tượng và kênh phản hồi.",
+    "source": "LMS QuizPMA CaseStudy7 2026-12-02"
+  },
+  {
+    "id": "stakeholders-0141",
+    "domain": "stakeholders",
+    "tags": [
+      "stakeholders",
+      "communication",
+      "business-value"
+    ],
+    "question": "A project manager launches a customer analytics initiative to boost retention and cross-selling. Senior leaders express support, but each defines success differently—one prioritizes cost savings, another values regulatory reporting, and a third highlights digital sales growth. As teams reflect these varied goals in early decisions, the project manager notices potential for the initiative to lose focus without alignment. What should the project manager do?",
+    "question_vi": "Một project manager khởi động một sáng kiến phân tích khách hàng nhằm tăng giữ chân khách hàng và bán chéo. Các lãnh đạo cấp cao bày tỏ sự ủng hộ, nhưng mỗi người định nghĩa thành công khác nhau: một người ưu tiên tiết kiệm chi phí, người khác coi trọng báo cáo theo quy định, và người thứ ba nhấn mạnh tăng trưởng bán hàng số. Khi các team phản ánh những mục tiêu khác nhau này vào các quyết định ban đầu, project manager nhận thấy sáng kiến có nguy cơ mất tập trung nếu không được thống nhất. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hold a meeting with senior leaders to clarify interpretations and agree on concrete outcomes for the initiative.",
+        "text_vi": "Tổ chức một cuộc họp với các lãnh đạo cấp cao để làm rõ cách hiểu và thống nhất các kết quả cụ thể cho sáng kiến.",
+        "why": "Đúng: họp trực tiếp để làm rõ cách hiểu và chốt kết quả cụ thể trước khi team bị kéo theo nhiều hướng."
+      },
+      {
+        "key": "B",
+        "text": "Send a summary email restating the original high-level vision statement and ask leaders to confirm their support.",
+        "text_vi": "Gửi một email tóm tắt nhắc lại tuyên bố tầm nhìn cấp cao ban đầu và đề nghị các lãnh đạo xác nhận sự ủng hộ.",
+        "why": "Sai: giao tiếp một chiều, không giải quyết được sự khác biệt."
+      },
+      {
+        "key": "C",
+        "text": "Ask business analysts to proceed with requirements based on each leader’s stated priorities and plan to reconcile differences later.",
+        "text_vi": "Yêu cầu các business analyst tiến hành làm yêu cầu dựa trên ưu tiên đã nêu của từng lãnh đạo và dự định hòa giải sự khác biệt sau.",
+        "why": "Sai: dễ phải làm lại vì mâu thuẫn chưa được giải quyết."
+      },
+      {
+        "key": "D",
+        "text": "Escalate to the portfolio steering committee to request a decision on which executive’s interpretation should take precedence.",
+        "text_vi": "Escalate lên ủy ban steering của portfolio để yêu cầu quyết định cách hiểu của lãnh đạo nào được ưu tiên.",
+        "why": "Sai: bỏ qua bước hợp tác giữa các bên."
+      }
+    ],
+    "answer": "A",
+    "pmi_reasoning": "Khi các lãnh đạo định nghĩa thành công khác nhau, project manager họp để làm rõ và thống nhất kết quả cụ thể thay vì gửi email một chiều hay escalate ngay.",
+    "source": "LMS QuizPMA CaseStudy7 2026-12-02"
+  },
+  {
+    "id": "stakeholders-0142",
+    "domain": "stakeholders",
+    "tags": [
+      "communication",
+      "stakeholders",
+      "process"
+    ],
+    "question": "During execution of a regulatory reporting project, a project manager notices that formal communications such as status reports and decision logs are sent on schedule and acknowledged by recipients. Despite regular updates, misunderstandings about decisions surface after actions are taken. Stakeholders say they receive information but feel unheard. The project manager realizes one-way communication is insufficient. What should the project manager do?",
+    "question_vi": "Trong giai đoạn thực hiện một dự án báo cáo theo quy định, project manager nhận thấy các thông tin chính thức như báo cáo tình trạng và nhật ký quyết định được gửi đúng lịch và người nhận đã xác nhận. Dù có cập nhật đều đặn, các hiểu lầm về quyết định vẫn xuất hiện sau khi hành động đã được thực hiện. Các stakeholder nói rằng họ nhận được thông tin nhưng cảm thấy không được lắng nghe. Project manager nhận ra rằng giao tiếp một chiều là không đủ. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increase the length and level of detail in written status reports to reduce the chance of misunderstanding.",
+        "text_vi": "Tăng độ dài và mức độ chi tiết của các báo cáo tình trạng bằng văn bản để giảm khả năng hiểu lầm.",
+        "why": "Sai: chỉ thêm thông tin một chiều."
+      },
+      {
+        "key": "B",
+        "text": "Create structured opportunities for stakeholders to provide feedback on decisions and communications.",
+        "text_vi": "Tạo các cơ hội có cấu trúc để stakeholder đưa ra phản hồi về các quyết định và thông tin truyền thông.",
+        "why": "Đúng: vấn đề là thiếu phản hồi hai chiều nên cần tạo cơ hội phản hồi có cấu trúc."
+      },
+      {
+        "key": "C",
+        "text": "Maintain the current communication approach but add more recipients to widen visibility.",
+        "text_vi": "Giữ nguyên cách truyền thông hiện tại nhưng thêm nhiều người nhận hơn để mở rộng khả năng tiếp cận thông tin.",
+        "why": "Sai: chỉ tăng phạm vi, không cải thiện chất lượng giao tiếp."
+      },
+      {
+        "key": "D",
+        "text": "Rely on individual stakeholders to request clarification if they feel their perspectives are not considered.",
+        "text_vi": "Trông cậy vào từng stakeholder tự yêu cầu làm rõ nếu họ cảm thấy quan điểm của mình không được xem xét.",
+        "why": "Sai: thụ động, không chủ động giải quyết vấn đề."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi stakeholder nhận được thông tin mà vẫn cảm thấy không được lắng nghe, hãy tạo cơ chế phản hồi hai chiều có cấu trúc thay vì chỉ tăng lượng thông tin một chiều.",
+    "source": "LMS QuizPMA CaseStudy7 2026-12-02"
   }
 ]

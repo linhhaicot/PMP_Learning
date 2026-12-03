@@ -10080,5 +10080,125 @@
     "answer": "A",
     "pmi_reasoning": "Khi retrospective nêu một nhận xét, PM thu thập phản hồi của nhóm và đánh giá tác động trước khi áp đặt thay đổi.",
     "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "resources-0257",
+    "domain": "resources",
+    "tags": [
+      "people",
+      "conflict",
+      "team"
+    ],
+    "question": "At a national energy utility, a project manager runs a planning workshop for a grid modernization project involving operations and IT teams. Two senior team members clash over ownership and decision authority, each citing different interpretations of earlier agreements. The disagreement begins to stall planning. Without clarification, similar conflicts are likely to recur during execution. What should the project manager do?",
+    "question_vi": "Tại một công ty điện lực quốc gia, project manager tổ chức workshop lập kế hoạch cho dự án hiện đại hóa lưới điện với sự tham gia của đội vận hành và đội IT. Hai thành viên cấp cao tranh cãi về quyền sở hữu và thẩm quyền ra quyết định, mỗi người trích dẫn một cách hiểu khác nhau về các thỏa thuận trước đó. Sự bất đồng bắt đầu làm chậm việc lập kế hoạch. Nếu không làm rõ, những xung đột tương tự có khả năng lặp lại trong giai đoạn thực hiện. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask the sponsor to intervene and decide which senior team member should lead all technical decisions.",
+        "text_vi": "Nhờ sponsor can thiệp và quyết định thành viên cấp cao nào sẽ dẫn dắt mọi quyết định kỹ thuật.",
+        "why": "Sai: escalate quá sớm trong khi PM có thể tự facilitate, và quyết định áp đặt không xử lý gốc của xung đột."
+      },
+      {
+        "key": "B",
+        "text": "Split the disputed tasks evenly between the two team members to avoid further disagreement.",
+        "text_vi": "Chia đều các nhiệm vụ đang tranh chấp cho hai thành viên để tránh bất đồng thêm.",
+        "why": "Sai: đây là cách né tránh, không làm rõ thẩm quyền nên xung đột sẽ quay lại."
+      },
+      {
+        "key": "C",
+        "text": "Clarify role definitions and decision authority with the group to first determine the underlying source of the conflict.",
+        "text_vi": "Cùng nhóm làm rõ định nghĩa vai trò và thẩm quyền ra quyết định để trước hết xác định nguồn gốc thực sự của xung đột.",
+        "why": "Đúng: gốc của xung đột là vai trò và thẩm quyền chưa rõ, làm rõ cùng nhóm vừa giải quyết hiện tại vừa ngăn xung đột lặp lại."
+      },
+      {
+        "key": "D",
+        "text": "Proceed with the workshop agenda and ask the two team members to resolve the issue offline after the session.",
+        "text_vi": "Tiếp tục theo chương trình workshop và yêu cầu hai thành viên tự giải quyết vấn đề riêng sau buổi họp.",
+        "why": "Sai: hoãn và né tránh, việc lập kế hoạch tiếp tục bị ảnh hưởng."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Xung đột do vai trò hoặc thẩm quyền mơ hồ thì phải làm rõ vai trò và thẩm quyền để tìm ra nguyên nhân gốc, không chia đôi, không hoãn và không escalate vội.",
+    "source": "LMS QuizPMA 10cau 2026-12-03"
+  },
+  {
+    "id": "resources-0258",
+    "domain": "resources",
+    "tags": [
+      "process",
+      "resources",
+      "team"
+    ],
+    "question": "A project manager is executing a project with several parallel workstreams that share specialized safety engineers from different departments. Teams have inconsistent access to safety engineers, and functional managers face competing priorities. The sponsor wants safety milestones met on time despite early signs of resource conflicts between workstreams. What should the project manager do?",
+    "question_vi": "Một project manager đang thực hiện dự án có nhiều workstream song song dùng chung các kỹ sư an toàn chuyên môn đến từ nhiều phòng ban khác nhau. Các đội tiếp cận kỹ sư an toàn không đồng đều, và các functional manager đang có những ưu tiên cạnh tranh. Sponsor muốn các mốc an toàn đạt đúng hạn dù đã có dấu hiệu sớm của xung đột nguồn lực giữa các workstream. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ask each workstream lead to negotiate directly with the safety engineers on an ad hoc basis during execution.",
+        "text_vi": "Yêu cầu từng workstream lead tự thương lượng trực tiếp với các kỹ sư an toàn theo kiểu ad hoc trong lúc thực hiện.",
+        "why": "Sai: gây phân mảnh và làm tăng xung đột."
+      },
+      {
+        "key": "B",
+        "text": "Extend the overall project schedule buffer time without changing existing resource assumptions.",
+        "text_vi": "Kéo dài thời gian buffer của lịch trình tổng thể mà không thay đổi các giả định nguồn lực hiện có.",
+        "why": "Sai: không xử lý nguyên nhân gốc của xung đột nguồn lực."
+      },
+      {
+        "key": "C",
+        "text": "Identify safety engineer requirements for each workstream and verify availability with functional managers.",
+        "text_vi": "Xác định nhu cầu kỹ sư an toàn của từng workstream và xác nhận khả năng cung ứng với các functional manager.",
+        "why": "Đúng: xác định nhu cầu rồi xác nhận khả năng cung ứng với functional manager, tức là phân tích và thương lượng có cơ sở trước."
+      },
+      {
+        "key": "D",
+        "text": "Request additional funding for more safety engineers before analyzing current demand patterns.",
+        "text_vi": "Yêu cầu thêm ngân sách để có thêm kỹ sư an toàn trước khi phân tích mô hình nhu cầu hiện tại.",
+        "why": "Sai: hành động trước khi có dữ liệu."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Với nguồn lực dùng chung, hãy xác định nhu cầu rồi xác nhận khả năng cung ứng với functional manager trước khi xin thêm tiền hay chỉnh lịch.",
+    "source": "LMS QuizPMA 10cau 2026-12-03"
+  },
+  {
+    "id": "resources-0259",
+    "domain": "resources",
+    "tags": [
+      "team",
+      "leadership",
+      "people"
+    ],
+    "question": "Case Study 7: Navigating Delivery During a Post‑Merger Transformation\nA large retail organization is navigating a complex transformation following a merger that brings together various portfolios, delivery methods, and leadership styles. While some strategic projects are already underway, additional initiatives have been started to consolidate systems, harmonize processes, and develop shared services. Executives are expected to maintain consistent delivery, ensure operational stability, and demonstrate early value to both internal and external stakeholders.\nPortfolio realignment leads to shifts in morale, changes in reporting lines, and role adjustments. Team members either seek clarity or resist changes due to concerns about autonomy and influence. Shared critical skills create resource contention and force tough prioritization decisions. Stakeholders disagree on delivery speed, scope, and risk tolerance.\nThe delivery landscape is divided among legacy organizations, each bringing its own governance style, approval steps, and approach to risk. While some teams rely on well-established predictive methods ideal for strict compliance, others prefer flexible strategies that emphasize speed and experimentation. Roles and decision-making rights are recorded, yet decisions frequently stall due to overlapping responsibilities, unclear priorities, and hesitation to commit, especially when these choices may contradict changing directions.\nCommunication adds complexity. Communications are interpreted differently across teams, with some requesting clearer guidance and others feeling overloaded by frequent, vague updates. Inconsistent understanding of priorities increases the risk of misaligned decisions.\nRole changes and new reporting lines impact team dynamics, leading some members to disengage due to uncertainty, while others need more guidance. Productivity fluctuates, and tension rises where projects share resources. What should the project manager do?",
+    "question_vi": "Case Study 7: Điều hành việc triển khai trong quá trình chuyển đổi sau sáp nhập\nMột tổ chức bán lẻ lớn đang trải qua một cuộc chuyển đổi phức tạp sau sáp nhập, gộp nhiều portfolio, phương pháp triển khai và phong cách lãnh đạo khác nhau. Một số dự án chiến lược đã được triển khai, đồng thời các sáng kiến bổ sung được khởi động để hợp nhất hệ thống, đồng bộ quy trình và phát triển các dịch vụ dùng chung. Ban điều hành được kỳ vọng duy trì việc giao hàng nhất quán, bảo đảm sự ổn định vận hành và chứng minh giá trị sớm cho các stakeholder cả bên trong lẫn bên ngoài.\nViệc điều chỉnh lại portfolio làm thay đổi tinh thần làm việc, đường báo cáo và vai trò. Các thành viên team hoặc cần được làm rõ, hoặc chống lại thay đổi vì lo ngại về quyền tự chủ và ảnh hưởng. Các kỹ năng quan trọng dùng chung gây tranh chấp nguồn lực và buộc phải đưa ra những quyết định ưu tiên khó khăn. Các stakeholder bất đồng về tốc độ giao hàng, phạm vi và mức chấp nhận rủi ro.\nBối cảnh triển khai bị chia cắt giữa các tổ chức cũ, mỗi nơi có phong cách governance, các bước phê duyệt và cách tiếp cận rủi ro riêng. Một số team dựa vào các phương pháp predictive đã được thiết lập vững chắc, phù hợp với yêu cầu tuân thủ nghiêm ngặt, trong khi các team khác ưa chuộng các chiến lược linh hoạt nhấn mạnh tốc độ và thử nghiệm. Vai trò và quyền ra quyết định đã được ghi lại, nhưng các quyết định thường bị kẹt do trách nhiệm chồng chéo, ưu tiên không rõ ràng và sự do dự không dám cam kết, nhất là khi các lựa chọn này có thể mâu thuẫn với những định hướng đang thay đổi.\nTruyền thông làm mọi thứ phức tạp thêm. Các thông tin được các team hiểu khác nhau: một số yêu cầu hướng dẫn rõ ràng hơn, số khác cảm thấy quá tải vì những cập nhật thường xuyên nhưng mơ hồ. Việc hiểu không nhất quán về các ưu tiên làm tăng nguy cơ ra quyết định lệch hướng.\nViệc thay đổi vai trò và đường báo cáo mới ảnh hưởng đến động lực của team, khiến một số thành viên mất gắn kết vì bất định, trong khi những người khác cần được hướng dẫn thêm. Năng suất dao động và căng thẳng tăng lên ở những nơi các dự án dùng chung nguồn lực. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Emphasize meeting delivery deadlines and anticipate teams adapting as structures become more stable.",
+        "text_vi": "Nhấn mạnh việc đạt deadline giao hàng và kỳ vọng các team sẽ tự thích nghi khi cơ cấu ổn định hơn.",
+        "why": "Sai: phớt lờ vấn đề con người nên team tiếp tục mất gắn kết."
+      },
+      {
+        "key": "B",
+        "text": "Clearly define roles and expectations, tailor leadership approaches to meet the team’s specific needs, and promote accountability.",
+        "text_vi": "Xác định rõ vai trò và kỳ vọng, điều chỉnh cách lãnh đạo theo nhu cầu cụ thể của team và đề cao trách nhiệm giải trình.",
+        "why": "Đúng: nguyên nhân gốc là bất định về vai trò và kỳ vọng, nên làm rõ vai trò và lãnh đạo theo từng nhu cầu là xử lý đúng gốc."
+      },
+      {
+        "key": "C",
+        "text": "Empower teams to organize themselves and address engagement challenges as their responsibilities and priorities shift.",
+        "text_vi": "Trao quyền cho các team tự tổ chức và tự giải quyết các thách thức về gắn kết khi trách nhiệm và ưu tiên thay đổi.",
+        "why": "Sai: vai trò đang mơ hồ và nhiều người cần hướng dẫn, trao quyền hoàn toàn chỉ thêm hỗn loạn."
+      },
+      {
+        "key": "D",
+        "text": "Escalate morale and engagement concerns to functional managers for appropriate and focused intervention.",
+        "text_vi": "Escalate các mối lo về tinh thần và sự gắn kết cho các functional manager để can thiệp phù hợp và tập trung.",
+        "why": "Sai: project manager có vai trò lãnh đạo trực tiếp team nên không nên đẩy vấn đề đi."
+      }
+    ],
+    "answer": "B",
+    "pmi_reasoning": "Khi nhu cầu của team khác nhau và vai trò còn mơ hồ, project manager làm rõ vai trò và kỳ vọng rồi lãnh đạo theo từng nhu cầu cụ thể thay vì chờ đợi hay đẩy việc đi.",
+    "source": "LMS QuizPMA CaseStudy7 2026-12-02"
   }
 ]

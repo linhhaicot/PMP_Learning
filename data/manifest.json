@@ -1,5 +1,5 @@
 {
-  "dataVersion": 10,
+  "dataVersion": 11,
   "files": [
     "questions/governance.json",
     "questions/scope.json",
@@ -10,13 +10,13 @@
     "questions/risk.json"
   ],
   "counts": {
-    "governance": 163,
-    "scope": 96,
-    "schedule": 50,
-    "finance": 23,
-    "stakeholders": 136,
-    "resources": 256,
-    "risk": 64
+    "governance": 169,
+    "scope": 98,
+    "schedule": 51,
+    "finance": 24,
+    "stakeholders": 142,
+    "resources": 259,
+    "risk": 65
   },
   "vocab": "vocab.json",
   "vocabLinks": "vocab-links.json"

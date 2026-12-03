@@ -3800,5 +3800,85 @@
     "answer": "D",
     "pmi_reasoning": "Khi baseline đã có và cần bắt đầu ngay với các artifact thiết yếu, WBS là bước đầu tiên để định nghĩa phạm vi và tổ chức công việc, làm nền cho các kế hoạch khác.",
     "source": "LMS PMA Process-80 2026-11-29"
+  },
+  {
+    "id": "scope-0100",
+    "domain": "scope",
+    "tags": [
+      "process",
+      "scope",
+      "stakeholders"
+    ],
+    "question": "A project manager is leading a client engagement to launch a new customer portal. Stakeholders agree on high-level goals but describe outcomes using vague solution language. Different interpretations lead to conflicting designs and unspoken assumptions. What should the project manager do?",
+    "question_vi": "Một project manager đang dẫn dắt một dự án cho khách hàng nhằm ra mắt cổng thông tin khách hàng mới. Các stakeholder đồng ý về mục tiêu cấp cao nhưng mô tả kết quả bằng ngôn ngữ giải pháp mơ hồ. Những cách hiểu khác nhau dẫn đến các thiết kế mâu thuẫn và những giả định không được nói ra. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Document each stakeholder’s solution preferences separately and proceed with the most detailed version as the project scope.",
+        "text_vi": "Ghi lại riêng sở thích giải pháp của từng stakeholder và lấy phiên bản chi tiết nhất làm phạm vi dự án.",
+        "why": "Sai: chọn tùy tiện và không có sự đồng thuận giữa các bên."
+      },
+      {
+        "key": "B",
+        "text": "Initiate detailed design work immediately so that prototypes can be developed to clarify what stakeholders really want.",
+        "text_vi": "Bắt đầu ngay công việc thiết kế chi tiết để có thể phát triển prototype nhằm làm rõ stakeholder thực sự muốn gì.",
+        "why": "Sai: thiết kế chi tiết trên yêu cầu mơ hồ xây trên giả định chưa được xác nhận, và các thiết kế vốn đã mâu thuẫn nên chỉ tạo thêm việc làm lại."
+      },
+      {
+        "key": "C",
+        "text": "Facilitate structured discussions to translate high-level objectives into clear scope statements with explicit assumptions.",
+        "text_vi": "Facilitate các buổi thảo luận có cấu trúc để chuyển mục tiêu cấp cao thành các phát biểu phạm vi rõ ràng cùng những giả định được nêu rõ.",
+        "why": "Đúng: gốc vấn đề là hiểu không thống nhất, thảo luận có cấu trúc giúp có phạm vi rõ ràng và giả định rõ ràng."
+      },
+      {
+        "key": "D",
+        "text": "Limit discussions to technical feasibility and postpone formal scope definition until after the first development iteration.",
+        "text_vi": "Giới hạn thảo luận ở tính khả thi kỹ thuật và hoãn việc định nghĩa phạm vi chính thức đến sau lần lặp phát triển đầu tiên.",
+        "why": "Sai: hoãn việc cần làm sớm, vẫn là cùng lỗi gốc."
+      }
+    ],
+    "answer": "C",
+    "pmi_reasoning": "Yêu cầu mơ hồ thì phải làm rõ và thống nhất phạm vi cùng giả định trước khi thiết kế hay làm, vì làm trước hiểu sau là cái bẫy quen thuộc.",
+    "source": "LMS QuizPMA 10cau 2026-12-03"
+  },
+  {
+    "id": "scope-0101",
+    "domain": "scope",
+    "tags": [
+      "value-driven-delivery",
+      "business-value",
+      "benefits"
+    ],
+    "question": "Executive sponsors still seek clear progress and early returns to support ongoing investment and uphold confidence in the combined portfolio. Multiple delivery approaches are being evaluated, each offering unique benefits but also presenting specific challenges concerning risk, resource capacity, stakeholder assurance, and long-term integration goals. What should the project manager do?",
+    "question_vi": "Các executive sponsor vẫn cần thấy tiến độ rõ ràng và lợi ích sớm để hỗ trợ việc tiếp tục đầu tư và duy trì niềm tin vào portfolio sau hợp nhất. Nhiều cách tiếp cận triển khai đang được xem xét, mỗi cách có lợi ích riêng nhưng cũng có những thách thức cụ thể về rủi ro, năng lực nguồn lực, sự yên tâm của stakeholder và các mục tiêu tích hợp dài hạn. Project manager nên làm gì?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Uphold existing delivery commitments to demonstrate stability and prevent further uncertainty throughout the transition.",
+        "text_vi": "Giữ các cam kết giao hàng hiện có để thể hiện sự ổn định và tránh thêm bất định trong suốt giai đoạn chuyển đổi.",
+        "why": "Sai: chỉ thể hiện sự ổn định mà không tạo ra giá trị mới."
+      },
+      {
+        "key": "B",
+        "text": "Postpone decisions regarding value-based delivery until organizational roles, priorities, and governance frameworks are clearly established.",
+        "text_vi": "Hoãn các quyết định về giao hàng dựa trên giá trị cho đến khi vai trò, ưu tiên và khung governance của tổ chức được xác lập rõ ràng.",
+        "why": "Sai: mất giá trị sớm và sponsor mất niềm tin."
+      },
+      {
+        "key": "C",
+        "text": "Escalate value tradeoff decisions to sponsors after presenting delivery status without framing alternative options.",
+        "text_vi": "Escalate các quyết định đánh đổi giá trị cho sponsor sau khi trình bày tình trạng giao hàng mà không nêu các phương án thay thế.",
+        "why": "Sai: thiếu chuẩn bị và đẩy trách nhiệm đi."
+      },
+      {
+        "key": "D",
+        "text": "Focus on delivery options that provide substantial value and are achievable given existing resources and transition limitations.",
+        "text_vi": "Tập trung vào các phương án giao hàng mang lại giá trị đáng kể và khả thi với nguồn lực hiện có cùng các giới hạn của giai đoạn chuyển đổi.",
+        "why": "Đúng: chọn phương án vừa mang lại giá trị đáng kể vừa khả thi với nguồn lực và giới hạn hiện tại."
+      }
+    ],
+    "answer": "D",
+    "pmi_reasoning": "Khi sponsor cần giá trị sớm, project manager đưa ra và tập trung vào các phương án mang lại giá trị cao và khả thi.",
+    "source": "LMS QuizPMA CaseStudy7 2026-12-02"
   }
 ]
