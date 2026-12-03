@@ -6532,7 +6532,7 @@
   },
   {
     "id": "governance-0166",
-    "domain": "governance",
+    "domain": "risk",
     "tags": [
       "integration",
       "change-control",
@@ -6572,7 +6572,7 @@
   },
   {
     "id": "governance-0167",
-    "domain": "governance",
+    "domain": "risk",
     "tags": [
       "compliance",
       "process",
@@ -6612,7 +6612,7 @@
   },
   {
     "id": "governance-0168",
-    "domain": "governance",
+    "domain": "risk",
     "tags": [
       "closing",
       "process",
@@ -6652,7 +6652,7 @@
   },
   {
     "id": "governance-0169",
-    "domain": "governance",
+    "domain": "risk",
     "tags": [
       "governance",
       "framework",

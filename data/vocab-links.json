@@ -604,8 +604,8 @@
   },
   "vocab-0035": {
    "domains": [
-    "stakeholders",
-    "governance"
+    "governance",
+    "stakeholders"
    ],
    "tags": [
     "stakeholders",
@@ -935,7 +935,7 @@
   "vocab-0054": {
    "domains": [
     "governance",
-    "resources"
+    "risk"
    ],
    "tags": [
     "process",
@@ -1134,7 +1134,7 @@
   },
   "vocab-0066": {
    "domains": [
-    "stakeholders",
+    "risk",
     "governance"
    ],
    "tags": [
@@ -1221,8 +1221,8 @@
   },
   "vocab-0071": {
    "domains": [
-    "stakeholders",
-    "resources"
+    "resources",
+    "stakeholders"
    ],
    "tags": [
     "process",
@@ -1523,7 +1523,7 @@
   "vocab-0091": {
    "domains": [
     "governance",
-    "stakeholders"
+    "risk"
    ],
    "tags": [
     "process",
@@ -1649,7 +1649,7 @@
   "vocab-0098": {
    "domains": [
     "resources",
-    "stakeholders"
+    "risk"
    ],
    "tags": [
     "people",
@@ -1906,7 +1906,6 @@
   },
   "vocab-0116": {
    "domains": [
-    "resources",
     "risk"
    ],
    "tags": [
@@ -2959,8 +2958,8 @@
   },
   "vocab-0186": {
    "domains": [
-    "resources",
-    "stakeholders"
+    "risk",
+    "resources"
    ],
    "tags": [
     "communication",
@@ -2996,7 +2995,7 @@
   "vocab-0188": {
    "domains": [
     "scope",
-    "resources"
+    "risk"
    ],
    "tags": [
     "process",
@@ -3242,7 +3241,7 @@
   "vocab-0206": {
    "domains": [
     "scope",
-    "stakeholders"
+    "risk"
    ],
    "tags": [
     "process",
@@ -4549,8 +4548,7 @@
   },
   "vocab-0299": {
    "domains": [
-    "stakeholders",
-    "governance"
+    "risk"
    ],
    "tags": [
     "communication",
@@ -4794,7 +4792,7 @@
   "vocab-0318": {
    "domains": [
     "resources",
-    "stakeholders"
+    "finance"
    ],
    "tags": [
     "people",
@@ -5001,8 +4999,8 @@
   },
   "vocab-0333": {
    "domains": [
-    "resources",
-    "stakeholders"
+    "risk",
+    "resources"
    ],
    "tags": [
     "people",
@@ -5066,7 +5064,7 @@
   },
   "vocab-0340": {
    "domains": [
-    "governance",
+    "risk",
     "scope"
    ],
    "tags": [
@@ -5560,7 +5558,7 @@
   "vocab-0376": {
    "domains": [
     "governance",
-    "resources"
+    "risk"
    ],
    "tags": [
     "process",
@@ -5620,7 +5618,7 @@
   "vocab-0382": {
    "domains": [
     "stakeholders",
-    "resources"
+    "risk"
    ],
    "tags": [
     "people",
@@ -6155,8 +6153,8 @@
   },
   "vocab-0418": {
    "domains": [
-    "governance",
-    "resources"
+    "risk",
+    "governance"
    ],
    "tags": [
     "business-environment",
@@ -6523,7 +6521,7 @@
   "vocab-0448": {
    "domains": [
     "resources",
-    "governance"
+    "risk"
    ],
    "tags": [
     "agile",
@@ -6824,7 +6822,7 @@
   "vocab-0470": {
    "domains": [
     "governance",
-    "stakeholders"
+    "risk"
    ],
    "tags": [
     "process",
